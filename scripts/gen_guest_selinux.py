@@ -28,7 +28,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 RULES = ROOT / "runtime" / "selinux_rules.txt"
-HOST_POLICY_DIR = ROOT.parent / "analysis" / "altnx1_selinux"
+HOST_POLICY_DIR = ROOT / "analysis" / "altnx1_selinux"
 BEGIN = "# >>> guest-confinement begin"
 END = "# <<< guest-confinement end"
 
