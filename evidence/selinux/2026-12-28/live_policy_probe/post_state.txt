@@ -1,0 +1,13 @@
+Enforcing
+1f25d53c6-c2c1-46f4-bc87-a4f361d4b68c
+15194.27 94029.45
+total 10
+drwxr-xr-x  2 root root 3452 2026-12-28 12:03 .
+drwxr-xr-x 12 root root 3452 2026-12-28 18:30 ..
+-rw-rw-rw-  1 root root   10 2026-12-28 18:30 orig_selinux
+HL_WATCHDOG_EXCEPTION_APPROVED=0
+ 1451 netd
+ 1452 zygote64
+ 1453 zygote
+ 2483 system_server
+ 3462 webview_zygote

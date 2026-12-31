@@ -1,0 +1,62 @@
+=== pre-retry5 fixes: summary ===
+Result: DONE (PC fixes + generator/unit/patcher tests + runtime push + ksud sepolicy check/apply + evidence/handoff ONLY)
+date_utc=2026-12-29T13:40:13Z
+No hl up, no retry5, no flash, no prebake/system.raw rebuild or push,
+no service stop/restart, no reboot. Host boot_id unchanged.
+
+Approved PC fixes:
+- scripts/gen_guest_selinux.py:
+  adds narrow `allow hl_launcher proc dir { search getattr mounton }`.
+  sha256 f2e2433690488a79b075715f7764a6b3574448eaf4df08f05d2676bb3dd6fa1e
+- runtime/selinux_rules.txt: regenerated; 2636 guest lines, 20 domains;
+  line 1538 is the proc rule; line 1531 is postinstall_mnt_dir rule.
+  sha256 90de6f8f26c6f8d387fc8ae8e0442a04c1c8757477e3276cced70e807389eb9b
+- patcher/tests/test_guest_selinux.py: adds proc mounton narrow-rule test.
+  sha256 609c52158717ca72ad45bffdc5656beb110b484c4f10900add9ad192deebffa4
+- runtime/prepare.sh: creates 0700 $STAGE/state; stages 0755
+  $STAGE/hl_binderfs_mnt labeled u:object_r:postinstall_mnt_dir:s0; binds it over
+  $ROOTFS/hl_binderfs after rootfs mount (prebuild xattr repair left for follow-up).
+  sha256 029ed9a79d3a44f1d124ed6ed7ba77c7cf781c5b710bbaa639614d35ebd76935
+- runtime/inner.sh: uses "$BB" awk at lines 84, 200, 458, 546; private BinderFS nodes
+  fail closed if missing, bind fails, or bind is absent from /proc/self/mountinfo.
+  sha256 79d34bb6c8c485539239e870d4652e053125752c79bdd1d21b3feebdced1be3c
+- runtime/return.sh: ensure_state_dir (0700) helper and guarded bypass_charging writes.
+  sha256 e9d06a26b6b766a94d3226cf26f66e05117f8eab3a823bc4bc54520fb1cd81b8
+- runtime/switch.sh: creates/chmods 0700 $STAGE/state at startup.
+  sha256 28889537af2c0f2d72018f455cf967c0d2d912cea6bc28a7452c1d218ae027ab
+- config.env and config.env.example unchanged; line 36 flag 0:
+  sha256 51675c6d5c48b3a4903578bddb7d9a83555015ae2c2b5b0dd2459c1b27163726
+
+Checks (all rc 0):
+- python3 scripts/gen_guest_selinux.py --check: OK, 2636 lines, 20 domains, all enforced.
+- python3 patcher/tests/test_guest_selinux.py: 24/24 OK.
+- python3 -m unittest discover -s patcher/tests -p 'test_*.py': 61/61 OK.
+- sh -n runtime/prepare.sh, inner.sh, switch.sh, return.sh: all rc 0.
+
+Device ([REDACTED_DEVICE_SERIAL]):
+- Pushed only runtime/selinux_rules.txt, prepare.sh, inner.sh, return.sh, switch.sh
+  (all push_rc=0; device hashes match local; mode 0644).
+- ksud sepolicy check rules file: rc 0; rule string check rc 0.
+- ksud sepolicy apply rules file: rc 0; apply output lines 1518/1519 confirm
+  hl_launcher -> rootfs/proc dir [search, getattr, mounton].
+- Pre/post state: boot_id 0f2dcc01-c757-4cde-88c3-3ea89c748dd6 unchanged;
+  SELinux Enforcing; vbstate green; flash locked=1; boot_completed=1;
+  zygote/zygote_secondary/surfaceflinger/netd running; system_server/pid list unchanged;
+  no honorlineage mounts or loops; no .hl.lock/session_active/watchdog_active.
+- audit_lost unchanged (latest 10974); dmesg AVC count 2 -> 2; logcat AVC count 0 -> 0.
+- Existing crashlogs preserved exactly (hash/size/mtime unchanged); config.env line 36 flag 0.
+- $STAGE/state absent on device now because prepare/switch/return were not run; the
+  updated scripts create it 0700 before bypass_charging writes on next run.
+- Safety note: inner.sh now fails closed if private BinderFS node binds fail; no
+  unapproved policy widening was added for /dev/* bind targets, so retry5 may surface
+  a new binder_device mounton denial to address before guest bring-up proceeds.
+
+Evidence files appended to SHA256SUMS.txt:
+- pre_retry5_pc_checks.txt
+- pre_retry5_pre_state.txt
+- pre_retry5_push_apply.txt
+- pre_retry5_post_state.txt
+- pre_retry5_summary.txt
+First 214 manifest lines preserved unchanged.
+
+STOP for GO/NO-GO before retry5. No hl up was run.

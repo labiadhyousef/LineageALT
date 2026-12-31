@@ -1,0 +1,40 @@
+=== hl_up retry10 failure lines and AVCs ===
+
+guest_boot.log:
+[inner] Mounting private BinderFS before domain transition...
+[inner] Pivoting root to /data/local/tmp/honorlineage/rootfs...
+(cpuctl writes and mkdir /data_mirror /data/misc/profiles /data/media/0 /storage/emulated /mnt/user/0:
+ Permission denied warnings, same as retry9)
+[inner] Starting guest heartbeat for the watchdog lease (fail-safe)...
+[inner] Starting guest servicemanager/hwservicemanager (private binder)...
+[inner] FATAL: servicemanager exited during startup
+
+guest_daemon_logs (servicemanager.log and guest_heartbeat.log):
+/data/local/tmp/honorlineage/data/inner.sh[323]: /data/local/hlbin/hl_guest_enter: Permission denied
+/data/local/tmp/honorlineage/data/inner.sh[320]: /data/local/hlbin/hl_guest_enter: Permission denied
+
+Interpretation:
+- The retry10 heartbeat rule worked: inner.sh passed the `test -x /data/local/hlbin/hl_guest_heartbeat`
+  check and printed "Starting guest heartbeat". Then it tried to run
+  /data/local/hlbin/hl_guest_enter heartbeat ... and got Permission denied.
+- The same helper execution failed for servicemanager one line later, so inner.sh hit
+  "[inner] FATAL: servicemanager exited during startup" and exited rc=1.
+- Before pivot the same helper file ran as /data/local/tmp/honorlineage/data/local/hlbin/hl_guest_enter
+  from ksu domain (transition ksu -> hl_launcher). After pivot it runs from hl_launcher
+  and gets EACCES before any output. Audit_lost grew from 24531 to 26570, so the AVC
+  line is likely lost.
+- Likely cause: `allow hl_launcher hl_guest_enter_exec file` has { getattr open read
+  execute map entrypoint } but no `execute_no_trans`. The other executables hl_launcher
+  runs from /data after pivot (busybox toolbox_exec, shell_exec) do have execute_no_trans.
+  With type_transition hl_launcher hl_guest_enter_exec -> hl_launcher (same domain), the
+  kernel treats it as no transition and requires execute_no_trans. Fix needs a policy
+  change, outside this GO.
+
+New AVC lines in retry10 crash logcat:
+line 205: chmod: avc denied { setattr } for name="/" dev="tmpfs" ino=1
+scontext=u:r:hl_launcher:s0 tcontext=u:object_r:tmpfs:s0 tclass=dir permissive=0
+(pre-existing hl_launcher ioctl/readlink/pipe AVCs also appear)
+
+This chmod tmpfs AVC supports the mkdir warning cause: inner.sh mounts tmpfs on
+/data_mirror, /storage, /mnt/user/0, but hl_launcher has only tmpfs dir { search getattr }
+in policy (no write/add_name/setattr), so mkdir/chmod inside those tmpfs mounts are denied.

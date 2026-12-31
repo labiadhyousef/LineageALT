@@ -1,0 +1,21 @@
+=== retry4 exact guest failure and hl_launcher AVC lines ===
+date_utc=2026-12-29T13:27:14Z
+--- guest_boot.log (exact) ---
+[inner] Pivoting root to /data/local/tmp/honorlineage/rootfs...
+mount: mounting proc on /proc failed: Permission denied
+[inner] FATAL: private BinderFS mount failed; refusing guest boot
+--- first failure line (exact) ---
+mount: mounting proc on /proc failed: Permission denied
+--- fatal line (exact) ---
+[inner] FATAL: private BinderFS mount failed; refusing guest boot
+--- hl_launcher AVCs from crash_logcat_tail_20261229-142421.log ---
+12-29 14:24:21.603  9887  9887 W sh      : type=1400 audit(0.0:11203): avc:  denied  { ioctl } for  path="/data/local/tmp/honorlineage/guest_boot.log" dev="dm-26" ino=1504290 ioctlcmd=0x5401 scontext=u:r:hl_launcher:s0 tcontext=u:object_r:shell_data_file:s0 tclass=file permissive=0
+12-29 14:24:21.643  9904  9904 W readlink: type=1400 audit(0.0:11204): avc:  denied  { search } for  name="1" dev="proc" ino=9908 scontext=u:r:hl_launcher:s0 tcontext=u:r:init:s0 tclass=dir permissive=0
+12-29 14:24:21.751  9920  9920 W ls      : type=1400 audit(0.0:11205): avc:  denied  { ioctl } for  path="pipe:[571106]" dev="pipefs" ino=571106 ioctlcmd=0x5401 scontext=u:r:hl_launcher:s0 tcontext=u:r:hl_launcher:s0 tclass=fifo_file permissive=0
+12-29 14:24:21.751  9920  9920 W ls      : type=1400 audit(0.0:11206): avc:  denied  { ioctl } for  path="pipe:[571106]" dev="pipefs" ino=571106 ioctlcmd=0x5401 scontext=u:r:hl_launcher:s0 tcontext=u:r:hl_launcher:s0 tclass=fifo_file permissive=0
+12-29 14:24:21.771  9925  9925 W busybox : type=1400 audit(0.0:11207): avc:  denied  { mounton } for  path="/proc" dev="proc" ino=1 scontext=u:r:hl_launcher:s0 tcontext=u:object_r:proc:s0 tclass=dir permissive=0
+12-29 14:24:21.771  9925  9925 W busybox : type=1400 audit(0.0:11208): avc:  denied  { mounton } for  path="/proc" dev="proc" ino=1 scontext=u:r:hl_launcher:s0 tcontext=u:object_r:proc:s0 tclass=dir permissive=0
+12-29 14:24:21.775  9928  9928 W sh      : type=1400 audit(0.0:11209): avc:  denied  { execute_no_trans } for  path="/system/bin/awk" dev="loop42" ino=246 scontext=u:r:hl_launcher:s0 tcontext=u:object_r:system_file:s0 tclass=file permissive=0
+12-29 14:24:21.779  9929  9929 W busybox : type=1400 audit(0.0:11210): avc:  denied  { mounton } for  path="/hl_binderfs" dev="loop42" ino=8657 scontext=u:r:hl_launcher:s0 tcontext=u:object_r:unlabeled:s0 tclass=dir permissive=0
+--- non-hl_launcher AVC in same tail (host vendor_location) ---
+12-29 14:24:20.299  9802  9802 W loc_launcher: type=1400 audit(0.0:11202): avc:  denied  { read } for  name="u:object_r:exported_bluetooth_prop:s0" dev="tmpfs" ino=358 scontext=u:r:vendor_location:s0 tcontext=u:object_r:exported_bluetooth_prop:s0 tclass=file permissive=0

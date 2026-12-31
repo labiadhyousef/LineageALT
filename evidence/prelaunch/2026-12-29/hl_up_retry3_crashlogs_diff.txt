@@ -1,0 +1,3 @@
+=== retry3 crashlog pre/post hashes ===
+pre: 7c99f5a6d1bc44760c9658fc5e33765dc9867bec66ec25f5232219bf11bc4dba crash_dmesg.log / 9928a13d1dbc148948204bd665ce30e5a0e1fbe43c64c02a82b64f3cbe2e352d crash_logcat_tail.log
+post: 50b5411a8d1276ce5f6af414defd7fe5f64af9ebde7d4b9df26649ebd2afdaef crash_dmesg.log / eba2283379cd4a78462641f49be8fc1aa80d5ed63ec270bd8bbec4775c9f5980 crash_logcat_tail.log

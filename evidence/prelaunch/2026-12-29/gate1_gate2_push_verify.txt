@@ -1,0 +1,15 @@
+=== push to device ===
+runtime/switch.sh: 1 file pushed, 0 skipped. 148.7 MB/s (38975 bytes in 0.000s)
+runtime/inner.sh: 1 file pushed, 0 skipped. 110.6 MB/s (25004 bytes in 0.000s)
+runtime/selinux_rules.txt: 1 file pushed, 0 skipped. 131.5 MB/s (174576 bytes in 0.001s)
+scripts/gen_guest_selinux.py: 1 file pushed, 0 skipped. 158.2 MB/s (24172 bytes in 0.000s)
+=== install ===
+INSTALL_OK
+=== device sha256 after ===
+ac93479efa50a3cb1dd26a065e4403c23f1d06bec1da4e32aed1198251c6deb0  /data/local/tmp/honorlineage/runtime/switch.sh
+42880e4af4071a5715fb82936a5d14e258ef38dd6517e775dab1cb2d4fdb2d7c  /data/local/tmp/honorlineage/runtime/inner.sh
+14c33fce914316be770d5040f0aec49175b27973f4c51b127493c19aefc27834  /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+444d2a3fee6937fd20622ffe0ad6286127bd09141e217ac8fe79e0cbcbb97254  /data/local/tmp/honorlineage/runtime/prepare.sh
+539c48e1e79c53e502e46fa3e35a513016e05ac954acaa7d89190eeec6586be0  /data/local/tmp/honorlineage/scripts/gen_guest_selinux.py
+=== selinux mode ===
+Enforcing

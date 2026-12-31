@@ -1,0 +1,19 @@
+POLL_MOUNTINFO: 9234 279 7:336 / /data/local/tmp/honorlineage/rootfs ro,relatime - ext4 /dev/block/loop42 ro,seclabel
+POLL_CHECKS: rootfs_mount=Y system_bin_sh_exec=Y postinstall_dir=Y postinstall_empty=Y
+drwxr-xr-x 37 root root    4096 2026-12-28 14:09 /data/local/tmp/honorlineage/rootfs
+drwxr-xr-x  2 root root    4096 2009-01-01 01:00 /data/local/tmp/honorlineage/rootfs/postinstall
+-rwxr-xr-x  1 root shell 318488 2009-01-01 01:00 /data/local/tmp/honorlineage/rootfs/system/bin/sh
+=== prepare-only command output ===
+[13:18:38] [switch] SELinux policy preflight passed (strict parse)
+[13:18:38] [switch] Running prepare.sh...
+PREPARE_ONLY SUCCESS: GSI staged/mounted (staging rootfs=/data/local/tmp/honorlineage/rootfs; log=/data/local/tmp/honorlineage/prepare_only.log).
+PREPARE_ONLY: no host service stop, no watchdog lease, no guest policy apply, no guest launch.
+[13:19:07] [switch] prepare-only teardown: unmounting/detaching staging (host services untouched)
+[13:19:08] [switch] PREPARE_ONLY TEARDOWN: clean (no staging mounts/loops)
+[13:19:08] [switch] PREPARE_ONLY: teardown complete; staging mounts/loops verified clean.
+PREPARE_ONLY_RC=0
+POLL_OK=1
+=== after teardown ===
+NO_ROOTFS_MOUNT_AFTER_TEARDOWN
+selinux=Enforcing
+boot_id=e65192a3-ddf7-4141-8bea-f719f27d77de

@@ -1,0 +1,48 @@
+=== retry4 preparation fixes: summary ===
+Result: DONE (PC fixes + unit/check tests + device push/apply only)
+Date: 2026-12-29T13:10:40Z
+No hl up, no retry4, no flash, no service stop/restart, no reboot.
+
+PC changes:
+- runtime/return.sh: in-place return now starts zygote_secondary, waits up to
+  75s for system_server + init.svc.zygote_secondary=running +
+  sys.boot_completed=1, otherwise clean_reboot fallback.
+  sha256 d9dc10079f78ced74263e00cb311c8577e6af98c955ab1263122a906ab90a7a9
+- scripts/gen_guest_selinux.py: emits hl_launcher rootfs dir mounton rule
+  (only hl_launcher rootfs gets mounton; other domains unchanged).
+  sha256 e76d91adc90110b94e53265ee26e3aadb02698f4ea87061f856607f5fa78180f
+- patcher/tests/test_guest_selinux.py: adds rootfs mounton narrow-rule test.
+  sha256 dbdb5f2c0d0992556dde3c1accff80f72b32cf041073da66fcf67abf732b8cf0
+- runtime/selinux_rules.txt: regenerated (2636 guest lines, 20 domains);
+  line 1537 now: allow hl_launcher rootfs dir { search getattr mounton }
+  sha256 1588d1acc0f64d0725627741ac0702b83531f6bf9907033bb16e7b6f29da8d4b
+- config.env and config.env.example unchanged, line 36 flag 0:
+  sha256 51675c6d5c48b3a4903578bddb7d9a83555015ae2c2b5b0dd2459c1b27163726
+
+PC checks (saved in return_rootfs_fix_pc_checks.txt):
+- sh -n runtime/return.sh: rc 0
+- python3 scripts/gen_guest_selinux.py --check: OK, 2636 lines, 20 domains,
+  all enforced (host policy checked), rc 0
+- python3 patcher/tests/test_guest_selinux.py -v: 23/23 OK, rc 0
+- python3 -m unittest discover -s patcher/tests -p 'test_*.py': 60/60 OK, rc 0
+
+Device push/apply (serial [REDACTED_DEVICE_SERIAL]):
+- Push selinux_rules.txt: rc 0; device hash matches local 1588d1ac...
+- Push return.sh: rc 0; device hash matches local d9dc1007...
+- ksud sepolicy check "allow hl_launcher rootfs dir { search getattr mounton }":
+  rc 0
+- ksud sepolicy apply /data/local/tmp/honorlineage/runtime/selinux_rules.txt:
+  rc 0; parsed output includes hl_launcher -> rootfs dir
+  perm [search, getattr, mounton] at apply output line 1522.
+- No new AVCs: pre/post dmesg AVC count 3/3, logcat AVC count 19/19.
+- State after: boot_id unchanged 0f2dcc01-c757-4cde-88c3-3ea89c748dd6;
+  SELinux Enforcing; verified boot green; flash locked=1; root uid=0 ksu;
+  sys.boot_completed=1; zygote/zygote_secondary/surfaceflinger/netd running;
+  system_server pid 23566; netd pid 23383; no .hl.lock, session_active, or
+  watchdog_active; no honorlineage mounts/loops.
+- Device config flag line 36: HL_WATCHDOG_EXCEPTION_APPROVED=0.
+- return.sh device mode is 0644 after adb push; all invocation paths use
+  /system/bin/sh, so executable bit is not required.
+
+Evidence: return_rootfs_fix_*.txt files appended to SHA256SUMS.txt; existing
+181 lines preserved. STOP for separate retry4 GO/NO-GO.

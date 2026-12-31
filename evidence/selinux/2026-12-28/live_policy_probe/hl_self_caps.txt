@@ -1,0 +1,2 @@
+allow hl_launcher hl_launcher process { getcap setcap }
+allow hl_launcher hl_launcher capability { setpcap }

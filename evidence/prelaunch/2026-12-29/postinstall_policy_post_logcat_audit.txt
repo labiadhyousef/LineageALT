@@ -1,0 +1,28 @@
+=== post-apply logcat audit snapshot ===
+date_utc=2026-12-29T12:47:13Z
+--- logcat AVC denied count ---
+12
+--- all logcat AVC denied lines ---
+12-29 13:43:45.599 14266 14266 W com.facebook.appmanager: type=1400 audit(0.0:7232): avc:  denied  { read } for  comm=5369676E616C2043617463686572 name="com.facebook.appmanager" dev="dm-26" ino=3057 scontext=u:r:untrusted_app:s0:c177,c256,c512,c768 tcontext=u:object_r:user_profile_data_file:s0 tclass=dir permissive=0
+12-29 13:43:45.771  1127  1127 W binder:1127_9: type=1400 audit(0.0:7233): avc:  denied  { getattr } for  path="/proc/13943/cmdline" dev="proc" ino=227849 scontext=u:r:keystore:s0 tcontext=u:r:untrusted_app:s0:c10,c257,c512,c768 tclass=file permissive=0
+12-29 13:43:45.779  1127  1127 W binder:1127_9: type=1400 audit(0.0:7234): avc:  denied  { getattr } for  path="/proc/13943/cmdline" dev="proc" ino=227849 scontext=u:r:keystore:s0 tcontext=u:r:untrusted_app:s0:c10,c257,c512,c768 tclass=file permissive=0
+12-29 13:43:45.783  1127  1127 W binder:1127_9: type=1400 audit(0.0:7235): avc:  denied  { getattr } for  path="/proc/13943/cmdline" dev="proc" ino=227849 scontext=u:r:keystore:s0 tcontext=u:r:untrusted_app:s0:c10,c257,c512,c768 tclass=file permissive=0
+12-29 13:43:45.799  1127  1127 W binder:1127_9: type=1400 audit(0.0:7236): avc:  denied  { getattr } for  path="/proc/13943/cmdline" dev="proc" ino=227849 scontext=u:r:keystore:s0 tcontext=u:r:untrusted_app:s0:c10,c257,c512,c768 tclass=file permissive=0
+12-29 13:43:45.807  1127  1127 W binder:1127_9: type=1400 audit(0.0:7237): avc:  denied  { getattr } for  path="/proc/13943/cmdline" dev="proc" ino=227849 scontext=u:r:keystore:s0 tcontext=u:r:untrusted_app:s0:c10,c257,c512,c768 tclass=file permissive=0
+12-29 13:46:30.547 17742 17742 W storage_info: type=1400 audit(0.0:7238): avc:  denied  { search } for  name="cota" dev="dm-26" ino=467 scontext=u:r:storage_info:s0 tcontext=u:object_r:data_cota_para_file:s0 tclass=dir permissive=0
+12-29 13:46:33.151  1126  1126 W binder:1126_2: type=1400 audit(0.0:7239): avc:  denied  { read } for  name="wakeup48" dev="sysfs" ino=121855 scontext=u:r:system_suspend:s0 tcontext=u:object_r:sysfs:s0 tclass=dir permissive=0
+12-29 13:46:33.163  1126  1126 W binder:1126_2: type=1400 audit(0.0:7240): avc:  denied  { read } for  name="wakeup28" dev="sysfs" ino=114832 scontext=u:r:system_suspend:s0 tcontext=u:object_r:sysfs:s0 tclass=dir permissive=0
+12-29 13:46:33.167  1126  1126 W binder:1126_2: type=1400 audit(0.0:7241): avc:  denied  { read } for  name="wakeup18" dev="sysfs" ino=92407 scontext=u:r:system_suspend:s0 tcontext=u:object_r:sysfs:s0 tclass=dir permissive=0
+12-29 13:46:33.171  1126  1126 W binder:1126_2: type=1400 audit(0.0:7242): avc:  denied  { read } for  name="wakeup36" dev="sysfs" ino=114456 scontext=u:r:system_suspend:s0 tcontext=u:object_r:sysfs:s0 tclass=dir permissive=0
+12-29 13:46:33.171  1126  1126 W binder:1126_2: type=1400 audit(0.0:7243): avc:  denied  { read } for  name="wakeup26" dev="sysfs" ino=99108 scontext=u:r:system_suspend:s0 tcontext=u:object_r:sysfs:s0 tclass=dir permissive=0
+--- all logcat audit_lost lines ---
+--- cache stats ---
+lookups hits misses allocations reclaims frees
+2268815 2236851 31964 33552 30571 74631
+2603494 2564569 38925 40252 38805 66812
+1855914 1830938 24976 26060 24672 27632
+2817895 2783790 34105 35593 34015 36706
+1469427 1438179 31248 32313 31073 66491
+1635577 1599125 36452 37876 37309 68339
+5036555 4916287 120268 124201 119148 35557
+4807533 4721668 85865 90364 83431 43533

@@ -1,0 +1,37 @@
+=== post-retry3 logcat audit snapshot ===
+date_utc=2026-12-29T12:57:18Z
+--- logcat avc denied count (filtered) ---
+32
+--- logcat audit_lost lines ---
+--- logcat AVC denied lines matching hl_launcher/hl_/honorlineage/postinstall ---
+--- last 30 logcat AVC denied lines ---
+12-29 13:56:32.399 20989 20989 W surfaceflinger: type=1400 audit(0.0:7290): avc:  denied  { search } for  name="effect" dev="dm-21" ino=55324224 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:displayengine_product_file:s0 tclass=dir permissive=0
+12-29 13:56:32.399 20989 20989 W surfaceflinger: type=1400 audit(0.0:7291): avc:  denied  { search } for  name="effect" dev="dm-21" ino=55324224 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:displayengine_product_file:s0 tclass=dir permissive=0
+12-29 13:56:32.399 20989 20989 W surfaceflinger: type=1400 audit(0.0:7292): avc:  denied  { search } for  name="effect" dev="dm-21" ino=55324224 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:displayengine_product_file:s0 tclass=dir permissive=0
+12-29 13:56:32.427 20989 20989 W surfaceflinger: type=1400 audit(0.0:7293): avc:  denied  { search } for  name="effect" dev="dm-21" ino=55324224 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:displayengine_product_file:s0 tclass=dir permissive=0
+12-29 13:56:32.431 20989 20989 W surfaceflinger: type=1400 audit(0.0:7294): avc:  denied  { search } for  name="display" dev="dm-18" ino=577515 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:displayengine_odm_file:s0 tclass=dir permissive=0
+12-29 13:56:32.587 20989 20989 W surfaceflinger: type=1400 audit(0.0:7295): avc:  denied  { read } for  name="u:object_r:agp_support_pre_composite_prop:s0" dev="tmpfs" ino=211 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:agp_support_pre_composite_prop:s0 tclass=file permissive=0
+12-29 13:56:32.787 21039 21039 W bootanimation: type=1400 audit(0.0:7296): avc:  denied  { search } for  name="effect" dev="dm-21" ino=55324224 scontext=u:r:bootanim:s0 tcontext=u:object_r:displayengine_product_file:s0 tclass=dir permissive=0
+12-29 13:56:33.439 21082 21082 W wificond: type=1400 audit(0.0:7315): avc:  denied  { name_bind } for  src=6666 scontext=u:r:wificond:s0 tcontext=u:object_r:port:s0 tclass=udp_socket permissive=0
+12-29 13:56:33.483     1     1 W init    : type=1400 audit(0.0:7316): avc:  denied  { setattr } for  name="/" dev="fuse" ino=1 scontext=u:r:init:s0 tcontext=u:object_r:fuse:s0 tclass=dir permissive=0
+12-29 13:56:33.583 21084 21084 W DubaiStorage: type=1400 audit(0.0:7317): avc:  denied  { sys_admin } for  capability=21  scontext=u:r:dubaid:s0 tcontext=u:r:dubaid:s0 tclass=capability permissive=0
+12-29 13:56:33.587 21084 21084 W DubaiStorage: type=1400 audit(0.0:7318): avc:  denied  { sys_admin } for  capability=21  scontext=u:r:dubaid:s0 tcontext=u:r:dubaid:s0 tclass=capability permissive=0
+12-29 13:56:33.651 20989 20989 W surfaceflinger: type=1400 audit(0.0:7319): avc:  denied  { search } for  name="display" dev="dm-18" ino=577515 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:displayengine_odm_file:s0 tclass=dir permissive=0
+12-29 13:56:36.279 21285 21285 W app_process64: type=1400 audit(0.0:7339): avc:  denied  { read } for  name="u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=679 scontext=u:r:zygote:s0 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0
+12-29 13:56:37.071 21285 21285 W main    : type=1400 audit(0.0:7340): avc:  denied  { open } for  path="/dev/__properties__/u:object_r:mmi_prop:s0" dev="tmpfs" ino=482 scontext=u:r:zygote:s0 tcontext=u:object_r:mmi_prop:s0 tclass=file permissive=0
+12-29 13:56:37.107 21285 21285 W main    : type=1400 audit(0.0:7341): avc:  denied  { read } for  name="u:object_r:vendor_radio_prop:s0" dev="tmpfs" ino=747 scontext=u:r:zygote:s0 tcontext=u:object_r:vendor_radio_prop:s0 tclass=file permissive=0
+12-29 13:56:37.111 21285 21285 W main    : type=1400 audit(0.0:7342): avc:  denied  { read } for  name="u:object_r:vendor_radio_prop:s0" dev="tmpfs" ino=747 scontext=u:r:zygote:s0 tcontext=u:object_r:vendor_radio_prop:s0 tclass=file permissive=0
+12-29 13:56:37.111 21285 21285 W main    : type=1400 audit(0.0:7343): avc:  denied  { read } for  name="u:object_r:vendor_radio_prop:s0" dev="tmpfs" ino=747 scontext=u:r:zygote:s0 tcontext=u:object_r:vendor_radio_prop:s0 tclass=file permissive=0
+12-29 13:56:43.291  2084  2084 W NPDecoder: type=1400 audit(0.0:7348): avc:  denied  { read } for  name="u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=679 scontext=u:r:mediaserver:s0 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0
+12-29 13:56:48.375  2084  2084 W NPDecoder-CL: type=1400 audit(0.0:7349): avc:  denied  { read } for  name="u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=679 scontext=u:r:mediaserver:s0 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0
+12-29 13:56:48.439  2084  2084 W NPDecoder: type=1400 audit(0.0:7350): avc:  denied  { call } for  scontext=u:r:mediaserver:s0 tcontext=u:r:ITouchservice:s0 tclass=binder permissive=0
+12-29 13:56:53.583 21039 21039 W binder:21039_1: type=1400 audit(0.0:7351): avc:  denied  { read } for  name="u:object_r:agp_support_anim_pause_render:s0" dev="tmpfs" ino=209 scontext=u:r:bootanim:s0 tcontext=u:object_r:agp_support_anim_pause_render:s0 tclass=file permissive=0
+12-29 13:57:01.551  2084  2084 W NPDecoder: type=1400 audit(0.0:7352): avc:  denied  { call } for  scontext=u:r:mediaserver:s0 tcontext=u:r:ITouchservice:s0 tclass=binder permissive=0
+12-29 13:57:01.567  2084  2084 W NPDecoder: type=1400 audit(0.0:7353): avc:  denied  { call } for  scontext=u:r:mediaserver:s0 tcontext=u:r:ITouchservice:s0 tclass=binder permissive=0
+12-29 13:57:06.747  2084  2084 W NPDecoder: type=1400 audit(0.0:7354): avc:  denied  { call } for  scontext=u:r:mediaserver:s0 tcontext=u:r:ITouchservice:s0 tclass=binder permissive=0
+12-29 13:57:06.771  2084  2084 W NPDecoder: type=1400 audit(0.0:7355): avc:  denied  { call } for  scontext=u:r:mediaserver:s0 tcontext=u:r:ITouchservice:s0 tclass=binder permissive=0
+12-29 13:57:10.847 21084 21084 W dubaid  : type=1400 audit(0.0:7356): avc:  denied  { read } for  name="ddr_info" dev="proc" ino=4026532287 scontext=u:r:dubaid:s0 tcontext=u:object_r:proc:s0 tclass=file permissive=0
+12-29 13:57:11.943  2084  2084 W NPDecoder: type=1400 audit(0.0:7357): avc:  denied  { call } for  scontext=u:r:mediaserver:s0 tcontext=u:r:ITouchservice:s0 tclass=binder permissive=0
+12-29 13:57:11.963  2084  2084 W NPDecoder: type=1400 audit(0.0:7358): avc:  denied  { call } for  scontext=u:r:mediaserver:s0 tcontext=u:r:ITouchservice:s0 tclass=binder permissive=0
+12-29 13:57:17.131  2084  2084 W NPDecoder: type=1400 audit(0.0:7359): avc:  denied  { call } for  scontext=u:r:mediaserver:s0 tcontext=u:r:ITouchservice:s0 tclass=binder permissive=0
+12-29 13:57:17.143  2084  2084 W NPDecoder: type=1400 audit(0.0:7360): avc:  denied  { call } for  scontext=u:r:mediaserver:s0 tcontext=u:r:ITouchservice:s0 tclass=binder permissive=0

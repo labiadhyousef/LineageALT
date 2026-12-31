@@ -1,0 +1,55 @@
+=== pre-retry5 runtime push + ksud sepolicy check/apply ===
+push_date_utc=2026-12-29T13:39:49Z
+device=[REDACTED_DEVICE_SERIAL]
+
+--- local hashes pushed ---
+90de6f8f26c6f8d387fc8ae8e0442a04c1c8757477e3276cced70e807389eb9b  runtime/selinux_rules.txt
+029ed9a79d3a44f1d124ed6ed7ba77c7cf781c5b710bbaa639614d35ebd76935  runtime/prepare.sh
+79d34bb6c8c485539239e870d4652e053125752c79bdd1d21b3feebdced1be3c  runtime/inner.sh
+e9d06a26b6b766a94d3226cf26f66e05117f8eab3a823bc4bc54520fb1cd81b8  runtime/return.sh
+28889537af2c0f2d72018f455cf967c0d2d912cea6bc28a7452c1d218ae027ab  runtime/switch.sh
+
+--- adb push results ---
+selinux_rules.txt: push_rc=0 (174674 bytes)
+prepare.sh: push_rc=0 (108726 bytes)
+inner.sh: push_rc=0 (25484 bytes)
+return.sh: push_rc=0 (18110 bytes)
+switch.sh: push_rc=0 (39406 bytes)
+
+--- device hashes after push ---
+90de6f8f26c6f8d387fc8ae8e0442a04c1c8757477e3276cced70e807389eb9b  /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+029ed9a79d3a44f1d124ed6ed7ba77c7cf781c5b710bbaa639614d35ebd76935  /data/local/tmp/honorlineage/runtime/prepare.sh
+79d34bb6c8c485539239e870d4652e053125752c79bdd1d21b3feebdced1be3c  /data/local/tmp/honorlineage/runtime/inner.sh
+e9d06a26b6b766a94d3226cf26f66e05117f8eab3a823bc4bc54520fb1cd81b8  /data/local/tmp/honorlineage/runtime/return.sh
+28889537af2c0f2d72018f455cf967c0d2d912cea6bc28a7452c1d218ae027ab  /data/local/tmp/honorlineage/runtime/switch.sh
+51675c6d5c48b3a4903578bddb7d9a83555015ae2c2b5b0dd2459c1b27163726  /data/local/tmp/honorlineage/config.env
+
+Device hash match: all five runtime files match local; config.env unchanged.
+
+--- crashlogs unchanged after push ---
+50b5411a8d1276ce5f6af414defd7fe5f64af9ebde7d4b9df26649ebd2afdaef  /data/local/tmp/honorlineage/crash_dmesg.log
+eba2283379cd4a78462641f49be8fc1aa80d5ed63ec270bd8bbec4775c9f5980  /data/local/tmp/honorlineage/crash_logcat_tail.log
+4b373047a16c014c6856a183b6bf52e5981a6a02263b88114dd97e6acfcbaef2  /data/local/tmp/honorlineage/crash_dmesg_20261229-142421.log
+8bae28cd767bd1b82104e78e0f37ae7100792248689c6462347f9ab2b35e9ee1  /data/local/tmp/honorlineage/crash_logcat_tail_20261229-142421.log
+mtime/size: 13:56 9046 / 13:56 30170 / 14:24 9416 / 14:24 30965 (unchanged)
+
+--- config flag ---
+36:HL_WATCHDOG_EXCEPTION_APPROVED=0
+
+--- ksud sepolicy check ---
+ksud_path=/data/adb/ksu/bin/ksud
+ksud sepolicy check /data/local/tmp/honorlineage/runtime/selinux_rules.txt -> rc=0
+ksud sepolicy check "allow hl_launcher proc dir { search getattr mounton }" -> rc=0
+
+--- ksud sepolicy apply ---
+command: /data/adb/ksu/bin/ksud sepolicy apply /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+apply_rc=0
+output lines=2685; local captured output sha256=ef3f8f504883039fba90ec52f24471000cf3907bf3ea1f1a41b95a087e69c461
+confirmation lines:
+1518:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["rootfs"], class: ["dir"], perm: ["search", "getattr", "mounton"] })
+1519:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["proc"], class: ["dir"], perm: ["search", "getattr", "mounton"] })
+2685:apply_rc=0
+
+No adb drop observed; boot_id unchanged 0f2dcc01-c757-4cde-88c3-3ea89c748dd6;
+SELinux Enforcing; audit_lost unchanged at 10974; dmesg AVC count 2 -> 2,
+logcat AVC count 0 -> 0.

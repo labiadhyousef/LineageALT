@@ -1,0 +1,120 @@
+[17808.916741] init 7: Service 'displayengine-hal-1-2' (pid 31423) received signal 9
+[17808.916836] init 7: Sending signal 9 to service 'displayengine-hal-1-2' (pid 31423) process group...
+[17808.916998] libprocessgroup 7: Failed to open /sys/fs/cgroup/uid_1000/pid_31423/cgroup.procs: No such file or directory
+[17808.918384] init 7: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 926 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[17808.920254] init 7: starting service 'displayengine-hal-1-2'...
+[17808.925394] KernelSU: hook_manager: unmark 28485 exec /vendor/bin/hw/vendor.honor.hardware.hwdisplay.displayengine@1.
+[17808.925764] init 7: ... started service 'displayengine-hal-1-2' has pid 28485
+[17808.926129] init 7: starting service 'vendor.qti.hardware.display.composer'...
+[17808.926874] init 7: Created socket '/dev/socket/pps', mode 660, user 1000, group 1000
+[17808.931467] init 7: ... started service 'vendor.qti.hardware.display.composer' has pid 28486
+[17808.932219] KernelSU: hook_manager: unmark 28486 exec /vendor/bin/hw/vendor.qti.hardware.display.composer-service
+[17808.932258] init 23: Sending signal 9 to service 'surfaceflinger' (pid 28484) process group...
+[17808.933257] libprocessgroup 23: Removed cgroup /sys/fs/cgroup/uid_1000/pid_28484
+[17808.933937] init 23: Control message: Processed ctl.stop for 'surfaceflinger' from pid: 28483 (setprop ctl.stop surfaceflinger)
+[17808.936200] init 23: Service 'surfaceflinger' (pid 28484) received signal 9
+[17808.936247] init 23: Sending signal 9 to service 'surfaceflinger' (pid 28484) process group...
+[17808.936365] libprocessgroup 23: Failed to open /sys/fs/cgroup/uid_1000/pid_28484/cgroup.procs: No such file or directory
+[17808.951757] init 23: Control message: Processed ctl.stop for 'AGPService' from pid: 28487 (setprop ctl.stop AGPService)
+[17808.968723] init 23: Control message: Could not find 'rendercomposer' for ctl.stop from pid: 28488 (setprop ctl.stop rendercomposer)
+[17809.224688] [drm:dsi_connector_get_modes [msm_drm]] [msm-dsi-info]: panel-name:7c564e99641e351f.edid-name:7c564e99641e351f.
+[17809.230991] [drm:dsi_connector_get_modes [msm_drm]] [msm-dsi-info]: panel-name:7c564e99641e351f.edid-name:7c564e99641e351f.
+[17809.232889] [drm:dsi_connector_get_modes [msm_drm]] [msm-dsi-info]: panel-name:7c564e99641e351f.edid-name:7c564e99641e351f.
+[17809.411979] init 23: Service 'vendor.nfc_hal_service.snxxx' (pid 2219) exited with status 0 oneshot service took 6659.646973 seconds in background
+[17809.412740] init 7: Sending signal 9 to service 'vendor.nfc_hal_service.snxxx' (pid 2219) process group...
+[17809.413903] libprocessgroup 7: Removed cgroup /sys/fs/cgroup/uid_1027/pid_2219
+[17809.420972] init 7: Service 'isf-hal-1-0' (pid 704) exited with status 0 oneshot service took 6669.500000 seconds in background
+[17809.421022] init 7: Sending signal 9 to service 'isf-hal-1-0' (pid 704) process group...
+[17809.421499] libprocessgroup 7: Removed cgroup /sys/fs/cgroup/uid_1000/pid_704
+[17809.538550] KernelSU: ksu fd installed: 4 for pid 28532
+[17809.538557] KernelSU: [28532] install ksu fd: 4
+[17809.552883] KernelSU: old config: 1
+[17809.552890] KernelSU: adding POLICYDB_CONFIG_ANDROID_NETLINK_ROUTE
+[17809.552893] KernelSU: adding POLICYDB_CONFIG_ANDROID_NETLINK_GETNEIGH
+[17809.552895] KernelSU: new config: 3221225473
+[17809.582552] KernelSU: source type vendor_location_xtra_daemon does not exist
+[17809.582561] KernelSU: sepol: cmd #91 failed, cmd=1 subcmd=1.
+[17809.582563] KernelSU: source type vendor_location_xtra_daemon does not exist
+[17809.582566] KernelSU: sepol: cmd #92 failed, cmd=1 subcmd=1.
+[17809.582568] KernelSU: source type vendor_location_xtra_daemon does not exist
+[17809.582569] KernelSU: sepol: cmd #93 failed, cmd=1 subcmd=1.
+[17809.582571] KernelSU: source type vendor_location_xtra_daemon does not exist
+[17809.582573] KernelSU: sepol: cmd #94 failed, cmd=1 subcmd=1.
+[17809.582594] KernelSU: class memfd_file does not exist
+[17809.582596] KernelSU: sepol: cmd #117 failed, cmd=1 subcmd=1.
+[17809.582598] KernelSU: class memfd_file does not exist
+[17809.582600] KernelSU: sepol: cmd #118 failed, cmd=1 subcmd=1.
+[17809.582602] KernelSU: class memfd_file does not exist
+[17809.582604] KernelSU: sepol: cmd #119 failed, cmd=1 subcmd=1.
+[17809.582606] KernelSU: class memfd_file does not exist
+[17809.582607] KernelSU: sepol: cmd #120 failed, cmd=1 subcmd=1.
+[17809.582609] KernelSU: class memfd_file does not exist
+[17809.582610] KernelSU: sepol: cmd #121 failed, cmd=1 subcmd=1.
+[17809.582613] KernelSU: class memfd_file does not exist
+[17809.582614] KernelSU: sepol: cmd #123 failed, cmd=1 subcmd=1.
+[17809.582615] KernelSU: class memfd_file does not exist
+[17809.582617] KernelSU: sepol: cmd #124 failed, cmd=1 subcmd=1.
+[17809.582618] KernelSU: class memfd_file does not exist
+[17809.582620] KernelSU: sepol: cmd #125 failed, cmd=1 subcmd=1.
+[17809.582621] KernelSU: class memfd_file does not exist
+[17809.582622] KernelSU: sepol: cmd #126 failed, cmd=1 subcmd=1.
+[17809.582624] KernelSU: class memfd_file does not exist
+[17809.582625] KernelSU: sepol: cmd #127 failed, cmd=1 subcmd=1.
+[17809.582627] KernelSU: target type magisk does not exist
+[17809.582628] KernelSU: sepol: cmd #128 failed, cmd=1 subcmd=1.
+[17809.582630] KernelSU: target type magisk does not exist
+[17809.582631] KernelSU: sepol: cmd #129 failed, cmd=1 subcmd=1.
+[17809.582632] KernelSU: target type magisk does not exist
+[17809.582634] KernelSU: sepol: cmd #130 failed, cmd=1 subcmd=1.
+[17809.582635] KernelSU: target type magisk does not exist
+[17809.582636] KernelSU: sepol: cmd #131 failed, cmd=1 subcmd=1.
+[17809.582638] KernelSU: target type magisk does not exist
+[17809.582639] KernelSU: sepol: cmd #132 failed, cmd=1 subcmd=1.
+[17809.582644] KernelSU: class memfd_file does not exist
+[17809.582646] KernelSU: sepol: cmd #139 failed, cmd=1 subcmd=1.
+[17809.582647] KernelSU: class memfd_file does not exist
+[17809.582648] KernelSU: sepol: cmd #140 failed, cmd=1 subcmd=1.
+[17809.582649] KernelSU: class memfd_file does not exist
+[17809.582650] KernelSU: sepol: cmd #141 failed, cmd=1 subcmd=1.
+[17809.582651] KernelSU: class memfd_file does not exist
+[17809.582653] KernelSU: sepol: cmd #142 failed, cmd=1 subcmd=1.
+[17809.582654] KernelSU: class memfd_file does not exist
+[17809.582656] KernelSU: sepol: cmd #143 failed, cmd=1 subcmd=1.
+[17809.582675] KernelSU: Type hl_launcher already exists
+[17809.582712] KernelSU: Type hl_zygote already exists
+[17809.582733] KernelSU: Type hl_sys_srv_start already exists
+[17809.582743] KernelSU: Type hl_sys_srv already exists
+[17809.582751] KernelSU: Type hl_isolated_app already exists
+[17809.582758] KernelSU: Type hl_app already exists
+[17809.582765] KernelSU: Type hl_servicemanager already exists
+[17809.582772] KernelSU: Type hl_hwservicemanager already exists
+[17809.582779] KernelSU: Type hl_vold already exists
+[17809.582786] KernelSU: Type hl_installd already exists
+[17809.582792] KernelSU: Type hl_surfaceflinger already exists
+[17809.582799] KernelSU: Type hl_bootanim already exists
+[17809.582806] KernelSU: Type hl_wificond already exists
+[17809.582812] KernelSU: Type hl_idmap2d already exists
+[17809.582818] KernelSU: Type hl_artd already exists
+[17809.582824] KernelSU: Type hl_audioserver already exists
+[17809.582831] KernelSU: Type hl_cameraserver already exists
+[17809.582838] KernelSU: Type hl_mediaserver already exists
+[17809.582843] KernelSU: Type hl_sh already exists
+[17809.582850] KernelSU: Type hl_heartbeat already exists
+[17809.582856] KernelSU: Type hl_system_service already exists
+[17809.582863] KernelSU: Type hl_system_hwservice already exists
+[17809.582870] KernelSU: Type hl_guest_enter_exec already exists
+[17809.582881] KernelSU: Type hl_heartbeat_exec already exists
+[17809.607757] KernelSU: ksu fd released
+[17809.646208] SELinux: Multiple same specifications for vendor.qti.gnss.ILocAidlGnss/default.
+[17809.650853] SELinux: SELinux: Loaded service context from:
+[17809.651027] SELinux: 		/system/etc/selinux/plat_service_contexts
+[17809.651105] SELinux: 		/system_ext/etc/selinux/system_ext_service_contexts
+[17809.651172] SELinux: 		/product/etc/selinux/product_service_contexts
+[17809.651238] SELinux: 		/vendor/etc/selinux/vendor_service_contexts
+[17809.651394] servicemanager: Caller(pid=23380,uid=1047,sid=u:r:cameraserver:s0) Since 'activity' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[17809.652706] init 7: Control message: Could not find 'aidl/activity' for ctl.interface_start from pid: 924 (/system/bin/servicemanager)
+[17809.653177] servicemanager: Caller(pid=23380,uid=1047,sid=u:r:cameraserver:s0) Tried to start aidl service activity as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[17809.717740] init 7: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 926 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[17809.760066] cpuload_freeze: cpuset lowload
+[17809.912603] init 7: Untracked pid 27015 exited with status 0
+[17809.912643] init 7: Untracked pid 27015 did not have an associated service entry and will not be reaped

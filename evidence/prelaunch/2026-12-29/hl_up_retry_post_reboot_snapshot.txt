@@ -1,0 +1,50 @@
+check_utc=2026-12-29T11:21:56Z
+--- adb state ---
+device
+ADB_STATE_RC=0
+--- snapshot ---
+date=2026-12-29T11:21:55Z
+id=uid=0(root) gid=0(root) groups=0(root),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r),1078(ext_data_rw),1079(ext_obb_rw),3001(net_bt_admin),3002(net_bt),3003(inet),3006(net_bw_stats),3009(readproc),3011(uhid),3012(readtracefs) context=u:r:ksu:s0
+boot_id=e65192a3-ddf7-4141-8bea-f719f27d77de
+uptime=304.92 994.79
+getenforce=Enforcing
+--- pids
+zygote64=1440
+zygote=1441
+system_server=2379
+netd=1439
+surfaceflinger=1714
+hlinstld=none
+hl_wd=none
+--- mounts
+167 42 0:31 / /dev/binderfs rw,relatime shared:36 - binder binder rw,max=1048576,stats=global
+--- hl procs
+none
+--- markers
+/data/local/tmp/honorlineage/.hl.lock /data/local/tmp/honorlineage/watchdog_status 
+--- lock
+--- /data/local/tmp/honorlineage/.hl.lock/boot_id
+42c99267-22dd-4069-8739-63f5d9a2b498
+--- /data/local/tmp/honorlineage/.hl.lock/pid
+25571
+--- config flag
+36:HL_WATCHDOG_EXCEPTION_APPROVED=0
+--- hashes
+444d2a3fee6937fd20622ffe0ad6286127bd09141e217ac8fe79e0cbcbb97254  /data/local/tmp/honorlineage/runtime/prepare.sh
+a6bf5f3ec29f271eedad0fddb288487ab5d609e64cc759ef24c1f8332bfb76ef  /data/local/tmp/honorlineage/runtime/inner.sh
+ca8c0db778362789e3f26726eab4ad9c649ec97e04df00526bfa3edd07c3fdee  /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+--- watchdog_status
+state=STOPPED reason=signal hb_age_ms=missing lease=yes feed_interval_ms=5000 start_deadline_ms=120000
+--- watchdog_recover.log
+none
+--- pstore
+total 0
+dr-xr-x---  2 system log  u:object_r:pstorefs:s0  0 2026-12-29 12:16 .
+drwxr-xr-x 10 root   root u:object_r:sysfs:s0     0 1970-01-01 01:00 ..
+--- boot reasons
+reboot,1798543022
+reboot,1798539838
+reboot,honor_reboot,1798516895
+reboot,1798476480
+reboot
+others:UNKNOWN

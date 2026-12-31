@@ -1,0 +1,44 @@
+=== hl_up retry6 monitor ===
+start_utc=2026-12-29T15:32:13Z
+time_basis=UTC
+baseline_boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6
+baseline_audit_lost=14564
+baseline_rate_limit_lines=1
+baseline_switch_log_lines=16454
+baseline_return_log_mtime=1798552800
+baseline_crash_count=6
+launch_device_epoch=1798558241
+audit_burst_delta_threshold=20
+max_polls=150
+[15:32:13] iter=1 adb_rc=0 FLAG=[ AUDIT_BURST FAILSAFE RETURN]
+boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6
+device_epoch=1798558333
+uptime=11151.01
+selinux=Enforcing
+boot_completed=1
+zygote=running
+zygote_secondary=running
+surfaceflinger=running
+netd_pid=23383
+ss_pid=31751
+session_active=no
+watchdog_active=no
+hl_lock=no
+planned_exit=yes
+watchdog_failure=no
+audit_lost=15539
+rate_lines=18
+sw_lines=19198
+sw_failsafe=3
+sw_launched=1
+sw_new_tail=[16:31:36] [return] Restored normal charging & stock speed defaults (hl_charge.sh)|[16:31:36] [return] In-place Gate A passed. Restarting MagicOS 10 framework...|[16:32:09] [return] MagicOS 10 system_server restored in-place (pid=31751).|
+gb_size=195
+gb_fatal=0
+gb_tail=[inner] Pivoting root to /data/local/tmp/honorlineage/rootfs...|mount: mounting binder on /hl_binderfs failed: Permission denied|[inner] FATAL: private BinderFS mount failed; refusing guest boot|
+hb_size=0
+ret_mtime=1798558329
+crash_count=8
+wd_tail=[hl_wd 11105750] stop signal; exiting cleanly (no recovery)
+derived_audit_delta=975
+
+STOP_REASON=RETURN_LOG_CHANGED ret_mtime=1798558329

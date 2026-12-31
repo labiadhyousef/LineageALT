@@ -1,0 +1,21 @@
+=== fresh AVC lines from first repro (10:51:44) ===
+12-29 10:51:44.563  9472  9472 W sh      : type=1400 audit(0.0:17413): avc:  denied  { read } for  path="pipe:[794384]" dev="pipefs" ino=794384 scontext=u:r:hl_launcher:s0 tcontext=u:r:hl_launcher:s0 tclass=fifo_file permissive=0
+12-29 10:51:44.591  9473  9473 W cat     : type=1400 audit(0.0:17414): avc:  denied  { getattr } for  path="pipe:[794384]" dev="pipefs" ino=794384 scontext=u:r:hl_launcher:s0 tcontext=u:r:hl_launcher:s0 tclass=fifo_file permissive=0
+
+=== fresh hl_sh AVC lines from second repro (10:52:32) ===
+12-29 10:52:32.931  9552  9552 W sh      : type=1400 audit(0.0:17420): avc:  denied  { ioctl } for  path="socket:[794546]" dev="sockfs" ino=794546 ioctlcmd=0x5401 scontext=u:r:hl_sh:s0 tcontext=u:r:ksu:s0 tclass=unix_stream_socket permissive=0
+12-29 10:52:32.931  9552  9552 W sh      : type=1400 audit(0.0:17421): avc:  denied  { ioctl } for  path="socket:[794548]" dev="sockfs" ino=794548 ioctlcmd=0x5401 scontext=u:r:hl_sh:s0 tcontext=u:r:ksu:s0 tclass=unix_stream_socket permissive=0
+12-29 10:52:32.931  9552  9552 W sh      : type=1400 audit(0.0:17422): avc:  denied  { read } for  path="pipe:[796937]" dev="pipefs" ino=796937 scontext=u:r:hl_sh:s0 tcontext=u:r:hl_sh:s0 tclass=fifo_file permissive=0
+12-29 10:52:32.963  9554  9554 W cat     : type=1400 audit(0.0:17423): avc:  denied  { getattr } for  path="pipe:[796937]" dev="pipefs" ino=796937 scontext=u:r:hl_sh:s0 tcontext=u:r:hl_sh:s0 tclass=fifo_file permissive=0
+12-29 10:52:32.963  9554  9554 W cat     : type=1400 audit(0.0:17424): avc:  denied  { write } for  path="pipe:[796937]" dev="pipefs" ino=796937 scontext=u:r:hl_sh:s0 tcontext=u:r:hl_sh:s0 tclass=fifo_file permissive=0
+
+=== dmesg rate limit lines ===
+[32m[ 9698.040236] [33maudit[0m: audit_lost=11488 audit_rate_limit=5 audit_backlog_limit=64
+[32m[ 9698.040245] [33maudit[31m: rate limit exceeded
+
+=== second repro console ===
+date=2026-12-29T09:52:34Z
+cat: xwrite: Permission denied
+sh_domain=
+sh_after
+SH_SUBST2_RC=0

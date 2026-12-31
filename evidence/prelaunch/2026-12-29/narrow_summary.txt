@@ -1,0 +1,33 @@
+Narrow BusyBox fix status: NO-GO before retry
+
+Applied/checked:
+- inner.sh default BusyBox changed from /data/adb/ksu/bin/busybox to staged
+  absolute path $STAGE/data/local/hlbin/busybox
+  (/data/local/tmp/honorlineage/data/local/hlbin/busybox).
+- Removed silent bare-'busybox' fallback; added fail-closed pre-pivot checks:
+  BusyBox must execute 'true', 'mount --help', and 'pivot_root --help' in the
+  confined domain before any pivot_root call.
+- inner.sh syntax OK; pushed runtime/inner.sh to device; SHA-256 checked.
+- No policy rules edited; existing runtime/selinux_rules.txt (sha256 ca8c0db7...)
+  was applied unchanged only to run the confined-domain probe. SELinux stays
+  Enforcing; boot ID unchanged; defaults keep HL_WATCHDOG_EXCEPTION_APPROVED=0.
+
+Blocking finding:
+- /data/adb/ksu/bin/busybox: label adb_data_file; hl_launcher/hl_sh denied search on
+  /data/adb.
+- Staged /data/local/tmp/honorlineage/data/local/hlbin/busybox: label system_file;
+  hl_launcher/hl_sh denied { execute_no_trans } on system_file (no broad
+  system_file/vendor_file execution granted).
+- /data/local/tmp/honorlineage/data/adb/ksu/bin/busybox: parent adb_data_file;
+  denied search.
+- A temporary copy of BusyBox in /dev/hl_selinux_check labeled toolbox_exec
+  (already allowed to hl_launcher/hl_sh for toybox) passed BusyBox version,
+  'mount --help', and 'pivot_root --help' in BOTH hl_launcher and hl_sh with rc=0
+  and no new fifo/fork/execute denials.
+
+Required next approval (not applied):
+- Label the staged BusyBox as u:object_r:toolbox_exec:s0 (prepare.sh currently
+  chcon's it to system_file at two lines) and relabel the existing staged file,
+  so inner.sh's staged absolute path is executable without any broad policy grant.
+- Then re-run the confined-domain probe on the durable path, verify inner.sh SHA,
+  and only then consider another approved hl up test.

@@ -1,0 +1,169 @@
+check_utc=2026-12-29T10:27:47Z
+--- adb state ---
+device
+ADB_STATE_RC=0
+--- snapshot ---
+date=2026-12-29T10:27:46Z
+boot_id=42c99267-22dd-4069-8739-63f5d9a2b498
+uptime=239.96 467.50
+getenforce=Enforcing
+id=uid=0(root) gid=0(root) groups=0(root),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r),1078(ext_data_rw),1079(ext_obb_rw),3001(net_bt_admin),3002(net_bt),3003(inet),3006(net_bw_stats),3009(readproc),3011(uhid),3012(readtracefs) context=u:r:ksu:s0
+--- pids
+zygote64=1431
+zygote=1432
+system_server=2384
+netd=1430
+surfaceflinger=1723
+hlinstld=none
+hl_wd=none
+--- mounts
+167 42 0:31 / /dev/binderfs rw,relatime shared:36 - binder binder rw,max=1048576,stats=global
+--- losetup honorlineage
+none
+--- hl procs
+none
+--- markers
+/data/local/tmp/honorlineage/.hl.lock /data/local/tmp/honorlineage/watchdog_status 
+--- host_backup
+total 121
+drwxr-xr-x  3 root root 3452 2026-12-29 11:23 .
+drwxr-xr-x 13 root root 3452 2026-12-29 11:23 ..
+-rw-rw-rw-  1 root root   37 2026-12-29 11:22 boot_id
+-rw-rw-rw-  1 root root    5 2026-12-29 11:22 host_vold.pid
+-rw-rw-rw-  1 root root    6 2026-12-29 11:22 orig_att_brand
+-rw-rw-rw-  1 root root    6 2026-12-29 11:22 orig_att_device
+-rw-rw-rw-  1 root root    6 2026-12-29 11:22 orig_att_manufacturer
+-rw-rw-rw-  1 root root    6 2026-12-29 11:22 orig_att_model
+-rw-rw-rw-  1 root root    6 2026-12-29 11:22 orig_att_name
+-rw-rw-rw-  1 root root    2 2026-12-29 11:22 orig_default_network
+-rw-rw-rw-  1 root root    6 2026-12-29 11:22 orig_dex2oat_flags
+-rw-rw-rw-  1 root root    6 2026-12-29 11:22 orig_log_agm
+-rw-rw-rw-  1 root root    6 2026-12-29 11:22 orig_log_als_ud
+-rw-rw-rw-  1 root root    2 2026-12-29 11:22 orig_log_apm
+-rw-rw-rw-  1 root root    6 2026-12-29 11:22 orig_log_clstc
+-rw-rw-rw-  1 root root    6 2026-12-29 11:22 orig_log_gsl
+-rw-rw-rw-  1 root root    6 2026-12-29 11:22 orig_log_pal
+-rw-rw-rw-  1 root root    6 2026-12-29 11:22 orig_log_sdm
+-rw-rw-rw-  1 root root    6 2026-12-29 11:22 orig_log_sensors_hal
+-rw-rw-rw-  1 root root    2 2026-12-29 11:22 orig_madvise_odex
+-rw-rw-rw-  1 root root    2 2026-12-29 11:22 orig_madvise_vdex
+-rw-rw-rw-  1 root root   10 2026-12-29 11:22 orig_selinux
+-rw-rw-rw-  1 root root    2 2026-12-29 11:22 orig_sf_disable_ccc
+-rw-rw-rw-  1 root root    6 2026-12-29 11:22 orig_sf_idle_timer
+-rw-rw-rw-  1 root root    4 2026-12-29 11:22 orig_sf_touch_timer
+-rw-rw-rw-  1 root root    6 2026-12-29 11:22 orig_sf_uclamp_min
+-rw-rw-rw-  1 root root    2 2026-12-29 11:22 orig_udfp_enable
+-rw-rw-rw-  1 root root    6 2026-12-29 11:22 orig_usap_pool
+-rw-rw-rw-  1 root root    4 2026-12-29 11:22 orig_vm_swappiness
+-rw-rw-rw-  1 root root    4 2026-12-29 11:22 orig_vm_vfs_cache_pressure
+-rw-rw-rw-  1 root root    0 2026-12-29 11:23 planned_exit
+drwxrwxrwx  3 root root 3452 2026-12-29 11:22 snap
+--- config flag
+36:HL_WATCHDOG_EXCEPTION_APPROVED=0
+--- rules sha
+ca8c0db778362789e3f26726eab4ad9c649ec97e04df00526bfa3edd07c3fdee  /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+--- hl_switch.log tail
+[11:22:55] [switch] SELinux policy preflight passed (strict parse)
+[11:22:56] [switch] Running prepare.sh...
+[switch] watchdog lease active (pid 15434)
+[11:23:02] [switch] Stopping host framework (guest_audio=0 guest_camera=0 guest_media=0)...
+[11:23:06] [switch] Snapshotting quiescent host credential state...
+[11:23:08] [switch] Launching guest LineageOS 23.2 container (inner.sh, HL_FORCE_JIT_ZYGOTE=1)...
+[11:23:08] [switch] Applied SELinux policy rules from /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+[11:23:08] [switch] Verified hl_guest_enter transition (hl_launcher enforcing)
+[11:23:09] [switch] Guest container launched. Logs: /data/local/tmp/honorlineage/guest_boot.log
+--- switch.log tail
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["radio_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["nfc_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["wifi_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["apexd_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["firstboot_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["bootanim_config_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["bootanim_system_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["bootloader_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["bootloader_boot_reason_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["boot_status_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["boottime_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["boottime_public_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["device_config_runtime_native_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["device_config_reset_performed_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["log_tag_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["persist_debug_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["surfaceflinger_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["graphics_config_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["hwservicemanager_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["fingerprint_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["exported_default_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["exported_system_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["exported3_system_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["system_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["vendor_default_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["audio_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["audio_config_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["bluetooth_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["radio_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["nfc_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["wifi_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["apexd_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["firstboot_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["bootanim_config_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["bootanim_system_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["bootloader_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["bootloader_boot_reason_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["boot_status_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["boottime_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["boottime_public_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["device_config_runtime_native_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["device_config_reset_performed_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["log_tag_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["persist_debug_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["surfaceflinger_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["graphics_config_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["hwservicemanager_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["fingerprint_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+[11:23:08] [switch] Applied SELinux policy rules from /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+[11:23:08] [switch] Verified hl_guest_enter transition (hl_launcher enforcing)
+[11:23:09] [switch] Guest container launched. Logs: /data/local/tmp/honorlineage/guest_boot.log
+[11:23:09] [failsafe] inner.sh exited (rc=1)
+[11:23:12] [failsafe] Auto-returning to MagicOS 10 in-place...
+[11:23:12] [return] Starting return to MagicOS 10 (inplace=1, guest_only=0)...
+[11:23:13] [return] Killed 0 guest process(es) in pass 1
+[11:23:15] [return] Killed 0 guest process(es) in pass 2
+/data/local/tmp/honorlineage/runtime/return.sh[335]: can't create /data/local/tmp/honorlineage/state/bypass_charging: No such file or directory
+[11:23:18] [return] Restored normal charging & stock speed defaults (hl_charge.sh)
+[11:23:18] [return] In-place Gate A passed. Restarting MagicOS 10 framework...
+[11:23:25] [return] MagicOS 10 system_server restored in-place (pid=16279).
+--- watchdog_status
+state=STOPPED reason=signal hb_age_ms=missing lease=yes feed_interval_ms=5000 start_deadline_ms=120000
+--- watchdog.log tail
+[hl_wd 11574414] start lease=/data/local/tmp/honorlineage/host_backup/watchdog_active heartbeat=/data/local/tmp/honorlineage/data/local/tmp/honorlineage/guest_heartbeat feed_cmd=/data/local/tmp/honorlineage/out/hl_rt_kick dry_run=0
+[hl_wd 11574436] feed ok
+[hl_wd 11574436] alive hb_age_ms=-1 lease=yes last_feed=11574415
+[hl_wd 11579441] feed ok
+[hl_wd 11579441] alive hb_age_ms=-1 lease=yes last_feed=11579420
+[hl_wd 11584484] feed ok
+[hl_wd 11584484] alive hb_age_ms=-1 lease=yes last_feed=11584463
+[hl_wd 11585987] stop signal; exiting cleanly (no recovery)
+--- watchdog_recover.log tail
+none
+--- crashlogs
+== /data/local/tmp/crashlogs
+c996f0304e9920461c9fd0e9154fed7bfea80def0f4bfc9dcea4edbbd8e842b7  /data/local/tmp/crashlogs/dmesg.log
+68a75df932ba393a3a8ed7564ade7517450d06f7d10ad2b6b778d77d8cade2e7  /data/local/tmp/crashlogs/dmesg_snapshot.txt
+571c7e99db887d85997097f8a2db2ce162ed9a2b99f8cd1a3174054cff9622d5  /data/local/tmp/crashlogs/dryrun.out
+73e9495f51ad29afa1388742c95fe328a412c809e948fb9c538d0463b7b5102f  /data/local/tmp/crashlogs/logcat.log
+415bbd15681b42a4baa3bd11e1c3a98486a996a2c29b68fc48d1e0c0f39cb11f  /data/local/tmp/crashlogs/logcat_snapshot.txt
+31dd44196678fa2f1bcdce82f608bc99a47c634d3d274f3fa805798305948c57  /data/local/tmp/crashlogs/run2_logcat.log
+2e71e7d8d6f41258e3653cbe5da484dfe61a45ba10adb452cb558c1d0a817c7e  /data/local/tmp/crashlogs/run_logcat.log
+== /data/local/tmp/crashlogs_prev
+8c92d5d97c2f70fa3b5910bd811741d836b6aa8379279cf089b4cf28fa6affb4  /data/local/tmp/crashlogs_prev/dmesg.log
+68a75df932ba393a3a8ed7564ade7517450d06f7d10ad2b6b778d77d8cade2e7  /data/local/tmp/crashlogs_prev/dmesg_snapshot.txt
+2cf2cf01650472ee4a01d147834a258f8134b50f3a0f5cd26db5e2f9258a79a5  /data/local/tmp/crashlogs_prev/dryrun.out
+5525854346550b30ac4b4ea7ffdb3f1c40cd37183414379e62bbb1a4efd3fffe  /data/local/tmp/crashlogs_prev/logcat.log
+415bbd15681b42a4baa3bd11e1c3a98486a996a2c29b68fc48d1e0c0f39cb11f  /data/local/tmp/crashlogs_prev/logcat_snapshot.txt
+== /data/local/tmp/crashlogs_bootprev
+33e90a3f6d950cabd36c53547c47925780d37b381df29c493165fe83a2b77256  /data/local/tmp/crashlogs_bootprev/dmesg.log
+68a75df932ba393a3a8ed7564ade7517450d06f7d10ad2b6b778d77d8cade2e7  /data/local/tmp/crashlogs_bootprev/dmesg_snapshot.txt
+c743f481b93b39f872557d3f4e677904dfe63e2919d08adb9b6cd1c72cb98680  /data/local/tmp/crashlogs_bootprev/logcat.log
+415bbd15681b42a4baa3bd11e1c3a98486a996a2c29b68fc48d1e0c0f39cb11f  /data/local/tmp/crashlogs_bootprev/logcat_snapshot.txt
+SNAP_RC=0

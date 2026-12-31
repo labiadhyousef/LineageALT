@@ -1,0 +1,2 @@
+[32m[10800.181150] [33maudit[0m: audit_lost=11560 audit_rate_limit=5 audit_backlog_limit=64
+[32m[10800.181160] [33maudit[31m: rate limit exceeded

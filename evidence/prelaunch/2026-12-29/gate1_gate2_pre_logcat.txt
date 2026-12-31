@@ -1,0 +1,202 @@
+--------- beginning of main
+12-29 13:10:22.602  1714  1895 I Scheduler: idleTimerCallback timer change to TimerState: Expired
+12-29 13:10:22.654  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3211557644834, lux=20, cct=210, aod=1542
+12-29 13:10:22.764  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3211667662803, lux=20, cct=211, aod=1542
+--------- beginning of system
+12-29 13:10:22.789  2379  2950 I HwBatteryService: power_ui state= 1 mQuickChargeStatus=1
+12-29 13:10:22.789  2379  2950 I HwBatteryService: handleWirelessTxStatus
+12-29 13:10:22.790  2379  2950 I HwBatteryService: switch not open, return, mWirelessTxFlag : 0
+12-29 13:10:22.790  2379  2950 W HwBatteryService: need return. Invalid value: -1
+12-29 13:10:22.790  2379  2950 D HwBatteryService: setHwChargeTimeRemaining, time = -1 String time: -1
+12-29 13:10:22.795  2379  2950 I HwBatteryService: power_ui state= 1 mQuickChargeStatus=1
+12-29 13:10:22.795  2379  2950 I HwBatteryService: handleWirelessTxStatus
+12-29 13:10:22.795  2379  2950 I HwBatteryService: switch not open, return, mWirelessTxFlag : 0
+12-29 13:10:22.795  2379  2950 W HwBatteryService: need return. Invalid value: -1
+12-29 13:10:22.795  2379  2950 D HwBatteryService: setHwChargeTimeRemaining, time = -1 String time: -1
+12-29 13:10:22.797  1563  1563 I android.hardware.health@2.1-service: health capacity_level=FULL
+12-29 13:10:22.805  2379  3222 I BatteryService: Processing new values: info={chargerAcOnline=true,chargerUsbOnline=false,chargerWirelessOnline=false,maxChargingCurrent=2000000,maxChargingVoltage=5000000,batteryStatus=2=CHARGING,batteryHealth=2=GOOD,batteryPresent=true,batteryLevel=100,batteryVoltage=4419,batteryTemperature=220,batteryFullCharge=5180000,batteryChargeCounter=5111,batteryTechnology=Li-ion,batteryCapacityLevel=5=FULL,chargerDockOnline=false}, mBatteryLevelCritical=false, mPlugType=1, mLastPlugType=1
+12-29 13:10:22.806  2379  3222 I BatteryService: check conditions changed
+12-29 13:10:22.806  1563  1563 I android.hardware.health@2.1-service: health capacity_level=FULL
+12-29 13:10:22.809  2379  3222 I BatteryService: Processing new values: info={chargerAcOnline=true,chargerUsbOnline=false,chargerWirelessOnline=false,maxChargingCurrent=2000000,maxChargingVoltage=5000000,batteryStatus=2=CHARGING,batteryHealth=2=GOOD,batteryPresent=true,batteryLevel=100,batteryVoltage=4419,batteryTemperature=220,batteryFullCharge=5180000,batteryChargeCounter=5111,batteryTechnology=Li-ion,batteryCapacityLevel=5=FULL,chargerDockOnline=false}, mBatteryLevelCritical=false, mPlugType=1, mLastPlugType=1
+12-29 13:10:22.809  2379  3222 I BatteryService: check conditions changed
+12-29 13:10:22.874  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3211777682230, lux=21, cct=211, aod=1542
+12-29 13:10:22.920  2379  4565 E AwareLog: AwareStartupDelayPolicy: AwareStartupDelayPolicy is not enable!
+12-29 13:10:22.924  2379  4565 E AwareLog: AwareMem_MemReader: get fileCache from meminfo_lite error!
+12-29 13:10:22.961  3517  4399 I AppManager: 28446 dead, remove view state.
+12-29 13:10:22.984  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3211887555667, lux=21, cct=212, aod=1542
+12-29 13:10:23.094  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3211997526813, lux=21, cct=211, aod=1542
+12-29 13:10:23.194  1714  1894 I Scheduler: boostTimerCallback timer change to TimerState: Expired
+12-29 13:10:23.204  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3212107565771, lux=21, cct=212, aod=1542
+12-29 13:10:23.216 28302 28302 I AwareBitmapCacher: init lrucache size: 2097152 pid=28302
+12-29 13:10:23.230 28302 28302 D HwGalleryCacheManagerImpl: mIsEffect:false
+12-29 13:10:23.314  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3212217509157, lux=20, cct=212, aod=1542
+12-29 13:10:23.340  1714  1784 I VSyncReactor: startPeriodTransitionInternal newPeriod:16666666
+12-29 13:10:23.352  1714  1874 I VSyncReactor: addHwVsyncTimestamp periodConfirmed. hwcVsyncPeriod:16666666
+12-29 13:10:23.368  1714  1895 I Scheduler: idleTimerCallback timer change to TimerState: Reset
+12-29 13:10:23.371  1714  1714 I Scheduler: applyPolicy: scored layer size: 1
+12-29 13:10:23.371  1714  1714 I Scheduler: applyPolicy: layerName com.hihonor.android.launcher/com.hihonor.android.launcher.drawer.DrawerLauncher#589, type Default, desiredRefreshRate 60.00
+12-29 13:10:23.373  1986  2471 W ServiceManager: Waited one second for vendor.qti.data.qmsservice.IQmsService (is service started? are binder threads started and available?)
+12-29 13:10:23.374   977   977 I vndservicemanager: Since 'vendor.qti.data.qmsservice.IQmsService' could not be found, trying to start it as a lazy AIDL service
+12-29 13:10:23.376   977 28447 W libc    : Unable to set property "ctl.interface_start" to "aidl/vendor.qti.data.qmsservice.IQmsService": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-29 13:10:23.377   977 28447 I vndservicemanager: Tried to start aidl service vendor.qti.data.qmsservice.IQmsService as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+12-29 13:10:23.424  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3212327521657, lux=21, cct=212, aod=1542
+12-29 13:10:23.492 24494 24519 E bms_file: file /sys/class/hw_power/charger/direct_charger/direct_charge_succ is invalid
+12-29 13:10:23.493 24494 24519 E bms_file: file /sys/class/hw_power/charger/direct_charger_hsc/direct_charge_succ is invalid
+12-29 13:10:23.496 24494 24519 E bms_file: file /sys/class/hw_power/charger/direct_charger/direct_charge_succ is invalid
+12-29 13:10:23.497 24494 24519 E bms_file: file /sys/class/hw_power/charger/direct_charger_hsc/direct_charge_succ is invalid
+12-29 13:10:23.507 24494 24519 E bms_file: file /sys/class/backlight/panel1-backlight/brightness is invalid
+12-29 13:10:23.512 24494 24519 E bms_file: file /sys/class/hw_power/charger/direct_charger/direct_charge_succ is invalid
+12-29 13:10:23.514 24494 24519 E bms_file: file /sys/class/hw_power/charger/direct_charger_hsc/direct_charge_succ is invalid
+12-29 13:10:23.514 24494 24519 I bms_behavior: monitor interval count 116
+12-29 13:10:23.534  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3212437467907, lux=21, cct=213, aod=1542
+12-29 13:10:23.568  1714  1895 I Scheduler: idleTimerCallback timer change to TimerState: Expired
+12-29 13:10:23.644  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3212547490823, lux=21, cct=213, aod=1542
+12-29 13:10:23.754  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3212657689209, lux=21, cct=214, aod=1542
+12-29 13:10:23.811  3490  3718 D IpClient/wlan0: interfaceLinkStateChanged: ifindex 16 up
+12-29 13:10:23.864  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3212767682646, lux=21, cct=214, aod=1542
+12-29 13:10:23.975  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3212877674886, lux=21, cct=213, aod=1542
+12-29 13:10:24.084  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3212987548948, lux=20, cct=213, aod=1542
+12-29 13:10:24.173  1714  4718 I SurfaceFlinger: reportLayerInfo: mLayersWithBufferCount:3, mNumLayers:134
+12-29 13:10:24.194  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3213097619000, lux=21, cct=213, aod=1542
+12-29 13:10:24.206  3546  3872 D Booster_TelephonyState: updateLteSignalStrengthFromProp[0], lteRsrp:-89 lteRsrq:-18 lteSinr:0
+12-29 13:10:24.207  3546  3876 I Booster_OllieObserver: notify registrants event: EVENT_SIGNAL_STRENGTHS_CHANGED
+12-29 13:10:24.209  3546  3874 D Booster_LinkCapEvaluation[0]: checkWeakSignalAndLowSnr,networkType:3 LteRsrp:-89 LteRsrq:-18 LteSinr:0
+12-29 13:10:24.304  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3213207531425, lux=20, cct=212, aod=1542
+12-29 13:10:24.359  2379  3137 E HwQoEJNI: sendQoeCmd. open monitor_fd error
+12-29 13:10:24.375  1986  2471 W ServiceManager: Waited one second for vendor.qti.data.qmsservice.IQmsService (is service started? are binder threads started and available?)
+12-29 13:10:24.376   977   977 I vndservicemanager: Since 'vendor.qti.data.qmsservice.IQmsService' could not be found, trying to start it as a lazy AIDL service
+12-29 13:10:24.379   977 28448 W libc    : Unable to set property "ctl.interface_start" to "aidl/vendor.qti.data.qmsservice.IQmsService": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-29 13:10:24.380   977 28448 I vndservicemanager: Tried to start aidl service vendor.qti.data.qmsservice.IQmsService as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+12-29 13:10:24.415  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3213317692363, lux=21, cct=212, aod=1542
+12-29 13:10:24.524  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3213427724863, lux=20, cct=211, aod=1542
+12-29 13:10:24.634  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3213537643457, lux=20, cct=210, aod=1542
+12-29 13:10:24.732  2379  3137 E HwQoEJNI: sendQoeCmd. open monitor_fd error
+12-29 13:10:24.732  2379  3137 E TcpInfoMonitor: error, current tcpInfo result is null!
+12-29 13:10:24.745  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3213647684967, lux=20, cct=209, aod=1542
+12-29 13:10:24.854  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3213757654082, lux=20, cct=208, aod=1542
+12-29 13:10:24.944  7211  7469 I native  : I0000 00:00:1798546224.943824    7469 soda_async_impl.cc:1464] Current audio timestamp: 1798546224808410
+12-29 13:10:24.964  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3213867664134, lux=20, cct=208, aod=1542
+12-29 13:10:24.972  1576 27987 I sensors-hal: handle_sns_client_event:437, accel_sample(accelcal_available:0): ts=3213763371373 ns; value = [-0.282866, 0.321610, 9.971500], status=3
+12-29 13:10:24.976  7211  7622 W ProxyAndroidLoggerBackend: Too many Flogger logs received before configuration. Dropping old logs.
+12-29 13:10:25.074  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3213977650644, lux=20, cct=207, aod=1542
+12-29 13:10:25.160  2379  4565 E AwareLog: AwareStartupDelayPolicy: AwareStartupDelayPolicy is not enable!
+12-29 13:10:25.162  2379  4565 E AwareLog: AwareMem_MemReader: get fileCache from meminfo_lite error!
+12-29 13:10:25.184  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3214087662259, lux=20, cct=206, aod=1542
+12-29 13:10:25.295  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3214197671686, lux=20, cct=206, aod=1542
+12-29 13:10:25.336  2379  3137 I WifiEnhanceMonitor: getPrimaryWifiInfo: primaryWifiInfo from WifiManager
+12-29 13:10:25.377  1986  2471 W ServiceManager: Waited one second for vendor.qti.data.qmsservice.IQmsService (is service started? are binder threads started and available?)
+12-29 13:10:25.378   977   977 I vndservicemanager: Since 'vendor.qti.data.qmsservice.IQmsService' could not be found, trying to start it as a lazy AIDL service
+12-29 13:10:25.381   977 28450 W libc    : Unable to set property "ctl.interface_start" to "aidl/vendor.qti.data.qmsservice.IQmsService": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-29 13:10:25.382   977 28450 I vndservicemanager: Tried to start aidl service vendor.qti.data.qmsservice.IQmsService as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+12-29 13:10:25.404  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3214307653926, lux=20, cct=206, aod=1542
+12-29 13:10:25.417  2379  3330 I SelfCureNoInternetMonitor: try trigger Arp probe! rssiLevel = 4, mIsScreenOn ? true
+12-29 13:10:25.425  2379  3330 D wifiserviceimpl: netmask =16777215
+12-29 13:10:25.446  2379  3330 D ArpUtills: getGateWayArpResult:Pair{true 17}
+12-29 13:10:25.446  2379  3330 I SelfCureNoInternetMonitor: arp probe triggered. isArpReachable? true
+12-29 13:10:25.446  2379  3330 D SelfCureNoInternetMonitor: Arp brobe count is: 47
+12-29 13:10:25.514  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3214417673769, lux=20, cct=206, aod=1542
+12-29 13:10:25.548  2379  3144 I WifiNl80211Manager: Noise: 0, Snr: -1, Chload: -1, rssi: -65, txBitrate: 58, rxBitrate: 72, frequency: 2412, UlDelay: -1, currentTxBytes: 24971923, currentTxPackets: 202378, currentTxFailed: 9, currentRxBytes: 333798449, currentRxPackets: 279779
+12-29 13:10:25.549  2379  3144 D WifiEnhanceUtils: isGmsBuildin is true
+12-29 13:10:25.549  2379  3144 D WifiEnhanceUtils: nowParts is [5, 10]
+12-29 13:10:25.549  2379  3144 D WifiClientModeImpl: noise 0 snr -1 chload -1 ulDelay -1
+12-29 13:10:25.549  2379  3144 D WifiClientModeImpl: smoothTxLinkSpeed 58 signalPoolTxSpeed 58 mloTxSpeed 0
+12-29 13:10:25.568  2379  2516 D ZrHung.AppEyeTransparentWindow: handleMessage CHECK_TRANS_WINDOW_ERROR_MSG
+12-29 13:10:25.586  3599  4073 I Process : Sending signal. PID: 3599 SIG: 10
+12-29 13:10:25.587  3599  3608 I ndroid.systemui: Thread[2,tid=3608,WaitingInMainSignalCatcherLoop,Thread*=0xb40000781b200000,peer=0x20039d0,"Signal Catcher"]: reacting to signal 10
+12-29 13:10:25.587  3599  3608 I ndroid.systemui: 
+12-29 13:10:25.587  3599  3608 I ndroid.systemui: SIGUSR1 forcing GC (no HPROF) and profile save
+12-29 13:10:25.624  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3214527607728, lux=20, cct=206, aod=1542
+12-29 13:10:25.632  3599  3813 W ExHandler: BgThread running too long, use 45 { when=-45ms callback=com.android.systemui.utils.analyze.MemUtils$RunnableEx$1 target=com.hihonor.keyguard.basetype.ExHandler }
+12-29 13:10:25.648  3599  3813 W ExHandler: BgThread running too long, use 17 { when=-17ms callback=com.android.systemui.utils.analyze.MemUtils$1 target=com.hihonor.keyguard.basetype.ExHandler }
+12-29 13:10:25.697  3599  3608 I ndroid.systemui: Explicit concurrent mark compact GC freed 4477KB AllocSpace bytes, 1(20KB) LOS objects, 25% free, 19MB/26MB, paused 547us,4.392ms total 109.697ms
+12-29 13:10:25.698  1714  1895 I Scheduler: idleTimerCallback timer change to TimerState: Reset
+12-29 13:10:25.711  1714  1714 I Layer   : ~Layer layername: NotificationShade#596 address = 0xb40000794e7d9800
+12-29 13:10:25.711  1714  1714 I SurfaceFlinger: [onLayerDestroyed] [NotificationShade#596] address:0xb40000794e7d9800 has destroyed
+12-29 13:10:25.713  1714  1714 I Scheduler: applyPolicy: scored layer size: 0
+12-29 13:10:25.729  3599  3608 W ndroid.systemui: Failed to flush directory /data/misc/profiles/cur/0/com.android.systemui: Permission denied
+12-29 13:10:25.728  3599  3599 W com.android.systemui: type=1400 audit(0.0:7083): avc:  denied  { read } for  comm=5369676E616C2043617463686572 name="com.android.systemui" dev="dm-26" ino=3053 scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:user_profile_data_file:s0 tclass=dir permissive=0
+12-29 13:10:25.734  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3214637537155, lux=20, cct=206, aod=1542
+12-29 13:10:25.826  3827  3827 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.telemetry.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-29 13:10:25.844  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3214747557363, lux=20, cct=206, aod=1542
+12-29 13:10:25.898  1714  1895 I Scheduler: idleTimerCallback timer change to TimerState: Expired
+12-29 13:10:25.925 28375 28451 D ProfileInstaller: Skipping profile installation for com.hihonor.android.pushagent
+12-29 13:10:25.954  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3214857562103, lux=20, cct=206, aod=1542
+12-29 13:10:26.009  2086  2137 E AwareLog: iawared: ChangePropertyContent open /proc/sys/net/ipv4/netqos_limit fail errno(2)!
+12-29 13:10:26.064  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3214967616582, lux=20, cct=207, aod=1542
+12-29 13:10:26.174  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3215077713613, lux=20, cct=207, aod=1542
+12-29 13:10:26.208  3546  3872 D Booster_TelephonyState: updateLteSignalStrengthFromProp[0], lteRsrp:-89 lteRsrq:-18 lteSinr:0
+12-29 13:10:26.251  3546  3878 I SmartDualCardSM: IdleState:got msg.what=EVENT_HARD_SWITCH_CONDITION_CHECK
+12-29 13:10:26.284  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3215187694186, lux=20, cct=207, aod=1542
+12-29 13:10:26.347  1714  1784 I VSyncReactor: startPeriodTransitionInternal newPeriod:16666666
+12-29 13:10:26.360  1714  1874 I VSyncReactor: addHwVsyncTimestamp periodConfirmed. hwcVsyncPeriod:16666666
+12-29 13:10:26.366  3599  3599 D Choreographer: still have 1 traversal callbacks
+12-29 13:10:26.373  1714  1895 I Scheduler: idleTimerCallback timer change to TimerState: Reset
+12-29 13:10:26.379  1714  1714 I Scheduler: applyPolicy: scored layer size: 0
+12-29 13:10:26.379  1986  2471 W ServiceManager: Waited one second for vendor.qti.data.qmsservice.IQmsService (is service started? are binder threads started and available?)
+12-29 13:10:26.380   977   977 I vndservicemanager: Since 'vendor.qti.data.qmsservice.IQmsService' could not be found, trying to start it as a lazy AIDL service
+12-29 13:10:26.383   977 28452 W libc    : Unable to set property "ctl.interface_start" to "aidl/vendor.qti.data.qmsservice.IQmsService": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-29 13:10:26.383   977 28452 I vndservicemanager: Tried to start aidl service vendor.qti.data.qmsservice.IQmsService as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+12-29 13:10:26.394  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3215297651373, lux=20, cct=207, aod=1542
+12-29 13:10:26.488  2379  3197 D DeviceStorageMonitorService: Start to check the low storage threshold
+12-29 13:10:26.490  2379  3197 I DeviceStorageMonitorService: totalBytes:239398289408; usableBytes: 19247894528
+12-29 13:10:26.490  2379  3197 D DeviceStorageMonitorService: updateNotifications  oldLevel:0,newLevel0
+12-29 13:10:26.504  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3215407605540, lux=20, cct=207, aod=1542
+12-29 13:10:26.574  1714  1895 I Scheduler: idleTimerCallback timer change to TimerState: Expired
+12-29 13:10:26.614  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3215517727780, lux=20, cct=207, aod=1542
+12-29 13:10:26.724  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3215627602051, lux=20, cct=207, aod=1542
+12-29 13:10:26.834  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3215737595592, lux=20, cct=206, aod=1542
+12-29 13:10:26.944  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3215847616061, lux=20, cct=206, aod=1542
+12-29 13:10:27.054  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3215957590644, lux=20, cct=205, aod=1542
+12-29 13:10:27.164  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3216067566946, lux=20, cct=205, aod=1542
+12-29 13:10:27.265  2062  2062 E Thermal-daemon:hn_thermal: [shell_front] tempNew :22  tempOld :23
+12-29 13:10:27.265  2062  2062 E Thermal-daemon:hn_thermal: [minor_pa] tempNew :23  tempOld :22
+12-29 13:10:27.266  2062  2062 E Thermal-daemon:hn_thermal: [pa_0] tempNew :23  tempOld :22
+12-29 13:10:27.266  2062  2062 E Thermal-daemon:hn_thermal: [ap] tempNew :24  tempOld :23
+12-29 13:10:27.274  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3216177534238, lux=20, cct=204, aod=1542
+12-29 13:10:27.371  2379  3137 E HwQoEJNI: sendQoeCmd. open monitor_fd error
+12-29 13:10:27.381  1986  2471 W ServiceManager: Waited one second for vendor.qti.data.qmsservice.IQmsService (is service started? are binder threads started and available?)
+12-29 13:10:27.382   977   977 I vndservicemanager: Since 'vendor.qti.data.qmsservice.IQmsService' could not be found, trying to start it as a lazy AIDL service
+12-29 13:10:27.384  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3216287627832, lux=20, cct=205, aod=1542
+12-29 13:10:27.385   977 28453 W libc    : Unable to set property "ctl.interface_start" to "aidl/vendor.qti.data.qmsservice.IQmsService": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-29 13:10:27.386   977 28453 I vndservicemanager: Tried to start aidl service vendor.qti.data.qmsservice.IQmsService as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+12-29 13:10:27.495  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3216397671530, lux=20, cct=205, aod=1542
+12-29 13:10:27.604  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3216507592155, lux=20, cct=205, aod=1542
+12-29 13:10:27.714  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3216617587103, lux=20, cct=205, aod=1542
+12-29 13:10:27.824  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3216727597988, lux=20, cct=206, aod=1542
+12-29 13:10:27.882  2379  2506 I AppEyeFwkBlock: do monitor
+12-29 13:10:27.934  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3216837619915, lux=20, cct=206, aod=1542
+12-29 13:10:28.044  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3216947565853, lux=20, cct=207, aod=1542
+12-29 13:10:28.154  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3217057613248, lux=20, cct=208, aod=1542
+12-29 13:10:28.211  3546  3872 D Booster_TelephonyState: updateLteSignalStrengthFromProp[0], lteRsrp:-89 lteRsrq:-18 lteSinr:0
+12-29 13:10:28.264  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3217167480748, lux=20, cct=208, aod=1542
+12-29 13:10:28.274  2379  4565 E AwareLog: AwareMem_MemReader: get fileCache from meminfo_lite error!
+12-29 13:10:28.337  2379  3137 I WifiEnhanceMonitor: getPrimaryWifiInfo: primaryWifiInfo from WifiManager
+12-29 13:10:28.374  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3217277400748, lux=20, cct=209, aod=1542
+12-29 13:10:28.383  1986  2471 W ServiceManager: Waited one second for vendor.qti.data.qmsservice.IQmsService (is service started? are binder threads started and available?)
+12-29 13:10:28.384   977   977 I vndservicemanager: Since 'vendor.qti.data.qmsservice.IQmsService' could not be found, trying to start it as a lazy AIDL service
+12-29 13:10:28.385   977 28461 W libc    : Unable to set property "ctl.interface_start" to "aidl/vendor.qti.data.qmsservice.IQmsService": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-29 13:10:28.386   977 28461 I vndservicemanager: Tried to start aidl service vendor.qti.data.qmsservice.IQmsService as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+12-29 13:10:28.484  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3217387671217, lux=20, cct=209, aod=1542
+12-29 13:10:28.516 24494 24519 E bms_file: file /sys/class/hw_power/charger/direct_charger/direct_charge_succ is invalid
+12-29 13:10:28.517 24494 24519 E bms_file: file /sys/class/hw_power/charger/direct_charger_hsc/direct_charge_succ is invalid
+12-29 13:10:28.520 24494 24519 E bms_file: file /sys/class/hw_power/charger/direct_charger/direct_charge_succ is invalid
+12-29 13:10:28.520 24494 24519 E bms_file: file /sys/class/hw_power/charger/direct_charger_hsc/direct_charge_succ is invalid
+12-29 13:10:28.524 24494 24519 E bms_file: file /sys/class/backlight/panel1-backlight/brightness is invalid
+12-29 13:10:28.526 24494 24519 E bms_file: file /sys/class/hw_power/charger/direct_charger/direct_charge_succ is invalid
+12-29 13:10:28.527 24494 24519 E bms_file: file /sys/class/hw_power/charger/direct_charger_hsc/direct_charge_succ is invalid
+12-29 13:10:28.527 24494 24519 I bms_behavior: monitor interval count 117
+12-29 13:10:28.563  2379  3144 I WifiNl80211Manager: Noise: 0, Snr: -1, Chload: -1, rssi: -65, txBitrate: 58, rxBitrate: 72, frequency: 2412, UlDelay: -1, currentTxBytes: 24971923, currentTxPackets: 202378, currentTxFailed: 9, currentRxBytes: 333798449, currentRxPackets: 279779
+12-29 13:10:28.563  2379  3144 D WifiEnhanceUtils: isGmsBuildin is true
+12-29 13:10:28.563  2379  3144 D WifiEnhanceUtils: nowParts is [5, 10]
+12-29 13:10:28.563  2379  3144 D WifiClientModeImpl: noise 0 snr -1 chload -1 ulDelay -1
+12-29 13:10:28.563  2379  3144 D WifiClientModeImpl: smoothTxLinkSpeed 58 signalPoolTxSpeed 58 mloTxSpeed 0
+12-29 13:10:28.570  3599  3599 I HnWifiViewBinder: wifiInOutState:0
+12-29 13:10:28.575  1714  1784 I VSyncReactor: startPeriodTransitionInternal newPeriod:16666666
+12-29 13:10:28.582  1714  1874 I VSyncReactor: addHwVsyncTimestamp periodConfirmed. hwcVsyncPeriod:16666666
+12-29 13:10:28.583  2379  2968 D ActivityManager: freezing 28302 idm.internet.download.manager
+12-29 13:10:28.586  2379  3172 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-29 13:10:28.587  2379  3172 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-29 13:10:28.587  2379  3172 D InetDiagMessage: Destroyed live tcp sockets for uids={10235} in 3ms
+12-29 13:10:28.588  1714  1895 I Scheduler: idleTimerCallback timer change to TimerState: Reset
+12-29 13:10:28.594  1576 27978 I sensors-hal: handle_sns_std_sensor_event:199, ambient_light_event: ts = 3217497621998, lux=20, cct=209, aod=1542
+12-29 13:10:28.601  1714  1714 I Scheduler: applyPolicy: scored layer size: 0

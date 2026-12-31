@@ -1,0 +1,35 @@
+=== pre-retry2 snapshot ===
+whoami=uid=0(root) gid=0(root) groups=0(root),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r),1078(ext_data_rw),1079(ext_obb_rw),3001(net_bt_admin),3002(net_bt),3003(inet),3006(net_bw_stats),3009(readproc),3011(uhid),3012(readtracefs) context=u:r:ksu:s0
+boot_id=e65192a3-ddf7-4141-8bea-f719f27d77de
+selinux=Enforcing
+vbstate=green
+zygote=1440 1441
+system_server=2379
+surfaceflinger=1714
+init.svc.zygote=running
+init.svc.system_server=
+--- hl mounts ---
+NO_HL_MOUNTS
+--- hl loops ---
+NO_HL_LOOPS
+--- out manifest ---
+d4294b747f97d0c128539f85d6f9d789c85acb4f04fbbca15a424441cd7ddfdc  /data/local/tmp/honorlineage/out/manifest.sha256
+1094af6780d6024fba73948b61194fa863e6309ea2451e44f61d4c64912c91d5  /data/local/tmp/honorlineage/out/hl_wd
+--- runtime hashes ---
+ac93479efa50a3cb1dd26a065e4403c23f1d06bec1da4e32aed1198251c6deb0  /data/local/tmp/honorlineage/runtime/switch.sh
+42880e4af4071a5715fb82936a5d14e258ef38dd6517e775dab1cb2d4fdb2d7c  /data/local/tmp/honorlineage/runtime/inner.sh
+14c33fce914316be770d5040f0aec49175b27973f4c51b127493c19aefc27834  /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+444d2a3fee6937fd20622ffe0ad6286127bd09141e217ac8fe79e0cbcbb97254  /data/local/tmp/honorlineage/runtime/prepare.sh
+--- defaults ---
+36:HL_WATCHDOG_EXCEPTION_APPROVED=0
+--- crashlogs ---
+c5655fb30756da4ef98edef054ab05e90804d591f7c2bcba15450fd52b8903cb  /data/local/tmp/honorlineage/crash_dmesg.log
+9dab44596943e80bf11ec2a5448504d0e3c67bd21efb66272084b209c59212b9  /data/local/tmp/honorlineage/crash_logcat_tail.log
+--- lock/lease ---
+ls: /data/local/tmp/honorlineage/.hl.lock: No such file or directory
+ls: /data/local/tmp/honorlineage/host_backup/watchdog*: No such file or directory
+ls: /data/local/tmp/honorlineage/host_backup/session_active: No such file or directory
+--- audit_lost ---
+[ 3757.547358] audit: audit_lost=4739 audit_rate_limit=5 audit_backlog_limit=64
+--- avc count dmesg ---
+2

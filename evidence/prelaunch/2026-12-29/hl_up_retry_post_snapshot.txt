@@ -1,0 +1,138 @@
+check_utc=2026-12-29T11:18:07Z
+--- adb devices ---
+List of devices attached
+[REDACTED_DEVICE_SERIAL]	device
+
+--- get-state ---
+device
+ADB_STATE_RC=0
+--- snapshot if alive ---
+date=2026-12-29T11:18:06Z
+boot_id=e65192a3-ddf7-4141-8bea-f719f27d77de
+uptime=75.55 99.47
+getenforce=Enforcing
+--- pids
+zygote64=1440
+zygote=1441
+system_server=2379
+netd=1439
+surfaceflinger=1714
+hlinstld=none
+hl_wd=none
+--- mounts
+167 42 0:31 / /dev/binderfs rw,relatime shared:36 - binder binder rw,max=1048576,stats=global
+--- hl procs
+none
+--- markers
+/data/local/tmp/honorlineage/.hl.lock /data/local/tmp/honorlineage/watchdog_status 
+--- lock
+--- /data/local/tmp/honorlineage/.hl.lock/boot_id
+42c99267-22dd-4069-8739-63f5d9a2b498
+--- /data/local/tmp/honorlineage/.hl.lock/pid
+25571
+--- guest_boot.log
+[inner] Pivoting root to /data/local/tmp/honorlineage/rootfs...
+mount: /: Permission denied
+pivot_root: No such file or directory
+mount: mounting . on . failed: Permission denied
+pivot_root: No such file or directory
+[inner] FATAL: pivot_root failed
+--- switch.log filtered
+66:[15:51:33] [switch] prepare-only teardown: unmounting/detaching staging (host services untouched)
+67:[15:51:35] [switch] PREPARE_ONLY TEARDOWN: clean (no staging mounts/loops)
+68:[15:51:35] [switch] PREPARE_ONLY: teardown complete; staging mounts/loops verified clean.
+69:[16:02:46] [switch] SELinux policy preflight passed (strict parse)
+70:[16:02:46] [switch] Running prepare.sh...
+71:[16:03:17] [switch] prepare-only teardown: unmounting/detaching staging (host services untouched)
+72:[16:03:20] [switch] PREPARE_ONLY TEARDOWN: clean (no staging mounts/loops)
+73:[16:03:20] [switch] PREPARE_ONLY: teardown complete; staging mounts/loops verified clean.
+74:[17:21:10] [switch] SELinux policy preflight passed (strict parse)
+75:[17:21:10] [switch] Running prepare.sh...
+76:[17:21:39] [switch] prepare-only teardown: unmounting/detaching staging (host services untouched)
+77:[17:21:42] [switch] PREPARE_ONLY TEARDOWN: clean (no staging mounts/loops)
+78:[17:21:42] [switch] PREPARE_ONLY: teardown complete; staging mounts/loops verified clean.
+79:[17:44:09] [switch] SELinux policy preflight passed (strict parse)
+80:[17:44:09] [switch] Running prepare.sh...
+81:[17:44:40] [switch] prepare-only teardown: unmounting/detaching staging (host services untouched)
+82:[17:44:43] [switch] PREPARE_ONLY TEARDOWN: clean (no staging mounts/loops)
+83:[17:44:43] [switch] PREPARE_ONLY: teardown complete; staging mounts/loops verified clean.
+84:[18:20:22] [switch] SELinux policy preflight passed (strict parse)
+85:[18:20:22] [switch] Running prepare.sh...
+86:[18:20:51] [switch] prepare-only teardown: unmounting/detaching staging (host services untouched)
+87:[18:20:52] [switch] PREPARE_ONLY TEARDOWN: clean (no staging mounts/loops)
+88:[18:20:52] [switch] PREPARE_ONLY: teardown complete; staging mounts/loops verified clean.
+89:[18:30:06] [switch] SELinux policy preflight passed (strict parse)
+90:[18:30:06] [switch] Running prepare.sh...
+91:[18:30:36] [switch] prepare-only teardown: unmounting/detaching staging (host services untouched)
+92:[18:30:37] [switch] PREPARE_ONLY TEARDOWN: clean (no staging mounts/loops)
+93:[18:30:37] [switch] PREPARE_ONLY: teardown complete; staging mounts/loops verified clean.
+94:[11:22:55] [switch] SELinux policy preflight passed (strict parse)
+95:[11:22:56] [switch] Running prepare.sh...
+97:[11:23:02] [switch] Stopping host framework (guest_audio=0 guest_camera=0 guest_media=0)...
+98:[11:23:06] [switch] Snapshotting quiescent host credential state...
+99:[11:23:08] [switch] Launching guest LineageOS 23.2 container (inner.sh, HL_FORCE_JIT_ZYGOTE=1)...
+2778:[11:23:08] [switch] Applied SELinux policy rules from /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+2779:[11:23:08] [switch] Verified hl_guest_enter transition (hl_launcher enforcing)
+2780:[11:23:09] [switch] Guest container launched. Logs: /data/local/tmp/honorlineage/guest_boot.log
+2781:[11:23:09] [failsafe] inner.sh exited (rc=1)
+2782:[11:23:12] [failsafe] Auto-returning to MagicOS 10 in-place...
+2783:[11:23:12] [return] Starting return to MagicOS 10 (inplace=1, guest_only=0)...
+2784:[11:23:13] [return] Killed 0 guest process(es) in pass 1
+2785:[11:23:15] [return] Killed 0 guest process(es) in pass 2
+2787:[11:23:18] [return] Restored normal charging & stock speed defaults (hl_charge.sh)
+2788:[11:23:18] [return] In-place Gate A passed. Restarting MagicOS 10 framework...
+2789:[11:23:25] [return] MagicOS 10 system_server restored in-place (pid=16279).
+2790:[12:16:12] [switch] SELinux policy preflight passed (strict parse)
+2791:[12:16:12] [switch] Running prepare.sh...
+2793:[12:16:17] [switch] Stopping host framework (guest_audio=0 guest_camera=0 guest_media=0)...
+2794:[12:16:20] [switch] Snapshotting quiescent host credential state...
+2795:[12:16:22] [switch] Launching guest LineageOS 23.2 container (inner.sh, HL_FORCE_JIT_ZYGOTE=1)...
+5474:[12:16:23] [switch] Applied SELinux policy rules from /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+5475:[12:16:23] [switch] Verified hl_guest_enter transition (hl_launcher enforcing)
+5476:[12:16:23] [switch] Guest container launched. Logs: /data/local/tmp/honorlineage/guest_boot.log
+5477:[12:16:23] [failsafe] inner.sh exited (rc=1)
+5478:[12:16:26] [failsafe] Auto-returning to MagicOS 10 in-place...
+5479:[12:16:27] [return] Starting return to MagicOS 10 (inplace=1, guest_only=0)...
+5480:[12:16:27] [return] Killed 0 guest process(es) in pass 1
+5481:[12:16:29] [return] Killed 0 guest process(es) in pass 2
+5483:[12:16:33] [return] Restored normal charging & stock speed defaults (hl_charge.sh)
+5484:[12:16:33] [return] In-place Gate A passed. Restarting MagicOS 10 framework...
+5485:[12:16:39] [return] MagicOS 10 system_server restored in-place (pid=26171).
+--- return.log
+[11:23:12] [return] Starting return to MagicOS 10 (inplace=1, guest_only=0)...
+[11:23:13] [return] Killed 0 guest process(es) in pass 1
+[11:23:15] [return] Killed 0 guest process(es) in pass 2
+[11:23:18] [return] Restored normal charging & stock speed defaults (hl_charge.sh)
+[11:23:18] [return] In-place Gate A passed. Restarting MagicOS 10 framework...
+[11:23:25] [return] MagicOS 10 system_server restored in-place (pid=16279).
+[12:16:27] [return] Starting return to MagicOS 10 (inplace=1, guest_only=0)...
+[12:16:27] [return] Killed 0 guest process(es) in pass 1
+[12:16:29] [return] Killed 0 guest process(es) in pass 2
+[12:16:33] [return] Restored normal charging & stock speed defaults (hl_charge.sh)
+[12:16:33] [return] In-place Gate A passed. Restarting MagicOS 10 framework...
+[12:16:39] [return] MagicOS 10 system_server restored in-place (pid=26171).
+--- watchdog_status
+none
+--- config flag
+36:HL_WATCHDOG_EXCEPTION_APPROVED=0
+--- crashlogs
+== /data/local/tmp/crashlogs
+c996f0304e9920461c9fd0e9154fed7bfea80def0f4bfc9dcea4edbbd8e842b7  /data/local/tmp/crashlogs/dmesg.log
+68a75df932ba393a3a8ed7564ade7517450d06f7d10ad2b6b778d77d8cade2e7  /data/local/tmp/crashlogs/dmesg_snapshot.txt
+571c7e99db887d85997097f8a2db2ce162ed9a2b99f8cd1a3174054cff9622d5  /data/local/tmp/crashlogs/dryrun.out
+sha256sum: /data/local/tmp/crashlogs/logcat.log: Permission denied
+415bbd15681b42a4baa3bd11e1c3a98486a996a2c29b68fc48d1e0c0f39cb11f  /data/local/tmp/crashlogs/logcat_snapshot.txt
+sha256sum: /data/local/tmp/crashlogs/run2_logcat.log: Permission denied
+sha256sum: /data/local/tmp/crashlogs/run_logcat.log: Permission denied
+== /data/local/tmp/crashlogs_prev
+8c92d5d97c2f70fa3b5910bd811741d836b6aa8379279cf089b4cf28fa6affb4  /data/local/tmp/crashlogs_prev/dmesg.log
+68a75df932ba393a3a8ed7564ade7517450d06f7d10ad2b6b778d77d8cade2e7  /data/local/tmp/crashlogs_prev/dmesg_snapshot.txt
+2cf2cf01650472ee4a01d147834a258f8134b50f3a0f5cd26db5e2f9258a79a5  /data/local/tmp/crashlogs_prev/dryrun.out
+5525854346550b30ac4b4ea7ffdb3f1c40cd37183414379e62bbb1a4efd3fffe  /data/local/tmp/crashlogs_prev/logcat.log
+415bbd15681b42a4baa3bd11e1c3a98486a996a2c29b68fc48d1e0c0f39cb11f  /data/local/tmp/crashlogs_prev/logcat_snapshot.txt
+== /data/local/tmp/crashlogs_bootprev
+33e90a3f6d950cabd36c53547c47925780d37b381df29c493165fe83a2b77256  /data/local/tmp/crashlogs_bootprev/dmesg.log
+68a75df932ba393a3a8ed7564ade7517450d06f7d10ad2b6b778d77d8cade2e7  /data/local/tmp/crashlogs_bootprev/dmesg_snapshot.txt
+sha256sum: /data/local/tmp/crashlogs_bootprev/logcat.log: Permission denied
+415bbd15681b42a4baa3bd11e1c3a98486a996a2c29b68fc48d1e0c0f39cb11f  /data/local/tmp/crashlogs_bootprev/logcat_snapshot.txt
+SNAP_RC=0

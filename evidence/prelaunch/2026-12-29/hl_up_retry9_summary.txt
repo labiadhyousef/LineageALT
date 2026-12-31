@@ -1,0 +1,31 @@
+=== hl_up retry9 summary ===
+Result: NO-GO for guest boot. Retry9 passed the previous blockers and stopped at the heartbeat check.
+
+What passed in retry9:
+- Symlink-aware /dev/binder, /dev/hwbinder, /dev/vndbinder bind checks.
+- Private /dev/socket tmpfs mount (new socket_device mounton rule worked).
+- Per-pivot BinderFS checks; domain transition; pivot root.
+
+What failed:
+- guest_boot.log final line: "[inner] FATAL: hl_guest_heartbeat missing; refusing guest boot".
+- Secondary warnings before the failure: mkdir permission denied on /data_mirror, /data/misc/profiles,
+  /data/media/0, /storage/emulated, /mnt/user/0, and cpuctl writes.
+- The staged heartbeat file exists on host
+  (/data/local/tmp/honorlineage/data/local/hlbin/hl_guest_heartbeat, mode 0700 root:root,
+  label u:object_r:hl_heartbeat_exec:s0), but hl_launcher has no SELinux access
+  to hl_heartbeat_exec (only hl_heartbeat domain has it). So inner.sh test -x fails.
+- No AVC line for the heartbeat check itself (access check is not audited here).
+
+Auto-return:
+- failsafe captured crash_dmesg_20261229-192153.log and crash_logcat_tail_20261229-192153.log.
+- Auto-return in-place; Gate A passed; MagicOS system_server restored pid 8361 at 19:22:38 local.
+- No reboot, no adb drop, no clean_reboot. boot_id unchanged.
+
+Post state:
+- SELinux Enforcing; flash_locked=1; vbstate green; boot_completed=1; flag line 36 = 0.
+- No hl mounts/loops, no .hl.lock/session_active/watchdog_active.
+- Existing 12 crashlogs preserved; crash_count now 14 (two new timestamped captures).
+- dmesg audit_lost 24381.
+
+Next: granting hl_launcher narrow access to hl_heartbeat_exec needs a policy change, which
+was outside this GO. Review the mkdir denial warnings too. STOP for review.

@@ -1,0 +1,21 @@
+=== retry4 crashlog preservation diff ===
+date_utc=2026-12-29T13:26:40Z
+--- preserved original crashlogs (must match pre-snapshot) ---
+pre  crash_dmesg.log 50b5411a8d1276ce5f6af414defd7fe5f64af9ebde7d4b9df26649ebd2afdaef size=9046 mtime=2026-12-29 13:56
+post crash_dmesg.log
+50b5411a8d1276ce5f6af414defd7fe5f64af9ebde7d4b9df26649ebd2afdaef  /data/local/tmp/honorlineage/crash_dmesg.log
+-rw-rw-rw- 1 root root 9046 2026-12-29 13:56 /data/local/tmp/honorlineage/crash_dmesg.log
+pre  crash_logcat_tail.log eba2283379cd4a78462641f49be8fc1aa80d5ed63ec270bd8bbec4775c9f5980 size=30170 mtime=2026-12-29 13:56
+post crash_logcat_tail.log
+eba2283379cd4a78462641f49be8fc1aa80d5ed63ec270bd8bbec4775c9f5980  /data/local/tmp/honorlineage/crash_logcat_tail.log
+-rw-rw-rw- 1 root root 30170 2026-12-29 13:56 /data/local/tmp/honorlineage/crash_logcat_tail.log
+--- new timestamped crash captures (created by patched switch.sh) ---
+4b373047a16c014c6856a183b6bf52e5981a6a02263b88114dd97e6acfcbaef2  /data/local/tmp/honorlineage/crash_dmesg_20261229-142421.log
+8bae28cd767bd1b82104e78e0f37ae7100792248689c6462347f9ab2b35e9ee1  /data/local/tmp/honorlineage/crash_logcat_tail_20261229-142421.log
+-rw-rw-rw- 1 root root  9416 2026-12-29 14:24 /data/local/tmp/honorlineage/crash_dmesg_20261229-142421.log
+-rw-rw-rw- 1 root root 30965 2026-12-29 14:24 /data/local/tmp/honorlineage/crash_logcat_tail_20261229-142421.log
+--- local pulled copies hashes ---
+4b373047a16c014c6856a183b6bf52e5981a6a02263b88114dd97e6acfcbaef2  evidence/prelaunch/2026-12-29/hl_up_retry4_crash_dmesg_20261229-142421.log.txt
+8bae28cd767bd1b82104e78e0f37ae7100792248689c6462347f9ab2b35e9ee1  evidence/prelaunch/2026-12-29/hl_up_retry4_crash_logcat_tail_20261229-142421.log.txt
+old_crash_dmesg_preserved=yes
+old_crash_logcat_tail_preserved=yes

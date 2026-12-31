@@ -1,0 +1,38 @@
+=== hl_up retry8 post-state quick (2026-12-29T18:10:56Z) ===
+boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6
+selinux=Enforcing
+boot_completed=1
+flash_locked=1
+vbstate=green
+pids=26279 26253
+--- flag ---
+36:HL_WATCHDOG_EXCEPTION_APPROVED=0
+--- locks/session/watchdog ---
+ls: /data/local/tmp/honorlineage/.hl.lock: No such file or directory
+ls: /data/local/tmp/honorlineage/session_active: No such file or directory
+ls: /data/local/tmp/honorlineage/watchdog_active: No such file or directory
+ls: /data/local/tmp/honorlineage/planned_exit: No such file or directory
+--- mounts/loops ---
+--- crashlogs ---
+-rw-rw-rw- 1 root root  9046 2026-12-29 13:56 /data/local/tmp/honorlineage/crash_dmesg.log
+-rw-rw-rw- 1 root root  9416 2026-12-29 14:24 /data/local/tmp/honorlineage/crash_dmesg_20261229-142421.log
+-rw-rw-rw- 1 root root  9485 2026-12-29 14:59 /data/local/tmp/honorlineage/crash_dmesg_20261229-145914.log
+-rw-rw-rw- 1 root root  9612 2026-12-29 16:31 /data/local/tmp/honorlineage/crash_dmesg_20261229-163124.log
+-rw-rw-rw- 1 root root  9420 2026-12-29 18:23 /data/local/tmp/honorlineage/crash_dmesg_20261229-182312.log
+-rw-rw-rw- 1 root root  9616 2026-12-29 19:08 /data/local/tmp/honorlineage/crash_dmesg_20261229-190853.log
+-rw-rw-rw- 1 root root 30170 2026-12-29 13:56 /data/local/tmp/honorlineage/crash_logcat_tail.log
+-rw-rw-rw- 1 root root 30965 2026-12-29 14:24 /data/local/tmp/honorlineage/crash_logcat_tail_20261229-142421.log
+-rw-rw-rw- 1 root root 30704 2026-12-29 14:59 /data/local/tmp/honorlineage/crash_logcat_tail_20261229-145914.log
+-rw-rw-rw- 1 root root 30682 2026-12-29 16:31 /data/local/tmp/honorlineage/crash_logcat_tail_20261229-163124.log
+-rw-rw-rw- 1 root root 30758 2026-12-29 18:23 /data/local/tmp/honorlineage/crash_logcat_tail_20261229-182312.log
+-rw-rw-rw- 1 root root 30561 2026-12-29 19:08 /data/local/tmp/honorlineage/crash_logcat_tail_20261229-190853.log
+crash_count=12
+--- /dev/socket host ---
+drwxr-xr-x 14 root root u:object_r:socket_device:s0  1360 2026-12-29 19:10 /dev/socket
+total 0
+srw-rw---- 1 root           system           0 2026-12-29 19:09 AT_COMMUNICATION_SERVER
+srw-rw---- 1 root           system           0 2026-12-29 19:09 MsgHubSock
+srwxrwxr-x 1 root           system           0 2026-12-29 19:09 ZRHungServer
+srw-rw---- 1 system         system           0 2026-12-29 13:28 adbd
+--- audit_lost ---
+[20437.465490] audit: audit_lost=21908 audit_rate_limit=5 audit_backlog_limit=64

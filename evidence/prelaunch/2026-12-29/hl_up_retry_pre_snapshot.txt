@@ -1,0 +1,40 @@
+=== date ===
+2026-12-29T11:14:27Z
+=== id/state ===
+uid=0(root) gid=0(root) groups=0(root),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r),1078(ext_data_rw),1079(ext_obb_rw),3001(net_bt_admin),3002(net_bt),3003(inet),3006(net_bw_stats),3009(readproc),3011(uhid),3012(readtracefs) context=u:r:ksu:s0
+boot_id=42c99267-22dd-4069-8739-63f5d9a2b498
+getenforce=Enforcing
+uptime=3040.39 20825.41
+=== pids ===
+zygote64=1431
+zygote=1432
+system_server=2384
+netd=1430
+surfaceflinger=1723
+hlinstld=none
+hl_wd=none
+=== mounts hl_/binderfs ===
+167 42 0:31 / /dev/binderfs rw,relatime shared:36 - binder binder rw,max=1048576,stats=global
+=== hl procs ===
+none
+=== watchdog markers ===
+=== stale .hl.lock ===
+total 14
+drwxrwxrwx  2 root root 3452 2026-12-29 11:23 .
+drwxr-xr-x 13 root root 3452 2026-12-29 11:23 ..
+-rw-rw-rw-  1 root root   37 2026-12-29 11:23 boot_id
+-rw-rw-rw-  1 root root    6 2026-12-29 11:23 pid
+--- /data/local/tmp/honorlineage/.hl.lock/boot_id
+e0ddbf0e-0742-4044-8fe9-e3a588609526
+--- /data/local/tmp/honorlineage/.hl.lock/pid
+15806
+=== hashes ===
+444d2a3fee6937fd20622ffe0ad6286127bd09141e217ac8fe79e0cbcbb97254  /data/local/tmp/honorlineage/runtime/prepare.sh
+a6bf5f3ec29f271eedad0fddb288487ab5d609e64cc759ef24c1f8332bfb76ef  /data/local/tmp/honorlineage/runtime/inner.sh
+ca8c0db778362789e3f26726eab4ad9c649ec97e04df00526bfa3edd07c3fdee  /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+=== busybox label ===
+-rwx------ 1 root root u:object_r:toolbox_exec:s0  1710600 2026-12-28 18:30 /data/local/tmp/honorlineage/data/local/hlbin/busybox
+=== config flag ===
+36:HL_WATCHDOG_EXCEPTION_APPROVED=0
+=== local hashes ===
+444d2a3fee6937fd20622ffe0ad6286127bd09141e217ac8fe79e0cbcbb97254  /data/local/tmp/honorlineage/runtime/prepare.sh

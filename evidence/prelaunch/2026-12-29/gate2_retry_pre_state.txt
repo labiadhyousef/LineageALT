@@ -1,0 +1,62 @@
+=== pre-retry state ===
+boot_id=e65192a3-ddf7-4141-8bea-f719f27d77de
+selinux=Enforcing
+vbstate=green
+crashlogs:
+c5655fb30756da4ef98edef054ab05e90804d591f7c2bcba15450fd52b8903cb  /data/local/tmp/honorlineage/crash_dmesg.log
+9dab44596943e80bf11ec2a5448504d0e3c67bd21efb66272084b209c59212b9  /data/local/tmp/honorlineage/crash_logcat_tail.log
+defaults:
+36:HL_WATCHDOG_EXCEPTION_APPROVED=0
+audit_lost_before=0
+=== pre-retry dmesg tail ===
+[ 3591.711090] healthd: battery l=100 v=4419 t=22.0 h=2 st=2 c=227 fc=5180000 cc=483 chg=a
+[ 3591.715923] HealthLoop: boot time =3662, time = 62
+[ 3591.715958] HealthLoop: charge done status:1, interval_sleep = 538, charge done sleep!!!!!
+[ 3591.719896] healthd: battery l=100 v=4419 t=22.0 h=2 st=2 c=227 fc=5180000 cc=483 chg=a
+[ 3591.724710] HealthLoop: boot time =3662, time = 62
+[ 3591.724747] HealthLoop: charge done status:1, interval_sleep = 538, charge done sleep!!!!!
+[ 3592.640939] init 22: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3593.642608] init 22: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3593.874041] sysfs get chg type = 9
+[ 3593.874602] sysfs get chg type = 9
+[ 3594.572337] sd 0:0:0:0: [sda] Synchronizing SCSI cache
+[ 3594.645462] init 22: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3595.646836] init 22: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3596.036388] [drm:panel_mipi_error_check [msm_drm]] [LCD /I]: not support mipi error check
+[ 3596.043912] [drm:dsi_display_validate_status [msm_drm]] [msm-dsi-info]: read_val[0]:0x9c, expect_val[0]:0x9c
+[ 3596.648482] init 22: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3597.650077] init 22: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3598.653467] init 22: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3598.901580] sysfs get chg type = 9
+[ 3598.902130] sysfs get chg type = 9
+[ 3599.238426] hangdetect userpet kicked from system_server
+[ 3599.359014] gh-watchdog hypervisor:qcom,gh-watchdog: Pet watchdog when [2026:12:29 12:18:01]
+[ 3599.359419] (virq:irq_count)- GICv3:IPI(1):8487813 GICv3:arch_timer(11):3821589 GICv3:ufshcd(141):1702490 GICv3:IPI(2):1375195 GICv3:IPI(6):1276843 ipcc:glink-native-adsp(287):493179 GICv3:ipcc_0(137):492854 GICv3:msm_drm(200):252956 GICv3:apps_rsc(132):247593 GICv3:msm-vidc(201):213100 
+[ 3599.359511] (cpu:irq_count)- 0:3274481 1:3199927 2:3537361 3:3913128 4:1029991 5:1018588 6:1480464 7:1359586 
+[ 3599.359558] (ipi:irq_count)- 0:8487813 1:1375195 2:0 3:0 4:0 5:1276843 6:0 
+[ 3599.654164] init 22: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3600.264779] audit: audit_lost=4725 audit_rate_limit=5 audit_backlog_limit=64
+[ 3600.264788] audit: rate limit exceeded
+[ 3600.656750] init 22: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3601.152499] [drm:panel_mipi_error_check [msm_drm]] [LCD /I]: not support mipi error check
+[ 3601.173908] [drm:dsi_display_validate_status [msm_drm]] [msm-dsi-info]: read_val[0]:0x9c, expect_val[0]:0x9c
+[ 3601.589398] InitWatchdog: init_watchdog is kicked
+[ 3601.658348] init 22: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3601.920292] [I/adsp_battery] bat_update,e=1 cap=10000 t=220 fc=5009 v=4420000 c=-226 rm=4959 h=1 cl=5 l=10000 soh=100
+[ 3601.936555] healthd: battery l=100 v=4420 t=22.0 h=2 st=2 c=226 fc=5180000 cc=483 chg=a
+[ 3601.942891] HealthLoop: boot time =3672, time = 72
+[ 3601.942944] HealthLoop: charge done status:1, interval_sleep = 528, charge done sleep!!!!!
+[ 3601.948757] healthd: battery l=100 v=4420 t=22.0 h=2 st=2 c=226 fc=5180000 cc=483 chg=a
+[ 3601.953879] HealthLoop: boot time =3672, time = 72
+[ 3601.953916] HealthLoop: charge done status:1, interval_sleep = 528, charge done sleep!!!!!
+[ 3602.660088] init 22: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3603.662181] init 22: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3603.932924] sysfs get chg type = 9
+[ 3603.933478] sysfs get chg type = 9
+[ 3604.664040] init 22: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3605.665756] init 22: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3605.812198] [hw_procnetstat] hook_datastat: iface:wlan0, unable to find socket, set as default_sk. Packet Information: ipv6, in, pf:10, protocol:6, sport:443, dport:41122 ip: saddr is: 2a03:2880:f33c:008d:face:b00c:0000:0002, daddr is: 2c0f:4280:3000:2110:b107:cd25:49de:9b7
+[ 3606.272555] [drm:panel_mipi_error_check [msm_drm]] [LCD /I]: not support mipi error check
+[ 3606.287121] [drm:dsi_display_validate_status [msm_drm]] [msm-dsi-info]: read_val[0]:0x9c, expect_val[0]:0x9c
+[ 3606.668236] init 22: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+=== pre-retry logcat avc ===

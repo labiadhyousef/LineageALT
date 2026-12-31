@@ -1,0 +1,14 @@
+=== all dmesg avc denied lines (count) ===
+2
+=== hyperhold denials ===
+[ 3634.676961] SELinux: avc:  denied  { find } for pid=2379 uid=1000 name=vendor.honor.hardware.hyperhold.IPersistingData/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 3634.691611] SELinux: avc:  denied  { find } for pid=2379 uid=1000 name=vendor.honor.hardware.hyperhold.IPersistingData/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+=== any hl_ AVC in dmesg ===
+=== any hl_ AVC in logcat ===
+=== all dmesg audit_lost occurrences ===
+[ 3547.290443] audit: audit_lost=4714 audit_rate_limit=5 audit_backlog_limit=64
+[ 3600.264779] audit: audit_lost=4725 audit_rate_limit=5 audit_backlog_limit=64
+=== pre-retry dmesg had hyperhold? ===
+0
+=== pre-apply dmesg (gate1) had hyperhold? ===
+1

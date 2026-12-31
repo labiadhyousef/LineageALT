@@ -1,0 +1,21 @@
+date=2026-12-29T10:11:53Z
+getenforce=Enforcing
+boot_id=e0ddbf0e-0742-4044-8fe9-e3a588609526
+uptime=22231.43 72238.18
+flag=0
+--- watchdog markers
+--- services
+zygote64: 1439
+zygote: 1440
+system_server: 2422
+netd: 1438
+surfaceflinger: 1704
+--- host_backup
+total 10
+drwxr-xr-x  2 root root 3452 2026-12-28 12:03 .
+drwxr-xr-x 12 root root 3452 2026-12-28 18:30 ..
+-rw-rw-rw-  1 root root   10 2026-12-28 18:30 orig_selinux
+--- rules sha
+ca8c0db778362789e3f26726eab4ad9c649ec97e04df00526bfa3edd07c3fdee  /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+--- stray procs
+none

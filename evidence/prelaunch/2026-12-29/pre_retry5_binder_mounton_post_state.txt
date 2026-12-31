@@ -1,0 +1,58 @@
+=== pre-retry5 binder mounton device post-state ===
+date_utc=2026-12-29T13:50:55Z
+serial=[REDACTED_DEVICE_SERIAL]
+device=HNALT-Q1
+
+--- identity/security/host state ---
+boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6
+uptime=5073.27 33489.19
+selinux=Enforcing
+vbstate=green
+flash_locked=1
+boot_completed=1
+zygote=running
+zygote_secondary=running
+surfaceflinger=running
+netd=running
+bootanim=stopped
+pids=10350 10646 10667 23383
+uid=0(root) gid=0(root) groups=0(root),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r),1078(ext_data_rw),1079(ext_obb_rw),3001(net_bt_admin),3002(net_bt),3003(inet),3006(net_bw_stats),3009(readproc),3011(uhid),3012(readtracefs) context=u:r:ksu:s0
+ksud=ksud 3.4.2 (uapi: 5)
+
+--- device hashes after apply ---
+c42e54a9424ac8901eec593b330c86d37b2e530b3a2e8e8ccc956d9ba21b60f1  /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+029ed9a79d3a44f1d124ed6ed7ba77c7cf781c5b710bbaa639614d35ebd76935  /data/local/tmp/honorlineage/runtime/prepare.sh
+79d34bb6c8c485539239e870d4652e053125752c79bdd1d21b3feebdced1be3c  /data/local/tmp/honorlineage/runtime/inner.sh
+e9d06a26b6b766a94d3226cf26f66e05117f8eab3a823bc4bc54520fb1cd81b8  /data/local/tmp/honorlineage/runtime/return.sh
+28889537af2c0f2d72018f455cf967c0d2d912cea6bc28a7452c1d218ae027ab  /data/local/tmp/honorlineage/runtime/switch.sh
+51675c6d5c48b3a4903578bddb7d9a83555015ae2c2b5b0dd2459c1b27163726  /data/local/tmp/honorlineage/config.env
+50b5411a8d1276ce5f6af414defd7fe5f64af9ebde7d4b9df26649ebd2afdaef  /data/local/tmp/honorlineage/crash_dmesg.log
+eba2283379cd4a78462641f49be8fc1aa80d5ed63ec270bd8bbec4775c9f5980  /data/local/tmp/honorlineage/crash_logcat_tail.log
+4b373047a16c014c6856a183b6bf52e5981a6a02263b88114dd97e6acfcbaef2  /data/local/tmp/honorlineage/crash_dmesg_20261229-142421.log
+8bae28cd767bd1b82104e78e0f37ae7100792248689c6462347f9ab2b35e9ee1  /data/local/tmp/honorlineage/crash_logcat_tail_20261229-142421.log
+
+--- flag ---
+36:HL_WATCHDOG_EXCEPTION_APPROVED=0
+
+--- mounts/markers ---
+honorlineage mounts: none
+all hl_/binderfs mounts: only host /dev/binderfs (167 42 0:31 / /dev/binderfs rw,relatime shared:36 - binder binder rw,max=1048576,stats=global)
+honorlineage loops: none
+/data/local/tmp/honorlineage/state: absent
+.hl.lock: absent
+host_backup/session_active: absent
+host_backup/watchdog_active: absent
+host_backup/planned_exit: present (0 bytes, 2026-12-29 14:24)
+
+--- crashlog files ---
+-rw-rw-rw- 1 root root  9046 2026-12-29 13:56 /data/local/tmp/honorlineage/crash_dmesg.log
+-rw-rw-rw- 1 root root  9416 2026-12-29 14:24 /data/local/tmp/honorlineage/crash_dmesg_20261229-142421.log
+-rw-rw-rw- 1 root root 30170 2026-12-29 13:56 /data/local/tmp/honorlineage/crash_logcat_tail.log
+-rw-rw-rw- 1 root root 30965 2026-12-29 14:24 /data/local/tmp/honorlineage/crash_logcat_tail_20261229-142421.log
+
+--- audit/avc ---
+[ 4699.429648] audit: audit_lost=11007 audit_rate_limit=5 audit_backlog_limit=64
+[ 4938.859620] audit: audit_lost=11019 audit_rate_limit=5 audit_backlog_limit=64
+dmesg_avc_count=10
+logcat_avc_count=0
+recent binder mounton AVCs: none

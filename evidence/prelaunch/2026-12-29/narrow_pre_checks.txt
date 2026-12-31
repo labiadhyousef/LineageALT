@@ -1,0 +1,42 @@
+=== state ===
+boot_id=42c99267-22dd-4069-8739-63f5d9a2b498
+se=Enforcing
+=== busybox candidates ===
+-rwxr-xr-x 1 root root u:object_r:adb_data_file:s0  1710600 2026-12-29 11:26 /data/adb/ksu/bin/busybox
+-rwx------ 1 root root u:object_r:system_file:s0  1710600 2026-12-28 18:30 /data/local/tmp/honorlineage/data/local/hlbin/busybox
+command -v busybox:
+/data/adb/ksu/bin/busybox
+=== stage data/local/hlbin ===
+total 5182
+drwx------ 2 root root u:object_r:system_data_file:s0        3452 2026-12-28 15:51 .
+drwxr-xr-x 4 root root u:object_r:shell_data_file:s0         3452 2026-12-28 15:51 ..
+-rw------- 1 root root u:object_r:property_socket:s0            0 2026-12-28 18:30 .prop_bridge
+-rwx------ 1 root root u:object_r:system_file:s0          1710600 2026-12-28 18:30 busybox
+-rwx------ 1 root root u:object_r:system_file:s0             8922 2026-12-28 18:30 hl_charge
+-rwx------ 1 root root u:object_r:hl_guest_enter_exec:s0   895360 2026-12-28 18:30 hl_guest_enter
+-rwx------ 1 root root u:object_r:hl_heartbeat_exec:s0     889664 2026-12-28 18:30 hl_guest_heartbeat
+-rwx------ 1 root root u:object_r:system_file:s0           888768 2026-12-28 18:30 susfs_ctl
+-rwx------ 1 root root u:object_r:zygote_exec:s0           893920 2026-12-28 18:30 zygote_exec
+=== helper candidates ===
+-rwx------ 1 root root u:object_r:hl_guest_enter_exec:s0  895360 2026-12-28 18:30 /data/local/tmp/honorlineage/data/local/hlbin/hl_guest_enter
+-rw-r--r-- 1 root root u:object_r:shell_data_file:s0      895360 2026-12-28 12:29 /data/local/tmp/honorlineage/out/hl_guest_enter
+=== .hl.lock ===
+total 14
+drwxrwxrwx  2 root root u:object_r:shell_data_file:s0  3452 2026-12-29 11:23 .
+drwxr-xr-x 13 root root u:object_r:shell_data_file:s0  3452 2026-12-29 11:23 ..
+-rw-rw-rw-  1 root root u:object_r:shell_data_file:s0    37 2026-12-29 11:23 boot_id
+-rw-rw-rw-  1 root root u:object_r:shell_data_file:s0     6 2026-12-29 11:23 pid
+--- /data/local/tmp/honorlineage/.hl.lock/boot_id
+e0ddbf0e-0742-4044-8fe9-e3a588609526
+--- /data/local/tmp/honorlineage/.hl.lock/pid
+15806
+=== watchdog_status ===
+state=STOPPED reason=signal hb_age_ms=missing lease=yes feed_interval_ms=5000 start_deadline_ms=120000
+=== pstore ===
+total 0
+dr-xr-x---  2 system log  u:object_r:pstorefs:s0  0 2026-12-29 11:23 .
+drwxr-xr-x 10 root   root u:object_r:sysfs:s0     0 1970-01-01 01:00 ..
+=== last_kmsg ===
+none
+=== cmdline ===
+stack_depot_disable=on kasan.stacktrace=off kvm-arm.mode=protected cgroup_disable=pressure cgroup.memory=nokmem console=ttyMSM0,115200n8 log_buf_len=256K kernel.panic_on_rcu_stall=1 loop.max_part=7 pcie_ports=compat msm_rtb.filter=0x237 kasan=off rcupdate.rcu_expedited=1 rcu_nocbs=0-7 ftrace_dump_on_oops pstore.compress=none kpti=0 swiotlb=noforce cgroup.memory=nokmem,nosocket kswapd_per_node=1 slub_debug=- allow_file_spec_access cpufreq.default_governor=performance transparent_hugepage=never can.stats_timer=0 disable_dma32=on android12_only.will_be_removed_soon.memblock_nomap_remove=on pcie_ports=compat video=vfb:640x400,bpp=32,memsize=3072000 honor_board_api_level=31 bootconfig buildvariant=user  start_mcs_flag=false honor_pmic_ocp_debug.OCP=0,0,0 power_cmdline.pow_msg=fg_cali:0x0,0x0,0x0,0x0,0xEB7AD,0x0,0x0,0x0;fg_reg:79EE,7EB0;;b:u   thp.poweroff_charger=0 fingerprint.poweroff_charger=0 normal_reset_type=UNKNOWN reboot_reason=UNKNOWN sreason=UNKNOWN reset_type=UNKNOWN HIMNTN=0x401C85F6FE00 msm_geni_serial.con_enabled=0 tzdriver.htvm_panic_enable=1 msm_drm.dsi_display0=k]ig&g^mmY^mcY+0*Y/+*Y0j2*+Y^jbsYpc^4 msm_drm.mariana_trench0=6 msm_drm.panel_version=0 msm_drm.hw_backlight=hw_lm36273 msm_drm.panel_maxnit=762 power_cmdline.etrc=0 thp.recovery_mode=0 enter_recovery=0 vendorcountry=def/eea devmodel=ALT-N31 tpkits.recovery_mode=0 rootwait ro init=/init usb_macbt=normalbled=1  userlock=locked  efuse_state=1 userdata_2mb_align=true bootfail.boot_detector_enabled=1 bootfail.boot_recovery_enabled=1  userlock=locked  efuse_state=1 oba_version=20260813104735_OBA_VERSION

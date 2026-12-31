@@ -1,0 +1,55 @@
+=== pre-retry5 binder mounton: summary ===
+Result: DONE (approved narrow mounton policy addition + tests + regeneration + push + ksud check/apply + evidence/handoff ONLY)
+date_utc=2026-12-29T13:50:55Z
+No hl up, no retry5, no flash, no prebuild/system.raw rebuild or push,
+no service stop/restart, no reboot, no phone file deletions.
+Host boot_id unchanged 0f2dcc01-c757-4cde-88c3-3ea89c748dd6.
+
+Changes:
+- scripts/gen_guest_selinux.py: added narrow bind-target rules after the
+  device allowlist:
+    allow hl_launcher binder_device chr_file { mounton }
+    allow hl_launcher hwbinder_device chr_file { mounton }
+    allow hl_launcher vndbinder_device chr_file { mounton }
+  sha256 3e359607adf08f0a4cb99abb039c1996fa0780720638e83d3cf5c9c308083689
+- patcher/tests/test_guest_selinux.py: added
+  test_launcher_binder_bind_mounton_rules_present_and_narrow
+  sha256 11d3cbbbe3174b4754d96023ab2e6c103f48b4605440e2847566c1578552e8d3
+- runtime/selinux_rules.txt: regenerated via --append; 2639 guest lines;
+  total 2725 lines; new rules at lines 2142-2144; sha256
+  c42e54a9424ac8901eec593b330c86d37b2e530b3a2e8e8ccc956d9ba21b60f1
+- Existing dir mounton rules unchanged at lines 1531/1537/1538.
+- config.env and config.env.example unchanged (51675c6d...); line 36
+  HL_WATCHDOG_EXCEPTION_APPROVED=0.
+
+Checks:
+- python3 scripts/gen_guest_selinux.py --check: OK, 2639 lines, 20 domains,
+  all enforced (host policy checked).
+- python3 patcher/tests/test_guest_selinux.py: 25/25 OK.
+- python3 -m unittest discover -s patcher/tests -p 'test_*.py': 62/62 OK.
+
+Device ([REDACTED_DEVICE_SERIAL]):
+- Pushed only runtime/selinux_rules.txt at 2026-12-29T13:50:40Z;
+  push_rc=0; device hash c42e54a9... matches local.
+- ksud sepolicy check rules file: rc=0; each of the 3 new rules standalone:
+  rc=0.
+- ksud sepolicy apply rules file: rc=0; apply output lines 2120-2122 confirm
+  hl_launcher -> binder_device/hwbinder_device/vndbinder_device chr_file
+  [mounton]. Apply output 2688 lines, sha256 13c4abbe...
+- Pre/post device state: boot_id unchanged; SELinux Enforcing; vbstate green;
+  flash_locked=1; boot_completed=1; zygote/zygote_secondary/surfaceflinger/netd
+  running; pids unchanged; no honorlineage mounts or loops; no .hl.lock,
+  session_active, watchdog_active; state dir remains absent until scripts run.
+- audit_lost unchanged at 11019; dmesg AVC count 10 -> 10; logcat AVC count
+  0 -> 0; no recent binder/mounton AVCs.
+- All crashlog hashes/sizes/mtimes unchanged.
+
+Evidence files appended to SHA256SUMS.txt:
+- pre_retry5_binder_mounton_pc_checks.txt
+- pre_retry5_binder_mounton_pre_state.txt
+- pre_retry5_binder_mounton_push_apply.txt
+- pre_retry5_binder_mounton_post_state.txt
+- pre_retry5_binder_mounton_summary.txt
+First 219 manifest lines preserved unchanged.
+
+STOP for GO/NO-GO before retry5. No hl up was run.

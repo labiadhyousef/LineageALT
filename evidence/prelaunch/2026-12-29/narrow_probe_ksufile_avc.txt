@@ -1,0 +1,7 @@
+=== AVC lines from ksu_file staged busybox probe ===
+12-29 11:48:12.192 19175 19175 W sh      : type=1400 audit(0.0:6431): avc:  denied  { ioctl } for  path="socket:[265510]" dev="sockfs" ino=265510 ioctlcmd=0x5401 scontext=u:r:hl_launcher:s0 tcontext=u:r:ksu:s0 tclass=unix_stream_socket permissive=0
+12-29 11:48:12.192 19175 19175 W sh      : type=1400 audit(0.0:6432): avc:  denied  { ioctl } for  path="socket:[265512]" dev="sockfs" ino=265512 ioctlcmd=0x5401 scontext=u:r:hl_launcher:s0 tcontext=u:r:ksu:s0 tclass=unix_stream_socket permissive=0
+12-29 11:48:12.192 19175 19175 W sh      : type=1400 audit(0.0:6433): avc:  denied  { search } for  name="adb" dev="dm-26" ino=1516637 scontext=u:r:hl_launcher:s0 tcontext=u:object_r:adb_data_file:s0 tclass=dir permissive=0
+12-29 11:48:14.256 19181 19181 W sh      : type=1400 audit(0.0:6434): avc:  denied  { ioctl } for  path="socket:[265542]" dev="sockfs" ino=265542 ioctlcmd=0x5401 scontext=u:r:hl_sh:s0 tcontext=u:r:ksu:s0 tclass=unix_stream_socket permissive=0
+12-29 11:48:14.256 19181 19181 W sh      : type=1400 audit(0.0:6435): avc:  denied  { ioctl } for  path="socket:[265544]" dev="sockfs" ino=265544 ioctlcmd=0x5401 scontext=u:r:hl_sh:s0 tcontext=u:r:ksu:s0 tclass=unix_stream_socket permissive=0
+12-29 11:48:14.260 19181 19181 W sh      : type=1400 audit(0.0:6436): avc:  denied  { search } for  name="adb" dev="dm-26" ino=1516637 scontext=u:r:hl_sh:s0 tcontext=u:object_r:adb_data_file:s0 tclass=dir permissive=0

@@ -1,0 +1,2 @@
+u:object_r:selinuxfs:s0 /sys/fs/selinux/enforce
+u:object_r:selinuxfs:s0 /sys/fs/selinux

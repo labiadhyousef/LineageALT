@@ -1,0 +1,12 @@
+type hl_probe domain
+type hl_probe_exec file_type
+typeattribute hl_probe_exec exec_type
+type_transition ksu hl_probe_exec process hl_probe
+allow ksu hl_probe process { transition }
+allow hl_probe ksu fd { use }
+allow ksu hl_probe_exec file { getattr open read execute map }
+allow hl_probe hl_probe_exec file { getattr open read execute map entrypoint }
+allow hl_probe binder_device chr_file { getattr open read write ioctl map }
+allow hl_probe servicemanager binder { call transfer }
+allow servicemanager hl_probe binder { transfer }
+enforce hl_probe

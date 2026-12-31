@@ -1,0 +1,25 @@
+[inner] Mounting private BinderFS before domain transition...
+[inner] Pivoting root to /data/local/tmp/honorlineage/rootfs...
+/data/local/tmp/honorlineage/data/inner.sh[238]: can't create /dev/cpuctl/top-app/cpu.uclamp.min: Permission denied
+/data/local/tmp/honorlineage/data/inner.sh[239]: can't create /dev/cpuctl/top-app/cpu.uclamp.latency_sensitive: Permission denied
+/data/local/tmp/honorlineage/data/inner.sh[240]: can't create /dev/cpuctl/foreground/cpu.uclamp.latency_sensitive: Permission denied
+/data/local/tmp/honorlineage/data/inner.sh[241]: can't create /dev/cpuctl/background/cpu.uclamp.max: Permission denied
+/data/local/tmp/honorlineage/data/inner.sh[242]: can't create /dev/cpuctl/system-background/cpu.uclamp.max: Permission denied
+mkdir: '/data_mirror/data_de': Permission denied
+mkdir: '/data_mirror/data_ce': Permission denied
+mkdir: '/data_mirror/cur_profiles': Permission denied
+mkdir: '/data_mirror/ref_profiles': Permission denied
+mkdir: '/data/misc/profiles': Permission denied
+mkdir: '/data/misc/profiles': Permission denied
+mkdir: '/data/media/0': Permission denied
+mkdir: '/data/media/0': Permission denied
+mkdir: '/data/media/0': Permission denied
+mkdir: '/data/media/0': Permission denied
+mkdir: '/data/media/0': Permission denied
+mkdir: '/data/media/0': Permission denied
+mkdir: '/storage/emulated': Permission denied
+mkdir: '/mnt/user/0': Permission denied
+mkdir: '/mnt/user/0': Permission denied
+[inner] Starting guest heartbeat for the watchdog lease (fail-safe)...
+[inner] Starting guest servicemanager/hwservicemanager (private binder)...
+[inner] FATAL: servicemanager exited during startup

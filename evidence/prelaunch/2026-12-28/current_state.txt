@@ -1,0 +1,18 @@
+Tue Dec 29 09:37:43 CET 2026
+boot_id=e0ddbf0e-0742-4044-8fe9-e3a588609526
+uptime=16581.84 30134.76
+Enforcing
+1
+--- services
+zygote64: 1439
+zygote: 1440
+system_server: 2422
+netd: 1438
+surfaceflinger: 1704
+--- host_backup
+total 10
+drwxr-xr-x  2 root root 3452 2026-12-28 12:03 .
+drwxr-xr-x 12 root root 3452 2026-12-28 18:30 ..
+-rw-rw-rw-  1 root root   10 2026-12-28 18:30 orig_selinux
+--- rules sha
+4d23c1d35ae083494549d527c02c8408f1ea66a9b65f9dc364898b09d215348b  /data/local/tmp/honorlineage/runtime/selinux_rules.txt

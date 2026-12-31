@@ -1,0 +1,28 @@
+=== binderfs fix device check/apply 2026-12-29T15:18:27Z ===
+pre_boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6
+pre_selinux=Enforcing
+pre_audit_lost=audit_lost=14511
+--- check ---
+check_rc=0
+--- apply ---
+apply_rc=0
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["persist_debug_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["surfaceflinger_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["graphics_config_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["hwservicemanager_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["fingerprint_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+--- post state ---
+2026-12-29T15:18:27Z
+post_boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6
+post_selinux=Enforcing
+post_audit_lost=audit_lost=14511
+post_boot_completed=1
+post_system_server=28602
+hl_mounts=0
+hl_loops=0
+config_line=36:HL_WATCHDOG_EXCEPTION_APPROVED=0
+ls: /data/local/tmp/honorlineage/.hl.lock: No such file or directory
+ls: /data/local/tmp/honorlineage/host_backup/session_active: No such file or directory
+ls: /data/local/tmp/honorlineage/host_backup/watchdog_active: No such file or directory
+f21216e87c6b2de028d3d232eaa5c8c7ad36b3bf28d6101882d9089d5d2ab5ff  /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+f11f0d09a200058fbb6fb96c698d444a12784470317206422baa716b8eb035a7  /data/local/tmp/honorlineage/runtime/inner.sh

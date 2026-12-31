@@ -1,0 +1,17 @@
+allow hl_launcher hl_guest_enter_exec file { execute_no_trans }
+allow hl_zygote zygote_exec file { execute_no_trans }
+allow hl_servicemanager servicemanager_exec file { execute_no_trans }
+allow hl_hwservicemanager hwservicemanager_exec file { execute_no_trans }
+allow hl_vold vold_exec file { execute_no_trans }
+allow hl_installd installd_exec file { execute_no_trans }
+allow hl_surfaceflinger surfaceflinger_exec file { execute_no_trans }
+allow hl_bootanim bootanim_exec file { execute_no_trans }
+allow hl_wificond wificond_exec file { execute_no_trans }
+allow hl_idmap2d idmap_exec file { execute_no_trans }
+allow hl_artd artd_exec file { execute_no_trans }
+allow hl_audioserver audioserver_exec file { execute_no_trans }
+allow hl_cameraserver cameraserver_exec file { execute_no_trans }
+allow hl_mediaserver mediaserver_exec file { execute_no_trans }
+allow hl_sh shell_exec file { execute_no_trans }
+allow hl_launcher shell_exec file { execute_no_trans }
+allow hl_heartbeat hl_heartbeat_exec file { execute_no_trans }

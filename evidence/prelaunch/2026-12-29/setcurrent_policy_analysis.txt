@@ -1,0 +1,10 @@
+cap_hl: [['chown', 'dac_override', 'fowner', 'setpcap', 'sys_admin', 'sys_nice']]
+cap_zygote: [['chown', 'dac_override', 'dac_read_search', 'fowner', 'setgid', 'setuid']]
+launcher_dyn: ['hl_wificond', 'hl_cameraserver', 'hl_sh', 'hl_servicemanager', 'hl_bootanim', 'hl_audioserver', 'hl_surfaceflinger', 'hl_mediaserver', 'hl_launcher', 'hl_hwservicemanager', 'hl_heartbeat', 'hl_idmap2d', 'hl_installd', 'hl_vold', 'hl_zygote', 'hl_artd']
+launcher_setcur: ['hl_wificond', 'hl_cameraserver', 'hl_sh', 'hl_servicemanager', 'hl_bootanim', 'hl_audioserver', 'hl_surfaceflinger', 'hl_mediaserver', 'hl_launcher', 'hl_hwservicemanager', 'hl_heartbeat', 'hl_idmap2d', 'hl_installd', 'hl_vold', 'hl_zygote', 'hl_artd']
+setcur_eq_dyn: True
+zygote_dyn: ['hl_sys_srv', 'hl_app', 'hl_isolated_app', 'hl_sys_srv_start']
+binder_nonhl: []
+sm_other: []
+vold_service: [('vold', 'vold_service', 'service_manager', ['add', 'find']), ('system_server', 'vold_service', 'service_manager', ['find']), ('update_verifier', 'vold_service', 'service_manager', ['find']), ('vdc', 'vold_service', 'service_manager', ['find']), ('gsid', 'vold_service', 'service_manager', ['find']), ('apexd', 'vold_service', 'service_manager', ['find'])]
+hl_to_host: []

@@ -1,0 +1,36 @@
+=== pre-retry5 binder mounton push + ksud check/apply ===
+push_date_utc=2026-12-29T13:50:40Z
+device=[REDACTED_DEVICE_SERIAL]
+
+--- push ---
+adb -s [REDACTED_DEVICE_SERIAL] push runtime/selinux_rules.txt /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+push_rc=0
+runtime/selinux_rules.txt: 1 file pushed, 0 skipped. 142.1 MB/s (174839 bytes in 0.001s)
+device hash after push:
+c42e54a9424ac8901eec593b330c86d37b2e530b3a2e8e8ccc956d9ba21b60f1  /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+
+--- unchanged after push ---
+51675c6d5c48b3a4903578bddb7d9a83555015ae2c2b5b0dd2459c1b27163726  /data/local/tmp/honorlineage/config.env
+50b5411a8d1276ce5f6af414defd7fe5f64af9ebde7d4b9df26649ebd2afdaef  /data/local/tmp/honorlineage/crash_dmesg.log
+eba2283379cd4a78462641f49be8fc1aa80d5ed63ec270bd8bbec4775c9f5980  /data/local/tmp/honorlineage/crash_logcat_tail.log
+4b373047a16c014c6856a183b6bf52e5981a6a02263b88114dd97e6acfcbaef2  /data/local/tmp/honorlineage/crash_dmesg_20261229-142421.log
+8bae28cd767bd1b82104e78e0f37ae7100792248689c6462347f9ab2b35e9ee1  /data/local/tmp/honorlineage/crash_logcat_tail_20261229-142421.log
+36:HL_WATCHDOG_EXCEPTION_APPROVED=0
+crashlog mtimes/sizes unchanged: 13:56 9046 / 13:56 30170 / 14:24 9416 / 14:24 30965
+
+--- ksud check ---
+ksud_path=/data/adb/ksu/bin/ksud
+"$K" sepolicy check /data/local/tmp/honorlineage/runtime/selinux_rules.txt -> rc=0
+"$K" sepolicy check "allow hl_launcher binder_device chr_file { mounton }" -> rc=0
+"$K" sepolicy check "allow hl_launcher hwbinder_device chr_file { mounton }" -> rc=0
+"$K" sepolicy check "allow hl_launcher vndbinder_device chr_file { mounton }" -> rc=0
+
+--- ksud apply ---
+command: /data/adb/ksu/bin/ksud sepolicy apply /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+apply_rc=0
+output lines=2688; local captured output sha256=13c4abbed9b6cffab1cc0e2cf771e8ef99dfec9525f394fe7f091b70f2d85caf
+confirmation lines:
+2120:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["binder_device"], class: ["chr_file"], perm: ["mounton"] })
+2121:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["hwbinder_device"], class: ["chr_file"], perm: ["mounton"] })
+2122:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["vndbinder_device"], class: ["chr_file"], perm: ["mounton"] })
+2688:apply_rc=0

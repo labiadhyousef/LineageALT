@@ -1,0 +1,51 @@
+Read-only pipe/fifo diagnostic slice (2026-12-29)
+
+Scope: inspection only. No policy edits, no guest boot, no host service stops.
+Device state: Enforcing; boot_id e0ddbf0e-0742-4044-8fe9-e3a588609526; HL_WATCHDOG_EXCEPTION_APPROVED=0.
+Services running: zygote64 1439, zygote 1440, system_server 2422, netd 1438, surfaceflinger 1704.
+Rules on phone unchanged: sha256 e831ed63da4ff556d57b595ceeac2fda0cf93b2fd331a54b37007888fef3b4b3.
+
+1. Exact denial evidence
+
+hl_launcher (fresh repro, logcat 10:51:44):
+- sh denied read on pipe:[794384] (dev=pipefs ino=794384)
+  scontext=u:r:hl_launcher:s0 tcontext=u:r:hl_launcher:s0 tclass=fifo_file permissive=0
+- cat denied getattr on same pipe:[794384]
+  scontext=u:r:hl_launcher:s0 tcontext=u:r:hl_launcher:s0 tclass=fifo_file permissive=0
+- Console: launcher_domain= (empty); write was not denied because
+  allow hl_launcher hl_launcher fifo_file { write } already exists.
+
+hl_sh (fresh repro, logcat 10:52:32):
+- Console: cat: xwrite: Permission denied; sh_domain= (empty)
+- sh denied read on pipe:[796937] (dev=pipefs ino=796937)
+  scontext=u:r:hl_sh:s0 tcontext=u:r:hl_sh:s0 tclass=fifo_file permissive=0
+- cat denied getattr and write on same pipe:[796937]
+  scontext=u:r:hl_sh:s0 tcontext=u:r:hl_sh:s0 tclass=fifo_file permissive=0
+- No fd= or target path other than pipe:[796937] was logged.
+- First attempt at 10:51 had missing hl_sh AVC due to audit rate limit:
+  dmesg: audit: audit_lost=11488 audit_rate_limit=5 audit_backlog_limit=64
+  dmesg: audit: rate limit exceeded
+  Second repro after a short wait captured the exact read/getattr/write AVCs.
+
+2. runtime/selinux_rules.txt fifo_file comparison
+
+hl_launcher:
+- allow hl_launcher ksu fifo_file { write }          (lines 113 and 170, duplicate)
+- allow hl_launcher hl_launcher fifo_file { write }  (line 202)
+- read/getattr: absent
+hl_sh:
+- allow hl_sh ksu fifo_file { write }                (line 176)
+- allow hl_sh hl_launcher fifo_file { write }        (line 208)
+- self fifo_file rules: none (no read/write/getattr to hl_sh fifo_file)
+
+3. Conclusion / proposed narrow fix (NOT applied; awaiting approval)
+
+A narrow self-pipe fifo_file rule is needed only if command substitution or
+shell pipelines in these guest shell domains must work:
+- hl_launcher hl_launcher fifo_file { read getattr }   (write already present)
+- hl_sh hl_sh fifo_file { read write getattr }         (no self rules present)
+This matches only the observed self-labeled pipes; no ksu or host fifo access change needed.
+
+Prior evidence verified before adding this slice: all entries in
+evidence/prelaunch/2026-12-29/SHA256SUMS.txt OK, plus 2026-12-28, watchdog
+feed_once, and item 6 live_policy_probe checksum files OK. Phone crashlogs unchanged.

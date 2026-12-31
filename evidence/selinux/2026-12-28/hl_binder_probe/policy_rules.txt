@@ -1,0 +1,14 @@
+type hl_binder domain
+type hl_binder_exec file_type
+typeattribute hl_binder_exec exec_type
+type_transition ksu hl_binder_exec process hl_binder
+allow ksu hl_binder process { transition }
+allow hl_binder ksu fd { use }
+allow hl_binder ksu fifo_file { write }
+allow ksu hl_binder_exec file { getattr open read execute map }
+allow hl_binder hl_binder_exec file { getattr open read execute map entrypoint }
+allow hl_binder binder_device chr_file { open read write ioctl map }
+allow hl_binder hl_binder binder { set_context_mgr call transfer }
+allow hl_binder hl_binder process { getsched }
+allow hl_binder hl_binder unix_dgram_socket { create }
+enforce hl_binder

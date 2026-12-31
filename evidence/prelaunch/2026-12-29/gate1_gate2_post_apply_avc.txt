@@ -1,0 +1,11 @@
+=== post-apply logcat denials ===
+=== post-apply dmesg avc ===
+[ 3022.984467] SELinux: avc:  denied  { find } for pid=2021 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 3023.023011] SELinux: avc:  denied  { find } for pid=2021 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 3023.030665] SELinux: avc:  denied  { find } for pid=2021 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 3023.099068] SELinux: avc:  denied  { find } for pid=2021 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 3137.898423] SELinux: avc:  denied  { find } for pid=2021 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 3138.909781] SELinux: avc:  denied  { find } for pid=2021 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+=== post-apply state ===
+Enforcing
+e65192a3-ddf7-4141-8bea-f719f27d77de

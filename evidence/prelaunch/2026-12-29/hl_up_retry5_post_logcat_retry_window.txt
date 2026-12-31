@@ -1,0 +1,262 @@
+15:01:19 CET
+logcat_total=14366
+logcat_avc=24
+12-29 15:00:32.737 29550 30311 V AconfigFlags: Read Aconfig default flag value android.app.enable_night_mode_binder_cache = true
+12-29 15:00:32.746 28602 28655 W ActivityManager: Slow operation: 56ms so far, now at startProcess: returned from zygote!
+12-29 15:00:32.798 29550 30311 V AconfigFlags: Read Aconfig default flag value android.permission.flags.system_server_role_controller_enabled = true
+12-29 15:00:32.807 29550 30311 V AconfigFlags: Read Aconfig default flag value com.android.hardware.libsensor.flags.sensormanager_ping_binder = true
+12-29 15:00:34.405 28602 28654 I HwActivityManagerServiceEx: attempt to unfreeze proc: 2072 for binder transaction
+12-29 15:00:34.491 28602 28655 W ActivityManager: Slow operation: 62ms so far, now at startProcess: returned from zygote!
+12-29 15:00:34.556 28602 28655 W ActivityManager: Slow operation: 68ms so far, now at startProcess: returned from zygote!
+12-29 15:00:35.859 28602 28655 W ActivityManager: Slow operation: 120ms so far, now at startProcess: returned from zygote!
+12-29 15:00:35.920 28602 28655 W ActivityManager: Slow operation: 144ms so far, now at startProcess: asking zygote to start proc
+12-29 15:00:35.961 28602 28655 W ActivityManager: Slow operation: 185ms so far, now at startProcess: returned from zygote!
+12-29 15:00:36.285 28602 28655 W ActivityManager: Slow operation: 58ms so far, now at startProcess: returned from zygote!
+12-29 15:00:39.456 28602 28655 W ActivityManager: Slow operation: 87ms so far, now at startProcess: returned from zygote!
+12-29 15:00:42.694 28602 28655 W ActivityManager: Slow operation: 238ms so far, now at startProcess: returned from zygote!
+12-29 15:00:44.840 28602 28655 W ActivityManager: Slow operation: 498ms so far, now at startProcess: returned from zygote!
+12-29 15:00:47.488 28602 28655 W ActivityManager: Slow operation: 51ms so far, now at startProcess: returned from zygote!
+12-29 15:00:47.813 28602 28655 W ActivityManager: Slow operation: 64ms so far, now at startProcess: returned from zygote!
+12-29 15:00:50.759 28602 28655 W ActivityManager: Slow operation: 62ms so far, now at startProcess: returned from zygote!
+12-29 15:00:51.458 28602 28655 W ActivityManager: Slow operation: 53ms so far, now at startProcess: asking zygote to start proc
+12-29 15:00:51.542 28602 28655 W ActivityManager: Slow operation: 141ms so far, now at startProcess: returned from zygote!
+12-29 15:00:52.413 28602 28655 W ActivityManager: Slow operation: 64ms so far, now at startProcess: returned from zygote!
+12-29 15:00:53.716  1127  1153 I keystore2: vendor/honor/system/base/system/security/keystore2/keystore_debug/honor_keystore_database_log.rs:36 - "keystore2/src/service.rs".name="system_server" in "grant()." pid=28602
+12-29 15:00:53.716  1127  1153 I keystore2: vendor/honor/system/base/system/security/keystore2/keystore_debug/honor_keystore_database_log.rs:36 - "keystore2/src/database.rs".name="system_server" in "with_transaction" pid=28602
+12-29 15:00:53.785  1127  1153 I keystore2: vendor/honor/system/base/system/security/keystore2/keystore_debug/honor_keystore_database_log.rs:36 - "keystore2/src/service.rs".name="system_server" in "grant()." pid=28602
+12-29 15:00:53.785  1127  1153 I keystore2: vendor/honor/system/base/system/security/keystore2/keystore_debug/honor_keystore_database_log.rs:36 - "keystore2/src/database.rs".name="system_server" in "with_transaction" pid=28602
+12-29 15:00:55.326 28602 28655 W ActivityManager: Slow operation: 168ms so far, now at startProcess: returned from zygote!
+12-29 15:00:56.965 28602 28655 W ActivityManager: Slow operation: 132ms so far, now at startProcess: returned from zygote!
+12-29 15:00:59.956 28602 28655 W ActivityManager: Slow operation: 119ms so far, now at startProcess: returned from zygote!
+12-29 15:01:01.529 28602 28655 W ActivityManager: Slow operation: 63ms so far, now at startProcess: returned from zygote!
+12-29 15:01:03.567 28602 28655 W ActivityManager: Slow operation: 174ms so far, now at startProcess: returned from zygote!
+12-29 15:01:03.698 28602 28655 W ActivityManager: Slow operation: 169ms so far, now at startProcess: asking zygote to start proc
+12-29 15:01:03.832 28602 28655 W ActivityManager: Slow operation: 303ms so far, now at startProcess: returned from zygote!
+12-29 15:01:04.128 28602 28655 W ActivityManager: Slow operation: 56ms so far, now at startProcess: returned from zygote!
+12-29 15:01:04.821 28602 28655 W ActivityManager: Slow operation: 119ms so far, now at startProcess: returned from zygote!
+12-29 15:01:08.619 28602 28654 I HwActivityManagerServiceEx: attempt to unfreeze proc: 2941 for binder transaction
+12-29 15:01:08.974 28602 28655 W ActivityManager: Slow operation: 80ms so far, now at startProcess: returned from zygote!
+12-29 15:01:09.086 28602 28655 W ActivityManager: Slow operation: 110ms so far, now at startProcess: returned from zygote!
+12-29 15:01:09.655 28602 28655 W ActivityManager: Slow operation: 90ms so far, now at startProcess: returned from zygote!
+12-29 15:01:10.082 28602 28655 W ActivityManager: Slow operation: 55ms so far, now at startProcess: returned from zygote!
+12-29 15:01:10.260  5008  5008 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-29 15:01:10.260  5008  5008 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-29 15:01:10.404 28569 28569 I Zygote  : Entering forkRepeatedly native zygote loop
+12-29 15:01:11.266 28569 28569 I Zygote  : Entering forkRepeatedly native zygote loop
+12-29 15:01:11.310 28602 28655 W ActivityManager: Slow operation: 66ms so far, now at startProcess: returned from zygote!
+12-29 15:01:11.529  5070  5070 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/org.apache.http.legacy.jar
+12-29 15:01:11.572  5070  5070 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-29 15:01:11.572  5070  5070 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-29 15:01:11.803   482   482 W ndroid.settings: type=1400 audit(0.0:15975): avc:  denied  { read } for  name="u:object_r:boardid_prop:s0" dev="tmpfs" ino=236 scontext=u:r:system_app:s0 tcontext=u:object_r:boardid_prop:s0 tclass=file permissive=0
+12-29 15:01:12.046 28602 28613 W system_server: Suspending all threads took: 54.411ms
+12-29 15:01:12.050  2010  2483 W ServiceManager: Waited one second for vendor.qti.data.qmsservice.IQmsService (is service started? are binder threads started and available?)
+12-29 15:01:12.111 28602 28602 I system_server: IncrementDisableThreadFlip blocked for 28.020ms
+12-29 15:01:12.111 28602 29001 I system_server: IncrementDisableThreadFlip blocked for 25.225ms
+12-29 15:01:12.359   900   900 W lmkd    : type=1400 audit(0.0:15976): avc:  denied  { read } for  name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=675 scontext=u:r:lmkd:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
+12-29 15:01:12.359   900   900 W lmkd    : type=1400 audit(0.0:15977): avc:  denied  { read } for  name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=675 scontext=u:r:lmkd:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
+12-29 15:01:12.419 32361 32361 W lowpool[2]: type=1400 audit(0.0:15978): avc:  denied  { read } for  name="u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=679 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0
+12-29 15:01:12.475  5070  5070 W or.systemserver: type=1400 audit(0.0:15979): avc:  denied  { read } for  name="u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=679 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0
+12-29 15:01:12.917 28602 28613 I system_server: Background young concurrent mark compact GC freed 26MB AllocSpace bytes, 28(1328KB) LOS objects, 22% free, 82MB/106MB, paused 77.507ms,27.911ms total 1.507s
+12-29 15:01:12.952 28602 29414 E P2pExtManager: WiFiEnhanceP2pService binder is null
+12-29 15:01:12.956 28602 29330 E P2pExtManager: WiFiEnhanceP2pService binder is null
+12-29 15:01:12.957 28602 29417 E P2pExtManager: WiFiEnhanceP2pService binder is null
+12-29 15:01:12.958 28602 29415 E P2pExtManager: WiFiEnhanceP2pService binder is null
+12-29 15:01:13.064  2010  2483 W ServiceManager: Waited one second for vendor.qti.data.qmsservice.IQmsService (is service started? are binder threads started and available?)
+12-29 15:01:13.347 28569 28569 I Zygote  : Entering forkRepeatedly native zygote loop
+12-29 15:01:13.380 28602 28655 W ActivityManager: Slow operation: 55ms so far, now at startProcess: returned from zygote!
+12-29 15:01:13.511  5133  5133 W re-initialized>: type=1400 audit(0.0:15980): avc:  denied  { write } for  name="hwlog_jank" dev="tmpfs" ino=1502 scontext=u:r:vendor_location_app:s0 tcontext=u:object_r:jank_device:s0 tclass=chr_file permissive=0
+12-29 15:01:13.511  5133  5133 W re-initialized>: type=1400 audit(0.0:15981): avc:  denied  { write } for  name="hwlog_jank" dev="tmpfs" ino=1502 scontext=u:r:vendor_location_app:s0 tcontext=u:object_r:jank_device:s0 tclass=chr_file permissive=0
+12-29 15:01:13.665 28602 28602 W system_server: Unknown chunk type '200'.
+12-29 15:01:13.674 28602 28602 W system_server: Unknown chunk type '200'.
+12-29 15:01:13.676 28602 28602 W system_server: Unknown chunk type '200'.
+12-29 15:01:14.074  2010  2483 W ServiceManager: Waited one second for vendor.qti.data.qmsservice.IQmsService (is service started? are binder threads started and available?)
+12-29 15:01:14.384 28569 28569 I Zygote  : Entering forkRepeatedly native zygote loop
+12-29 15:01:14.542 28602 28655 W ActivityManager: Slow operation: 182ms so far, now at startProcess: returned from zygote!
+12-29 15:01:14.891  2408  2424 I IPCThreadState: oneway function results for code 2 on binder at 0xb4000072de851140 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-29 15:01:14.991  1743  1743 W ssioncontroller: type=1400 audit(0.0:15983): avc:  denied  { read } for  name="u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=679 scontext=u:r:permissioncontroller_app:s0:c166,c256,c522,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0
+12-29 15:01:15.007  5182  5182 W re-initialized>: type=1400 audit(0.0:15984): avc:  denied  { write } for  name="hwlog_jank" dev="tmpfs" ino=1502 scontext=u:r:vendor_qtidataservices_app:s0:c120,c256,c522,c768 tcontext=u:object_r:jank_device:s0 tclass=chr_file permissive=0
+12-29 15:01:15.007  5182  5182 W re-initialized>: type=1400 audit(0.0:15985): avc:  denied  { write } for  name="hwlog_jank" dev="tmpfs" ino=1502 scontext=u:r:vendor_qtidataservices_app:s0:c120,c256,c522,c768 tcontext=u:object_r:jank_device:s0 tclass=chr_file permissive=0
+12-29 15:01:15.027  5182  5182 W qtidataservices: type=1400 audit(0.0:15986): avc:  denied  { read } for  name="u:object_r:default_prop:s0" dev="tmpfs" ino=308 scontext=u:r:vendor_qtidataservices_app:s0:c120,c256,c522,c768 tcontext=u:object_r:default_prop:s0 tclass=file permissive=0
+12-29 15:01:15.031  5182  5182 W qtidataservices: type=1400 audit(0.0:15987): avc:  denied  { read } for  name="u:object_r:default_prop:s0" dev="tmpfs" ino=308 scontext=u:r:vendor_qtidataservices_app:s0:c120,c256,c522,c768 tcontext=u:object_r:default_prop:s0 tclass=file permissive=0
+12-29 15:01:15.031  5182  5182 W qtidataservices: type=1400 audit(0.0:15988): avc:  denied  { read } for  name="u:object_r:default_prop:s0" dev="tmpfs" ino=308 scontext=u:r:vendor_qtidataservices_app:s0:c120,c256,c522,c768 tcontext=u:object_r:default_prop:s0 tclass=file permissive=0
+12-29 15:01:15.031  5182  5182 W qtidataservices: type=1400 audit(0.0:15989): avc:  denied  { read } for  name="u:object_r:default_prop:s0" dev="tmpfs" ino=308 scontext=u:r:vendor_qtidataservices_app:s0:c120,c256,c522,c768 tcontext=u:object_r:default_prop:s0 tclass=file permissive=0
+12-29 15:01:15.068  5182  5182 D nativeloader: InitLlndkLibrariesVendor: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-aarch64-android.so:libclang_rt.asan-arm-android.so:libclang_rt.hwasan-aarch64-android.so:libdl.so:libft2.so:liblog.so:libm.so:libmediandk.so:libnativewindow.so:libneuralnetworks.so:libselinux.so:libsync.so:libvndksupport.so:libvulkan.so
+12-29 15:01:15.081  2010  2483 W ServiceManager: Waited one second for vendor.qti.data.qmsservice.IQmsService (is service started? are binder threads started and available?)
+12-29 15:01:15.518 28602 29417 E P2pExtManager: WiFiEnhanceP2pService binder is null
+12-29 15:01:15.519 28602 29417 E P2pExtManager: WiFiEnhanceP2pService binder is null
+12-29 15:01:16.085  2010  2483 W ServiceManager: Waited one second for vendor.qti.data.qmsservice.IQmsService (is service started? are binder threads started and available?)
+12-29 15:01:16.285 28569 28569 I Zygote  : Entering forkRepeatedly native zygote loop
+12-29 15:01:16.342 28602 28655 W ActivityManager: Slow operation: 75ms so far, now at startProcess: returned from zygote!
+12-29 15:01:16.553 28602 28613 W system_server: Suspending all threads took: 47.880ms
+12-29 15:01:16.764   838  1174 V AconfigFlags: Read Aconfig default flag value android.app.enable_night_mode_binder_cache = true
+12-29 15:01:16.774   838  1174 V AconfigFlags: Read Aconfig default flag value android.permission.flags.system_server_role_controller_enabled = true
+12-29 15:01:16.790   838  1174 V AconfigFlags: Read Aconfig default flag value com.android.hardware.libsensor.flags.sensormanager_ping_binder = true
+12-29 15:01:16.792   838  1174 V AconfigFlags: Read Aconfig default flag value com.android.internal.telephony.flags.prevent_system_server_and_phone_deadlock = true
+12-29 15:01:16.826   838  1174 V AconfigFlags: Read Aconfig default flag value com.android.server.am.log_excessive_binder_proxies = false
+12-29 15:01:16.829   838  1174 V AconfigFlags: Read Aconfig default flag value com.android.systemui.notification_row_content_binder_refactor = false
+12-29 15:01:16.829   838  1174 V AconfigFlags: Read Aconfig default flag value com.android.systemui.slice_manager_binder_call_background = true
+12-29 15:01:16.863  5252  5252 W re-initialized>: type=1400 audit(0.0:15998): avc:  denied  { write } for  name="hwlog_jank" dev="tmpfs" ino=1502 scontext=u:r:vendor_qtelephony:s0:c152,c256,c522,c768 tcontext=u:object_r:jank_device:s0 tclass=chr_file permissive=0
+12-29 15:01:16.949 28602 29417 E P2pExtManager: WiFiEnhanceP2pService binder is null
+12-29 15:01:16.951 28602 29361 E P2pExtManager: WiFiEnhanceP2pService binder is null
+12-29 15:01:16.952 28602 29415 E P2pExtManager: WiFiEnhanceP2pService binder is null
+12-29 15:01:16.994 28602 29424 E P2pExtManager: WiFiEnhanceP2pService binder is null
+12-29 15:01:17.087  2010  2483 W ServiceManager: Waited one second for vendor.qti.data.qmsservice.IQmsService (is service started? are binder threads started and available?)
+12-29 15:01:17.167  5252  5252 W com.qti.phone: type=1400 audit(0.0:15999): avc:  denied  { write } for  name="hwlog_jank" dev="tmpfs" ino=1502 scontext=u:r:vendor_qtelephony:s0:c152,c256,c522,c768 tcontext=u:object_r:jank_device:s0 tclass=chr_file permissive=0
+12-29 15:01:17.249 28569 28569 I Zygote  : Entering forkRepeatedly native zygote loop
+12-29 15:01:17.344 28602 28655 W ActivityManager: Slow operation: 120ms so far, now at startProcess: returned from zygote!
+12-29 15:01:17.351 28602 28613 I system_server: Background concurrent mark compact GC freed 23MB AllocSpace bytes, 45(1940KB) LOS objects, 22% free, 84MB/108MB, paused 107.388ms,28.571ms total 2.467s
+12-29 15:01:17.357 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/Email/Email.apk' with 1 weak references
+12-29 15:01:17.357 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~TIpqDvNxP7X8I6eGO_ZCbQ==/app.revanced.android.gms-A_P3DZ_u4t_wCLEUN0izcw==/base.apk' with 1 weak references
+12-29 15:01:17.358 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~E03EZnGXT9tARwdVCh8C1w==/com.facebook.orca-iCDO9FrAZdixNiBX61t0aQ==/base.apk' with 1 weak references
+12-29 15:01:17.360 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~IppjQpqo07TiS-eImcJ9JA==/com.whatsapp-uvYU08zdNyuB_Jl6Ru-j1w==/base.apk' with 1 weak references
+12-29 15:01:17.360 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~IppjQpqo07TiS-eImcJ9JA==/com.whatsapp-uvYU08zdNyuB_Jl6Ru-j1w==/split_config.arm64_v8a.apk' with 1 weak references
+12-29 15:01:17.361 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~IppjQpqo07TiS-eImcJ9JA==/com.whatsapp-uvYU08zdNyuB_Jl6Ru-j1w==/split_config.xxhdpi.apk' with 1 weak references
+12-29 15:01:17.361 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~IppjQpqo07TiS-eImcJ9JA==/com.whatsapp-uvYU08zdNyuB_Jl6Ru-j1w==/split_i18n_ar.apk' with 1 weak references
+12-29 15:01:17.362 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~aC7YSUvm3I4xxSHaiRxkeA==/org.telegram.messenger-_AePpiZpv4Z_hAHbiilhOg==/base.apk' with 1 weak references
+12-29 15:01:17.364 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~aC7YSUvm3I4xxSHaiRxkeA==/org.telegram.messenger-_AePpiZpv4Z_hAHbiilhOg==/split_config.arm64_v8a.apk' with 1 weak references
+12-29 15:01:17.364 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~aC7YSUvm3I4xxSHaiRxkeA==/org.telegram.messenger-_AePpiZpv4Z_hAHbiilhOg==/split_config.xxhdpi.apk' with 1 weak references
+12-29 15:01:17.365 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~DZpR4pdYa-2VVz4pHY9GBA==/com.google.android.gms-zIJSX1TnuooNWQZQhTPo9w==/base.apk' with 2 weak references
+12-29 15:01:17.366 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~DZpR4pdYa-2VVz4pHY9GBA==/com.google.android.gms-zIJSX1TnuooNWQZQhTPo9w==/split_AdsDynamite_installtime.apk' with 2 weak references
+12-29 15:01:17.366 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~DZpR4pdYa-2VVz4pHY9GBA==/com.google.android.gms-zIJSX1TnuooNWQZQhTPo9w==/split_CronetDynamite_installtime.apk' with 2 weak references
+12-29 15:01:17.366 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~DZpR4pdYa-2VVz4pHY9GBA==/com.google.android.gms-zIJSX1TnuooNWQZQhTPo9w==/split_DynamiteLoader_installtime.apk' with 2 weak references
+12-29 15:01:17.366 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~DZpR4pdYa-2VVz4pHY9GBA==/com.google.android.gms-zIJSX1TnuooNWQZQhTPo9w==/split_DynamiteModulesA_installtime.apk' with 2 weak references
+12-29 15:01:17.366 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~DZpR4pdYa-2VVz4pHY9GBA==/com.google.android.gms-zIJSX1TnuooNWQZQhTPo9w==/split_DynamiteModulesC_installtime.apk' with 2 weak references
+12-29 15:01:17.367 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~DZpR4pdYa-2VVz4pHY9GBA==/com.google.android.gms-zIJSX1TnuooNWQZQhTPo9w==/split_GoogleCertificates_installtime.apk' with 2 weak references
+12-29 15:01:17.367 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~DZpR4pdYa-2VVz4pHY9GBA==/com.google.android.gms-zIJSX1TnuooNWQZQhTPo9w==/split_MapsDynamite_installtime.apk' with 2 weak references
+12-29 15:01:17.367 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~DZpR4pdYa-2VVz4pHY9GBA==/com.google.android.gms-zIJSX1TnuooNWQZQhTPo9w==/split_MeasurementDynamite_installtime.apk' with 2 weak references
+12-29 15:01:17.367 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~DZpR4pdYa-2VVz4pHY9GBA==/com.google.android.gms-zIJSX1TnuooNWQZQhTPo9w==/split_config.en.apk' with 2 weak references
+12-29 15:01:17.368 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~DZpR4pdYa-2VVz4pHY9GBA==/com.google.android.gms-zIJSX1TnuooNWQZQhTPo9w==/split_config.xxhdpi.apk' with 2 weak references
+12-29 15:01:17.368 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~DZpR4pdYa-2VVz4pHY9GBA==/com.google.android.gms-zIJSX1TnuooNWQZQhTPo9w==/split_maps_core_dynamite_ondemand.apk' with 2 weak references
+12-29 15:01:17.389 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/AccessibilityMenu/AccessibilityMenu.apk' with 1 weak references
+12-29 15:01:17.390 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~6oE00WdW6mYmbWkmf0LD-w==/com.google.android.apps.accessibility.voiceaccess-wo8kEV-iFqXSFZmtS25RSg==/base.apk' with 1 weak references
+12-29 15:01:17.390 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~D7eSm1FkwAHaMMN4v58eIQ==/com.google.android.tts-R399E09rzhttb3k-rgQOCA==/base.apk' with 1 weak references
+12-29 15:01:17.390 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~D7eSm1FkwAHaMMN4v58eIQ==/com.google.android.tts-R399E09rzhttb3k-rgQOCA==/split_config.arm64_v8a.apk' with 1 weak references
+12-29 15:01:17.391 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~D7eSm1FkwAHaMMN4v58eIQ==/com.google.android.tts-R399E09rzhttb3k-rgQOCA==/split_config.en.apk' with 1 weak references
+12-29 15:01:17.391 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~D7eSm1FkwAHaMMN4v58eIQ==/com.google.android.tts-R399E09rzhttb3k-rgQOCA==/split_config.xxhdpi.apk' with 1 weak references
+12-29 15:01:17.391 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~PTqwE02R96wmW2bmaLH7sw==/com.touchtype.swiftkey-0SN6Z9S6EMsb1bb3a1wrZA==/base.apk' with 1 weak references
+12-29 15:01:17.392 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~PTqwE02R96wmW2bmaLH7sw==/com.touchtype.swiftkey-0SN6Z9S6EMsb1bb3a1wrZA==/split_config.arm64_v8a.apk' with 1 weak references
+12-29 15:01:17.392 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~PTqwE02R96wmW2bmaLH7sw==/com.touchtype.swiftkey-0SN6Z9S6EMsb1bb3a1wrZA==/split_config.en.apk' with 1 weak references
+12-29 15:01:17.392 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~6oE00WdW6mYmbWkmf0LD-w==/com.google.android.apps.accessibility.voiceaccess-wo8kEV-iFqXSFZmtS25RSg==/split_config.arm64_v8a.apk' with 1 weak references
+12-29 15:01:17.392 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~PTqwE02R96wmW2bmaLH7sw==/com.touchtype.swiftkey-0SN6Z9S6EMsb1bb3a1wrZA==/split_config.xxhdpi.apk' with 1 weak references
+12-29 15:01:17.392 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~3CX0ynEwyA39XfxngNWA1Q==/com.google.android.inputmethod.latin-c9OT2hygcYLin_HKPG5frg==/base.apk' with 1 weak references
+12-29 15:01:17.393 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~6oE00WdW6mYmbWkmf0LD-w==/com.google.android.apps.accessibility.voiceaccess-wo8kEV-iFqXSFZmtS25RSg==/split_voiceaccess_deepclu_feature_module.apk' with 1 weak references
+12-29 15:01:17.393 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~6oE00WdW6mYmbWkmf0LD-w==/com.google.android.apps.accessibility.voiceaccess-wo8kEV-iFqXSFZmtS25RSg==/split_voiceaccess_deepclu_feature_module.config.arm64_v8a.apk' with 1 weak references
+12-29 15:01:17.393 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~6oE00WdW6mYmbWkmf0LD-w==/com.google.android.apps.accessibility.voiceaccess-wo8kEV-iFqXSFZmtS25RSg==/split_voiceaccess_icon_native_feature_module.apk' with 1 weak references
+12-29 15:01:17.393 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~3CX0ynEwyA39XfxngNWA1Q==/com.google.android.inputmethod.latin-c9OT2hygcYLin_HKPG5frg==/split_brella_feature_split.apk' with 1 weak references
+12-29 15:01:17.393 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~3CX0ynEwyA39XfxngNWA1Q==/com.google.android.inputmethod.latin-c9OT2hygcYLin_HKPG5frg==/split_config.xxhdpi.apk' with 1 weak references
+12-29 15:01:17.393 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~3CX0ynEwyA39XfxngNWA1Q==/com.google.android.inputmethod.latin-c9OT2hygcYLin_HKPG5frg==/split_tenoranimation_feature_split.apk' with 1 weak references
+12-29 15:01:17.393 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~xO5Fbw4fZww6b3hPDyEczg==/com.sameerasw.essentials-jMWoYzNP0Cl-AoKiPyh1Fg==/base.apk' with 2 weak references
+12-29 15:01:17.394 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~nwzuvIA8pXIU4Gcdonq4DA==/dev.jason.com.google.android.inputmethod.latin-UdmtORalJGOyTjWN48GodQ==/base.apk' with 1 weak references
+12-29 15:01:17.396 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~6oE00WdW6mYmbWkmf0LD-w==/com.google.android.apps.accessibility.voiceaccess-wo8kEV-iFqXSFZmtS25RSg==/split_voiceaccess_icon_native_feature_module.config.arm64_v8a.apk' with 1 weak references
+12-29 15:01:17.397 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~rRp849Gd0-GmhaPdxXYgyQ==/com.google.android.marvin.talkback-2F3WLf6vmLSc1Secs4u00g==/base.apk' with 1 weak references
+12-29 15:01:17.397 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~ViqB2s1ZzFfEJ2S7cCH5DQ==/org.kde.kdeconnect_tp-TnqZhPWerVMr3fgZo0PYZQ==/base.apk' with 2 weak references
+12-29 15:01:17.398 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~rRp849Gd0-GmhaPdxXYgyQ==/com.google.android.marvin.talkback-2F3WLf6vmLSc1Secs4u00g==/split_config.arm64_v8a.apk' with 1 weak references
+12-29 15:01:17.398 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/HnMultiScreenShot/HnMultiScreenShot.apk' with 1 weak references
+12-29 15:01:17.399 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/HnStylusFeature/HnStylusFeature.apk' with 1 weak references
+12-29 15:01:17.400 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/MagicVoice_oversea/MagicVoice_oversea.apk' with 1 weak references
+12-29 15:01:17.400 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~lWBpQgUdwuIcDt7ThyDoHA==/com.termux.x11-RPu76-YotSsTmOvHwxN6yg==/base.apk' with 1 weak references
+12-29 15:01:17.401 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~rJEvAh-Qmdqj4i6pBXQl1Q==/com.google.android.apps.bard-NGxTBraLPXG4dixIa3iQVw==/base.apk' with 1 weak references
+12-29 15:01:17.402 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~rJEvAh-Qmdqj4i6pBXQl1Q==/com.google.android.apps.bard-NGxTBraLPXG4dixIa3iQVw==/split_config.ar.apk' with 1 weak references
+12-29 15:01:17.431 28602 29415 E P2pExtManager: WiFiEnhanceP2pService binder is null
+12-29 15:01:17.433 28602 29001 E P2pExtManager: WiFiEnhanceP2pService binder is null
+12-29 15:01:17.445 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~rJEvAh-Qmdqj4i6pBXQl1Q==/com.google.android.apps.bard-NGxTBraLPXG4dixIa3iQVw==/split_config.arm64_v8a.apk' with 1 weak references
+12-29 15:01:17.448 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~rJEvAh-Qmdqj4i6pBXQl1Q==/com.google.android.apps.bard-NGxTBraLPXG4dixIa3iQVw==/split_config.en.apk' with 1 weak references
+12-29 15:01:17.448 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~rJEvAh-Qmdqj4i6pBXQl1Q==/com.google.android.apps.bard-NGxTBraLPXG4dixIa3iQVw==/split_config.fr.apk' with 1 weak references
+12-29 15:01:17.448 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~rJEvAh-Qmdqj4i6pBXQl1Q==/com.google.android.apps.bard-NGxTBraLPXG4dixIa3iQVw==/split_config.xxhdpi.apk' with 1 weak references
+12-29 15:01:17.449 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~3iA7tN8G-CWzCRkkxQF7EQ==/com.google.android.gm-4hTUuubYhIiGpMePx188wA==/base.apk' with 1 weak references
+12-29 15:01:17.450 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~3iA7tN8G-CWzCRkkxQF7EQ==/com.google.android.gm-4hTUuubYhIiGpMePx188wA==/split_config.arm64_v8a.apk' with 1 weak references
+12-29 15:01:17.450 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~3iA7tN8G-CWzCRkkxQF7EQ==/com.google.android.gm-4hTUuubYhIiGpMePx188wA==/split_config.en.apk' with 1 weak references
+12-29 15:01:17.450 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~3iA7tN8G-CWzCRkkxQF7EQ==/com.google.android.gm-4hTUuubYhIiGpMePx188wA==/split_config.xxhdpi.apk' with 1 weak references
+12-29 15:01:17.520 28569 28569 I Zygote  : Entering forkRepeatedly native zygote loop
+12-29 15:01:17.558 28602 28655 W ActivityManager: Slow operation: 60ms so far, now at startProcess: returned from zygote!
+12-29 15:01:17.659 32361 32361 W lowpool[2]: type=1400 audit(0.0:16000): avc:  denied  { read } for  name="block" dev="sysfs" ino=40400 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:sysfs_block:s0 tclass=dir permissive=0
+12-29 15:01:17.689 28569 28569 I Zygote  : Entering forkRepeatedly native zygote loop
+12-29 15:01:17.850  5312  5312 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-29 15:01:17.850  5312  5312 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-29 15:01:18.102  2010  2483 W ServiceManager: Waited one second for vendor.qti.data.qmsservice.IQmsService (is service started? are binder threads started and available?)
+12-29 15:01:18.179  5334  5334 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/org.apache.http.legacy.jar
+12-29 15:01:18.179  5334  5334 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-29 15:01:18.179  5334  5334 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-29 15:01:18.340 28569 28569 I Zygote  : Entering forkRepeatedly native zygote loop
+12-29 15:01:18.382 28602 28655 W ActivityManager: Slow operation: 75ms so far, now at startProcess: returned from zygote!
+12-29 15:01:19.173  2010  2483 W ServiceManager: Waited one second for vendor.qti.data.qmsservice.IQmsService (is service started? are binder threads started and available?)
+12-29 15:01:19.255  1127  1177 I keystore2: vendor/honor/system/base/system/security/keystore2/keystore_debug/honor_keystore_database_log.rs:36 - "keystore2/src/service.rs".name="system_server" in "grant()." pid=28602
+12-29 15:01:19.256  1127  1177 I keystore2: vendor/honor/system/base/system/security/keystore2/keystore_debug/honor_keystore_database_log.rs:36 - "keystore2/src/database.rs".name="system_server" in "with_transaction" pid=28602
+12-29 15:01:19.304  1127  1177 I keystore2: vendor/honor/system/base/system/security/keystore2/keystore_debug/honor_keystore_database_log.rs:36 - "keystore2/src/service.rs".name="system_server" in "grant()." pid=28602
+12-29 15:01:19.304  1127  1177 I keystore2: vendor/honor/system/base/system/security/keystore2/keystore_debug/honor_keystore_database_log.rs:36 - "keystore2/src/database.rs".name="system_server" in "with_transaction" pid=28602
+12-29 15:01:19.819 30659 31687 I IPCThreadState: oneway function results for code 2 on binder at 0xb4000072face4a00 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-29 15:01:19.991 28569 28569 I Zygote  : Entering forkRepeatedly native zygote loop
+12-29 15:01:20.033 28602 28655 W ActivityManager: Slow operation: 54ms so far, now at startProcess: returned from zygote!
+12-29 15:01:20.181  2010  2483 W ServiceManager: Waited one second for vendor.qti.data.qmsservice.IQmsService (is service started? are binder threads started and available?)
+12-29 15:01:20.655  5447  5447 W android.rkpdapp: type=1400 audit(0.0:16003): avc:  denied  { write } for  name="hwlog_jank" dev="tmpfs" ino=1502 scontext=u:r:rkpdapp:s0:c163,c256,c522,c768 tcontext=u:object_r:jank_device:s0 tclass=chr_file permissive=0
+12-29 15:01:20.645 28602 28866 W system_server: Unknown chunk type '200'.
+12-29 15:01:20.682 28569 28569 I Zygote  : Entering forkRepeatedly native zygote loop
+12-29 15:01:20.756 28602 28613 I system_server: Background young concurrent mark compact GC freed 22MB AllocSpace bytes, 22(772KB) LOS objects, 20% free, 86MB/108MB, paused 34.517ms,17.306ms total 1.791s
+12-29 15:01:20.763 28602 28655 W ActivityManager: Slow operation: 92ms so far, now at startProcess: returned from zygote!
+12-29 15:01:20.805 28602 28866 W system_server: Unknown chunk type '200'.
+12-29 15:01:20.807 28602 28866 W system_server: Unknown chunk type '200'.
+12-29 15:01:20.843  5481  5481 W re-initialized>: type=1400 audit(0.0:16004): avc:  denied  { write } for  name="hwlog_jank" dev="tmpfs" ino=1502 scontext=u:r:shell:s0 tcontext=u:object_r:jank_device:s0 tclass=chr_file permissive=0
+12-29 15:01:20.843  5481  5481 W re-initialized>: type=1400 audit(0.0:16005): avc:  denied  { write } for  name="hwlog_jank" dev="tmpfs" ino=1502 scontext=u:r:shell:s0 tcontext=u:object_r:jank_device:s0 tclass=chr_file permissive=0
+12-29 15:01:20.871  1200  1200 W binder:1200_1: type=1400 audit(0.0:16006): avc:  denied  { read } for  name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=573 scontext=u:r:gmscore_app:s0:c522,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0
+12-29 15:01:21.183  2010  2483 W ServiceManager: Waited one second for vendor.qti.data.qmsservice.IQmsService (is service started? are binder threads started and available?)
+12-29 15:01:21.275  5481  5481 W m.android.shell: type=1400 audit(0.0:16008): avc:  denied  { write } for  name="hwlog_jank" dev="tmpfs" ino=1502 scontext=u:r:shell:s0 tcontext=u:object_r:jank_device:s0 tclass=chr_file permissive=0
+12-29 15:01:21.303 28569 28569 I Zygote  : Entering forkRepeatedly native zygote loop
+12-29 15:01:21.612  5525  5525 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.test.base.jar
+12-29 15:01:21.886 28569 28569 I Zygote  : Entering forkRepeatedly native zygote loop
+12-29 15:01:22.116  5561  5561 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-29 15:01:22.116  5561  5561 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-29 15:01:22.185  2010  2483 W ServiceManager: Waited one second for vendor.qti.data.qmsservice.IQmsService (is service started? are binder threads started and available?)
+12-29 15:01:23.189  2010  2483 W ServiceManager: Waited one second for vendor.qti.data.qmsservice.IQmsService (is service started? are binder threads started and available?)
+12-29 15:01:23.279  1200  1200 W lowpool[3]: type=1400 audit(0.0:16009): avc:  denied  { read } for  name="u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=679 scontext=u:r:gmscore_app:s0:c522,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0
+12-29 15:01:23.535 28602 28613 W system_server: Suspending all threads took: 7.617ms
+12-29 15:01:23.779 32361 32361 W binder:32361_4: type=1400 audit(0.0:16010): avc:  denied  { read } for  name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=573 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0
+12-29 15:01:23.779 32361 32361 W binder:32361_4: type=1400 audit(0.0:16011): avc:  denied  { read } for  name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=206 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0
+12-29 15:01:24.196  2010  2483 W ServiceManager: Waited one second for vendor.qti.data.qmsservice.IQmsService (is service started? are binder threads started and available?)
+12-29 15:01:24.261 28602 29360 E P2pExtManager: WiFiEnhanceP2pService binder is null
+12-29 15:01:24.267 32361 32361 W binder:32361_4: type=1400 audit(0.0:16012): avc:  denied  { read } for  name="block" dev="sysfs" ino=40400 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:sysfs_block:s0 tclass=dir permissive=0
+12-29 15:01:24.421 28602 28613 I system_server: Background concurrent mark compact GC freed 18MB AllocSpace bytes, 26(1736KB) LOS objects, 22% free, 84MB/108MB, paused 26.271ms,22.770ms total 2.327s
+12-29 15:01:24.475 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~E03EZnGXT9tARwdVCh8C1w==/com.facebook.orca-iCDO9FrAZdixNiBX61t0aQ==/base.apk' with 1 weak references
+12-29 15:01:24.476 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~x1qQVQrlvg3a8yJLKGv6qQ==/com.microsoft.emmx-XNoH6UO_sdoAidUsv9MfUg==/base.apk' with 1 weak references
+12-29 15:01:24.477 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~x1qQVQrlvg3a8yJLKGv6qQ==/com.microsoft.emmx-XNoH6UO_sdoAidUsv9MfUg==/split_chrome.apk' with 1 weak references
+12-29 15:01:24.478 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~x1qQVQrlvg3a8yJLKGv6qQ==/com.microsoft.emmx-XNoH6UO_sdoAidUsv9MfUg==/split_config.en.apk' with 1 weak references
+12-29 15:01:24.487 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~x1qQVQrlvg3a8yJLKGv6qQ==/com.microsoft.emmx-XNoH6UO_sdoAidUsv9MfUg==/split_on_demand.apk' with 1 weak references
+12-29 15:01:24.488 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~9Q3J_oN4h54akPmdPhmotA==/com.nhn.android.search-3edbD1ih3QKCV8V3bzxbMg==/base.apk' with 1 weak references
+12-29 15:01:24.489 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~DZpR4pdYa-2VVz4pHY9GBA==/com.google.android.gms-zIJSX1TnuooNWQZQhTPo9w==/base.apk' with 1 weak references
+12-29 15:01:24.489 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~DZpR4pdYa-2VVz4pHY9GBA==/com.google.android.gms-zIJSX1TnuooNWQZQhTPo9w==/split_AdsDynamite_installtime.apk' with 1 weak references
+12-29 15:01:24.490 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~DZpR4pdYa-2VVz4pHY9GBA==/com.google.android.gms-zIJSX1TnuooNWQZQhTPo9w==/split_CronetDynamite_installtime.apk' with 1 weak references
+12-29 15:01:24.505 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~DZpR4pdYa-2VVz4pHY9GBA==/com.google.android.gms-zIJSX1TnuooNWQZQhTPo9w==/split_DynamiteLoader_installtime.apk' with 1 weak references
+12-29 15:01:24.505 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~DZpR4pdYa-2VVz4pHY9GBA==/com.google.android.gms-zIJSX1TnuooNWQZQhTPo9w==/split_DynamiteModulesA_installtime.apk' with 1 weak references
+12-29 15:01:24.505 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~DZpR4pdYa-2VVz4pHY9GBA==/com.google.android.gms-zIJSX1TnuooNWQZQhTPo9w==/split_DynamiteModulesC_installtime.apk' with 1 weak references
+12-29 15:01:24.506 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~DZpR4pdYa-2VVz4pHY9GBA==/com.google.android.gms-zIJSX1TnuooNWQZQhTPo9w==/split_GoogleCertificates_installtime.apk' with 1 weak references
+12-29 15:01:24.506 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~DZpR4pdYa-2VVz4pHY9GBA==/com.google.android.gms-zIJSX1TnuooNWQZQhTPo9w==/split_MapsDynamite_installtime.apk' with 1 weak references
+12-29 15:01:24.506 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~DZpR4pdYa-2VVz4pHY9GBA==/com.google.android.gms-zIJSX1TnuooNWQZQhTPo9w==/split_MeasurementDynamite_installtime.apk' with 1 weak references
+12-29 15:01:24.506 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~DZpR4pdYa-2VVz4pHY9GBA==/com.google.android.gms-zIJSX1TnuooNWQZQhTPo9w==/split_config.en.apk' with 1 weak references
+12-29 15:01:24.506 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~DZpR4pdYa-2VVz4pHY9GBA==/com.google.android.gms-zIJSX1TnuooNWQZQhTPo9w==/split_config.xxhdpi.apk' with 1 weak references
+12-29 15:01:24.507 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~DZpR4pdYa-2VVz4pHY9GBA==/com.google.android.gms-zIJSX1TnuooNWQZQhTPo9w==/split_maps_core_dynamite_ondemand.apk' with 1 weak references
+12-29 15:01:24.586 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~D7eSm1FkwAHaMMN4v58eIQ==/com.google.android.tts-R399E09rzhttb3k-rgQOCA==/base.apk' with 1 weak references
+12-29 15:01:24.587 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~D7eSm1FkwAHaMMN4v58eIQ==/com.google.android.tts-R399E09rzhttb3k-rgQOCA==/split_config.arm64_v8a.apk' with 1 weak references
+12-29 15:01:24.587 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~D7eSm1FkwAHaMMN4v58eIQ==/com.google.android.tts-R399E09rzhttb3k-rgQOCA==/split_config.en.apk' with 1 weak references
+12-29 15:01:24.587 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~D7eSm1FkwAHaMMN4v58eIQ==/com.google.android.tts-R399E09rzhttb3k-rgQOCA==/split_config.xxhdpi.apk' with 1 weak references
+12-29 15:01:24.587 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~PTqwE02R96wmW2bmaLH7sw==/com.touchtype.swiftkey-0SN6Z9S6EMsb1bb3a1wrZA==/base.apk' with 1 weak references
+12-29 15:01:24.588 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~PTqwE02R96wmW2bmaLH7sw==/com.touchtype.swiftkey-0SN6Z9S6EMsb1bb3a1wrZA==/split_config.arm64_v8a.apk' with 1 weak references
+12-29 15:01:24.588 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~PTqwE02R96wmW2bmaLH7sw==/com.touchtype.swiftkey-0SN6Z9S6EMsb1bb3a1wrZA==/split_config.en.apk' with 1 weak references
+12-29 15:01:24.588 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~PTqwE02R96wmW2bmaLH7sw==/com.touchtype.swiftkey-0SN6Z9S6EMsb1bb3a1wrZA==/split_config.xxhdpi.apk' with 1 weak references
+12-29 15:01:24.588 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~3CX0ynEwyA39XfxngNWA1Q==/com.google.android.inputmethod.latin-c9OT2hygcYLin_HKPG5frg==/base.apk' with 1 weak references
+12-29 15:01:24.589 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~3CX0ynEwyA39XfxngNWA1Q==/com.google.android.inputmethod.latin-c9OT2hygcYLin_HKPG5frg==/split_brella_feature_split.apk' with 1 weak references
+12-29 15:01:24.589 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~3CX0ynEwyA39XfxngNWA1Q==/com.google.android.inputmethod.latin-c9OT2hygcYLin_HKPG5frg==/split_config.xxhdpi.apk' with 1 weak references
+12-29 15:01:24.589 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~3CX0ynEwyA39XfxngNWA1Q==/com.google.android.inputmethod.latin-c9OT2hygcYLin_HKPG5frg==/split_tenoranimation_feature_split.apk' with 1 weak references
+12-29 15:01:24.589 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~xO5Fbw4fZww6b3hPDyEczg==/com.sameerasw.essentials-jMWoYzNP0Cl-AoKiPyh1Fg==/base.apk' with 1 weak references
+12-29 15:01:24.598 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~nwzuvIA8pXIU4Gcdonq4DA==/dev.jason.com.google.android.inputmethod.latin-UdmtORalJGOyTjWN48GodQ==/base.apk' with 1 weak references
+12-29 15:01:24.599 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~9Q3J_oN4h54akPmdPhmotA==/com.nhn.android.search-3edbD1ih3QKCV8V3bzxbMg==/split_config.arm64_v8a.apk' with 1 weak references
+12-29 15:01:24.599 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~9Q3J_oN4h54akPmdPhmotA==/com.nhn.android.search-3edbD1ih3QKCV8V3bzxbMg==/split_config.xxhdpi.apk' with 1 weak references
+12-29 15:01:24.600 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~ViqB2s1ZzFfEJ2S7cCH5DQ==/org.kde.kdeconnect_tp-TnqZhPWerVMr3fgZo0PYZQ==/base.apk' with 1 weak references
+12-29 15:01:24.601 28602 28615 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~FaiRseIuO6oO29pq4cIN6A==/com.reddit.frontpage-R4fs9Iihd5W-xs-CyTiAOA==/base.apk' with 1 weak references
+12-29 15:01:24.839  5674  5674 W getprop : type=1400 audit(0.0:16013): avc:  denied  { map } for  path="/dev/__properties__/u:object_r:honor_perf_persist_public_read_prop:s0" dev="tmpfs" ino=410 scontext=u:r:priv_app:s0:c522,c768 tcontext=u:object_r:honor_perf_persist_public_read_prop:s0 tclass=file permissive=0
+12-29 15:01:24.843  5674  5674 W getprop : type=1400 audit(0.0:16014): avc:  denied  { open } for  path="/dev/__properties__/u:object_r:ims_debug_prop:s0" dev="tmpfs" ino=433 scontext=u:r:priv_app:s0:c522,c768 tcontext=u:object_r:ims_debug_prop:s0 tclass=file permissive=0
+12-29 15:01:24.843  5674  5674 W getprop : type=1400 audit(0.0:16015): avc:  denied  { open } for  path="/dev/__properties__/u:object_r:logcat_prop:s0" dev="tmpfs" ino=463 scontext=u:r:priv_app:s0:c522,c768 tcontext=u:object_r:logcat_prop:s0 tclass=file permissive=0
+12-29 15:01:25.095  5678  5678 W mount   : type=1400 audit(0.0:16016): avc:  denied  { search } for  name="vendor" dev="tmpfs" ino=2 scontext=u:r:priv_app:s0:c522,c768 tcontext=u:object_r:mnt_vendor_file:s0 tclass=dir permissive=0
+12-29 15:01:25.095  5678  5678 W mount   : type=1400 audit(0.0:16017): avc:  denied  { search } for  name="vendor" dev="tmpfs" ino=2 scontext=u:r:priv_app:s0:c522,c768 tcontext=u:object_r:mnt_vendor_file:s0 tclass=dir permissive=0
+12-29 15:01:25.154 28602 28642 W system_server: Unknown chunk type '200'.
+12-29 15:01:25.158 28602 28642 W system_server: Unknown chunk type '200'.
+12-29 15:01:25.160 28602 28642 W system_server: Unknown chunk type '200'.
+12-29 15:01:25.203  2010  2483 W ServiceManager: Waited one second for vendor.qti.data.qmsservice.IQmsService (is service started? are binder threads started and available?)

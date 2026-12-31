@@ -1,0 +1,2 @@
+NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["selinuxfs"], class: ["file"], perm: ["getattr", "open", "read"] })
+SELINUXFS_APPLY_RC=0

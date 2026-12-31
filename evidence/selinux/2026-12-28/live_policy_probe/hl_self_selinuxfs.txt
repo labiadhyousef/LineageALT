@@ -1,0 +1,1 @@
+allow hl_launcher selinuxfs file { getattr open read }

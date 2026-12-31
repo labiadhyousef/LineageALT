@@ -1,0 +1,27 @@
+=== hl_up retry7 failure lines and AVCs ===
+
+guest_boot.log:
+[inner] Mounting private BinderFS before domain transition...
+[inner] Pivoting root to /data/local/tmp/honorlineage/rootfs...
+[inner] FATAL: private BinderFS bind for /dev/binder not mounted; refusing guest boot
+
+switch.log new lines (baseline line 19198):
+[18:23:11] [switch] Applied SELinux policy rules from /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+[18:23:11] [switch] Verified hl_guest_enter transition (hl_launcher enforcing)
+[18:23:12] [switch] Guest container launched. Logs: /data/local/tmp/honorlineage/guest_boot.log
+[18:23:12] [failsafe] inner.sh exited (rc=1)
+[18:23:12] [failsafe] New crash captures: /data/local/tmp/honorlineage/crash_dmesg_20261229-182312.log /data/local/tmp/honorlineage/crash_logcat_tail_20261229-182312.log
+[18:23:15] [failsafe] Auto-returning to MagicOS 10 in-place...
+
+crash_logcat_tail_20261229-182312.log lines 244-251 (only hl_launcher AVCs in retry7):
+12-29 18:23:12.299 28555 28555 W sh      : type=1400 audit(0.0:22022): avc:  denied  { ioctl } for  path="/data/local/tmp/honorlineage/guest_boot.log" dev="dm-26" ino=1528474 ioctlcmd=0x5401 scontext=u:r:hl_launcher:s0 tcontext=u:object_r:shell_data_file:s0 tclass=file permissive=0
+12-29 18:23:12.359 28574 28574 W readlink: type=1400 audit(0.0:22023): avc:  denied  { search } for  name="1" dev="proc" ino=9908 scontext=u:r:hl_launcher:s0 tcontext=u:r:init:s0 tclass=dir permissive=0
+12-29 18:23:12.499 28584 28584 W ls      : type=1400 audit(0.0:22024): avc:  denied  { ioctl } for  path="pipe:[1488496]" dev="pipefs" ino=1488496 ioctlcmd=0x5401 scontext=u:r:hl_launcher:s0 tcontext=u:r:hl_launcher:s0 tclass=fifo_file permissive=0
+12-29 18:23:12.499 28584 28584 W ls      : type=1400 audit(0.0:22025): avc:  denied  { ioctl } for  path="pipe:[1488496]" dev="pipefs" ino=1488496 ioctlcmd=0x5401 scontext=u:r:hl_launcher:s0 tcontext=u:r:hl_launcher:s0 tclass=fifo_file permissive=0
+12-29 18:23:12.539 28586 28586 W ls      : type=1400 audit(0.0:22026): avc:  denied  { ioctl } for  path="pipe:[1490333]" dev="pipefs" ino=1490333 ioctlcmd=0x5401 scontext=u:r:hl_launcher:s0 tcontext=u:r:hl_launcher:s0 tclass=fifo_file permissive=0
+12-29 18:23:12.539 28586 28586 W ls      : type=1400 audit(0.0:22027): avc:  denied  { ioctl } for  path="pipe:[1490333]" dev="pipefs" ino=1490333 ioctlcmd=0x5401 scontext=u:r:hl_launcher:s0 tcontext=u:r:hl_launcher:s0 tclass=fifo_file permissive=0
+12-29 18:23:12.655 28594 28594 W ls      : type=1400 audit(0.0:22028): avc:  denied  { ioctl } for  path="pipe:[1482641]" dev="pipefs" ino=1482641 ioctlcmd=0x5401 scontext=u:r:hl_launcher:s0 tcontext=u:r:hl_launcher:s0 tclass=fifo_file permissive=0
+12-29 18:23:12.655 28594 28594 W ls      : type=1400 audit(0.0:22029): avc:  denied  { ioctl } for  path="pipe:[1482641]" dev="pipefs" ino=1482641 ioctlcmd=0x5401 scontext=u:r:hl_launcher:s0 tcontext=u:r:hl_launcher:s0 tclass=fifo_file permissive=0
+
+No binderfs, binder_device, /dev/binder, or mount AVC appears in retry7.
+The AVCs above are the same pre-existing hl_launcher file/fifo/readlink denials seen earlier.

@@ -1,0 +1,15 @@
+=== pre-apply dmesg AVC/audit snapshot ===
+date_utc=2026-12-29T12:45:45Z
+--- dmesg avc denied count ---
+0
+--- hl_ AVC lines in dmesg ---
+--- all dmesg AVC denied lines ---
+--- all dmesg audit_lost lines ---
+--- last dmesg audit_lost value ---
+--- pre-apply logcat AVC denied lines ---
+12-29 13:43:45.599 14266 14266 W com.facebook.appmanager: type=1400 audit(0.0:7232): avc:  denied  { read } for  comm=5369676E616C2043617463686572 name="com.facebook.appmanager" dev="dm-26" ino=3057 scontext=u:r:untrusted_app:s0:c177,c256,c512,c768 tcontext=u:object_r:user_profile_data_file:s0 tclass=dir permissive=0
+12-29 13:43:45.771  1127  1127 W binder:1127_9: type=1400 audit(0.0:7233): avc:  denied  { getattr } for  path="/proc/13943/cmdline" dev="proc" ino=227849 scontext=u:r:keystore:s0 tcontext=u:r:untrusted_app:s0:c10,c257,c512,c768 tclass=file permissive=0
+12-29 13:43:45.779  1127  1127 W binder:1127_9: type=1400 audit(0.0:7234): avc:  denied  { getattr } for  path="/proc/13943/cmdline" dev="proc" ino=227849 scontext=u:r:keystore:s0 tcontext=u:r:untrusted_app:s0:c10,c257,c512,c768 tclass=file permissive=0
+12-29 13:43:45.783  1127  1127 W binder:1127_9: type=1400 audit(0.0:7235): avc:  denied  { getattr } for  path="/proc/13943/cmdline" dev="proc" ino=227849 scontext=u:r:keystore:s0 tcontext=u:r:untrusted_app:s0:c10,c257,c512,c768 tclass=file permissive=0
+12-29 13:43:45.799  1127  1127 W binder:1127_9: type=1400 audit(0.0:7236): avc:  denied  { getattr } for  path="/proc/13943/cmdline" dev="proc" ino=227849 scontext=u:r:keystore:s0 tcontext=u:r:untrusted_app:s0:c10,c257,c512,c768 tclass=file permissive=0
+12-29 13:43:45.807  1127  1127 W binder:1127_9: type=1400 audit(0.0:7237): avc:  denied  { getattr } for  path="/proc/13943/cmdline" dev="proc" ino=227849 scontext=u:r:keystore:s0 tcontext=u:r:untrusted_app:s0:c10,c257,c512,c768 tclass=file permissive=0

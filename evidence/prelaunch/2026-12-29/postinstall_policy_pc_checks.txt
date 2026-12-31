@@ -1,0 +1,36 @@
+=== postinstall policy PC checks ===
+date_utc=2026-12-29T12:48:04Z
+--- modified tracked files sha256 ---
+3cd88c9cc61a056cd24aa0a120476624a319a11c7d971f37b616166d5fedae3e  scripts/gen_guest_selinux.py
+824433a246911ab313c43da13fcfa0f3e3825bf544cce57158ea682fc40da72a  runtime/selinux_rules.txt
+da9f56cfcd55badcac0d0a1009cd01e92425cb0a586982ba0b86dd3e6b8bb171  patcher/tests/test_guest_selinux.py
+51675c6d5c48b3a4903578bddb7d9a83555015ae2c2b5b0dd2459c1b27163726  config.env
+51675c6d5c48b3a4903578bddb7d9a83555015ae2c2b5b0dd2459c1b27163726  config.env.example
+--- generator check ---
+gen_check_rc=0
+OK: 2636 lines, 20 domains, all enforced (host policy checked)
+--- postinstall rule in generated policy ---
+1531:allow hl_launcher postinstall_mnt_dir dir { getattr mounton open read search }
+--- config watchdog flags ---
+config.env:36:HL_WATCHDOG_EXCEPTION_APPROVED=0
+config.env.example:36:HL_WATCHDOG_EXCEPTION_APPROVED=0
+--- guest_selinux unit tests ---
+test_guest_selinux_rc=0
+......................
+----------------------------------------------------------------------
+Ran 22 tests in 0.850s
+
+OK
+--- all patcher unit tests ---
+all_tests_rc=0
+      vold: try_start tbz @ 0x100 -> b 0x1d4 (35000014)
+[6/6] Patching vold & service.incremental.so (profile=A16, API=36, vold -> gvld)...
+      service.incremental.so: \0vold\0 -> \0gvld\0 at 0x3
+      vold: \0vold\0 -> \0gvld\0 at 0x405
+      vold: try_start tbz @ 0x100 -> b 0x1d4 (35000014)
+--- all patcher unit tests result lines ---
+Ran 59 tests in 11.918s
+OK
+--- guest_selinux unit tests result lines ---
+Ran 22 tests in 0.850s
+OK

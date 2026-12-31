@@ -1,0 +1,133 @@
+1:[11:55:46] [switch] FATAL: Host screen lock credential is STILL SET! Set MagicOS screen lock to None/Swipe first. (Override: HL_ALLOW_LOCKED=1)
+3:[12:03:09] [switch] FATAL: SELinux policy preflight failed for /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+6:[12:08:01] [switch] FATAL: prepare.sh failed (SELinux remains Enforcing)
+9:[12:08:13] [switch] FATAL: prepare.sh failed (SELinux remains Enforcing)
+12:[12:09:25] [switch] FATAL: prepare.sh failed (SELinux remains Enforcing)
+15:[12:21:28] [switch] FATAL: prepare.sh failed (SELinux remains Enforcing)
+23:[13:31:20] [switch] FATAL: prepare.sh failed or verification failed (prepare-only; see /data/local/tmp/honorlineage/prepare_only.log)
+28:[13:32:53] [switch] FATAL: prepare.sh failed or verification failed (prepare-only; see /data/local/tmp/honorlineage/prepare_only.log)
+33:[13:36:06] [switch] FATAL: prepare.sh failed or verification failed (prepare-only; see /data/local/tmp/honorlineage/prepare_only.log)
+38:[13:37:09] [switch] FATAL: prepare.sh failed or verification failed (prepare-only; see /data/local/tmp/honorlineage/prepare_only.log)
+43:[14:58:23] [switch] FATAL: prepare.sh failed or verification failed (prepare-only; see /data/local/tmp/honorlineage/prepare_only.log)
+48:[15:00:06] [switch] FATAL: prepare.sh failed or verification failed (prepare-only; see /data/local/tmp/honorlineage/prepare_only.log)
+53:[15:00:47] [switch] FATAL: prepare.sh failed or verification failed (prepare-only; see /data/local/tmp/honorlineage/prepare_only.log)
+58:[15:34:48] [switch] FATAL: prepare.sh failed or verification failed (prepare-only; see /data/local/tmp/honorlineage/prepare_only.log)
+63:[15:43:13] [switch] FATAL: prepare.sh failed or verification failed (prepare-only; see /data/local/tmp/honorlineage/prepare_only.log)
+2781:[11:23:09] [failsafe] inner.sh exited (rc=1)
+2782:[11:23:12] [failsafe] Auto-returning to MagicOS 10 in-place...
+2783:[11:23:12] [return] Starting return to MagicOS 10 (inplace=1, guest_only=0)...
+2784:[11:23:13] [return] Killed 0 guest process(es) in pass 1
+2785:[11:23:15] [return] Killed 0 guest process(es) in pass 2
+2786:/data/local/tmp/honorlineage/runtime/return.sh[335]: can't create /data/local/tmp/honorlineage/state/bypass_charging: No such file or directory
+2787:[11:23:18] [return] Restored normal charging & stock speed defaults (hl_charge.sh)
+2788:[11:23:18] [return] In-place Gate A passed. Restarting MagicOS 10 framework...
+2789:[11:23:25] [return] MagicOS 10 system_server restored in-place (pid=16279).
+5477:[12:16:23] [failsafe] inner.sh exited (rc=1)
+5478:[12:16:26] [failsafe] Auto-returning to MagicOS 10 in-place...
+5479:[12:16:27] [return] Starting return to MagicOS 10 (inplace=1, guest_only=0)...
+5480:[12:16:27] [return] Killed 0 guest process(es) in pass 1
+5481:[12:16:29] [return] Killed 0 guest process(es) in pass 2
+5482:/data/local/tmp/honorlineage/runtime/return.sh[335]: can't create /data/local/tmp/honorlineage/state/bypass_charging: No such file or directory
+5483:[12:16:33] [return] Restored normal charging & stock speed defaults (hl_charge.sh)
+5484:[12:16:33] [return] In-place Gate A passed. Restarting MagicOS 10 framework...
+5485:[12:16:39] [return] MagicOS 10 system_server restored in-place (pid=26171).
+5490:[13:13:29] [switch] FATAL: prepare.sh failed or verification failed (prepare-only; see /data/local/tmp/honorlineage/prepare_only.log)
+8225:[13:25:45] [failsafe] inner.sh exited (rc=1)
+8226:[13:25:48] [failsafe] Auto-returning to MagicOS 10 in-place...
+8227:[13:25:49] [return] Starting return to MagicOS 10 (inplace=1, guest_only=0)...
+8228:[13:25:49] [return] Killed 0 guest process(es) in pass 1
+8229:[13:25:53] [return] Killed 0 guest process(es) in pass 2
+8230:/data/local/tmp/honorlineage/runtime/return.sh[335]: can't create /data/local/tmp/honorlineage/state/bypass_charging: No such file or directory
+8231:[13:25:56] [return] Restored normal charging & stock speed defaults (hl_charge.sh)
+8232:[13:25:56] [return] In-place Gate A passed. Restarting MagicOS 10 framework...
+8233:[13:26:03] [return] MagicOS 10 system_server restored in-place (pid=3172).
+10964:[13:56:20] [failsafe] inner.sh exited (rc=1)
+10965:[13:56:23] [failsafe] Auto-returning to MagicOS 10 in-place...
+10966:[13:56:24] [return] Starting return to MagicOS 10 (inplace=1, guest_only=0)...
+10967:[13:56:24] [return] Killed 0 guest process(es) in pass 1
+10968:[13:56:28] [return] Killed 0 guest process(es) in pass 2
+10969:/data/local/tmp/honorlineage/runtime/return.sh[335]: can't create /data/local/tmp/honorlineage/state/bypass_charging: No such file or directory
+10970:[13:56:31] [return] Restored normal charging & stock speed defaults (hl_charge.sh)
+10971:[13:56:32] [return] In-place Gate A passed. Restarting MagicOS 10 framework...
+10972:[13:56:38] [return] MagicOS 10 system_server restored in-place (pid=21301).
+--- tail -n 80 raw ---
+NormalPerm(NormalPerm { op: "allow", source: ["hl_mediaserver"], target: ["bootloader_boot_reason_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_mediaserver"], target: ["boot_status_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_mediaserver"], target: ["boottime_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_mediaserver"], target: ["boottime_public_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_mediaserver"], target: ["device_config_runtime_native_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_mediaserver"], target: ["device_config_reset_performed_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_mediaserver"], target: ["log_tag_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_mediaserver"], target: ["persist_debug_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_mediaserver"], target: ["surfaceflinger_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_mediaserver"], target: ["graphics_config_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_mediaserver"], target: ["hwservicemanager_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_mediaserver"], target: ["fingerprint_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["exported_default_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["exported_system_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["exported3_system_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["system_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["vendor_default_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["audio_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["audio_config_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["bluetooth_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["radio_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["nfc_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["wifi_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["apexd_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["firstboot_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["bootanim_config_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["bootanim_system_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["bootloader_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["bootloader_boot_reason_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["boot_status_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["boottime_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["boottime_public_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["device_config_runtime_native_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["device_config_reset_performed_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["log_tag_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["persist_debug_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["surfaceflinger_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["graphics_config_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["hwservicemanager_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["fingerprint_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["exported_default_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["exported_system_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["exported3_system_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["system_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["vendor_default_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["audio_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["audio_config_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["bluetooth_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["radio_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["nfc_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["wifi_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["apexd_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["firstboot_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["bootanim_config_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["bootanim_system_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["bootloader_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["bootloader_boot_reason_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["boot_status_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["boottime_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["boottime_public_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["device_config_runtime_native_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["device_config_reset_performed_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["log_tag_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["persist_debug_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["surfaceflinger_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["graphics_config_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["hwservicemanager_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["fingerprint_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+[13:56:20] [switch] Applied SELinux policy rules from /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+[13:56:20] [switch] Verified hl_guest_enter transition (hl_launcher enforcing)
+[13:56:20] [switch] Guest container launched. Logs: /data/local/tmp/honorlineage/guest_boot.log
+[13:56:20] [failsafe] inner.sh exited (rc=1)
+[13:56:23] [failsafe] Auto-returning to MagicOS 10 in-place...
+[13:56:24] [return] Starting return to MagicOS 10 (inplace=1, guest_only=0)...
+[13:56:24] [return] Killed 0 guest process(es) in pass 1
+[13:56:28] [return] Killed 0 guest process(es) in pass 2
+/data/local/tmp/honorlineage/runtime/return.sh[335]: can't create /data/local/tmp/honorlineage/state/bypass_charging: No such file or directory
+[13:56:31] [return] Restored normal charging & stock speed defaults (hl_charge.sh)
+[13:56:32] [return] In-place Gate A passed. Restarting MagicOS 10 framework...
+[13:56:38] [return] MagicOS 10 system_server restored in-place (pid=21301).

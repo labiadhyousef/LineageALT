@@ -1,0 +1,37 @@
+=== hl_up retry4 summary ===
+date_utc=2026-12-29T13:27:14Z
+result=NO-GO
+exact_first_failure_line=mount: mounting proc on /proc failed: Permission denied
+fatal_line=[inner] FATAL: private BinderFS mount failed; refusing guest boot
+inner_exit=rc=1
+--- timeline (device local time; UTC = local - 1h) ---
+14:23:42 hl up launched (launch_rc=0; PC UTC 13:23:42Z)
+14:24:10 prepare.sh complete; staging rootfs mounted and verified
+14:24:14 host framework stop start
+14:24:21 guest container launched; inner.sh pivoted then failed; failsafe captured timestamped crashlogs
+14:24:22 ADB shell rc=255 detected by poll iter 26; polling stopped immediately
+14:24:25 failsafe auto-return invoked (HL_RETURN_INPLACE=1 return.sh)
+14:24:33 return in-place Gate A passed; restarting MagicOS framework
+14:25:06 return.log MagicOS 10 system_server restored in-place (pid=10667)
+PC UTC 13:25:27Z post-check: boot_completed=1, boot_id unchanged, Enforcing, no lock/session/watchdog
+--- retry4 fixes verified ---
+rootfs_mounton_fix=passed (no mount --make-rprivate / denial; pivot_root reached)
+crashlog_preservation=passed (old crash_dmesg.log 50b5411a8d1276ce5f6af414defd7fe5f64af9ebde7d4b9df26649ebd2afdaef and crash_logcat_tail.log eba2283379cd4a78462641f49be8fc1aa80d5ed63ec270bd8bbec4775c9f5980 unchanged in size/mtime/hash)
+new_crash_captures=crash_dmesg_20261229-142421.log sha256 4b373047a16c014c6856a183b6bf52e5981a6a02263b88114dd97e6acfcbaef2 size 9416; crash_logcat_tail_20261229-142421.log sha256 8bae28cd767bd1b82104e78e0f37ae7100792248689c6462347f9ab2b35e9ee1 size 30965
+return_inplace=passed (no clean_reboot fallback; warning return.sh[335] missing state/bypass_charging non-fatal)
+bootloader_root_state=retained (boot_id 0f2dcc01-c757-4cde-88c3-3ea89c748dd6; Enforcing; green; flash_locked=1; uid=0 ksu)
+--- blockers / AVC causes ---
+1_missing_proc_mounton=allow hl_launcher proc dir mounton (AVC denied mounton /proc, inner.sh:82)
+2_binderfs_target_unlabeled=allow hl_launcher unlabeled dir mounton or label /hl_binderfs (AVC denied mounton /hl_binderfs; inner.sh:90 fatal)
+3_awk_execute_no_trans=hl_launcher execute_no_trans /system/bin/awk (inner.sh post-pivot remount loop /system_file)
+4_nonfatal_hl_launcher_avcs=denied ioctl guest_boot.log (shell_data_file), readlink search init dir, ioctl pipefs fifo (x2)
+5_audit_lost_burst=baseline latest audit_lost=8674 at [3138.842369]; launch line audit_lost=8707 at [3479.622954] with rate limit exceeded; post auto-return dmesg reached audit_lost=10399; stop condition; no retry attempted
+6_no_guest_services_started=guest inner.sh failed before guest init/zygote
+--- stop/approval compliance ---
+retry4_command_executed_once=yes
+no_auto_retry=yes
+stopped_on_adb_drop=yes (iter 26)
+stopped_on_audit_lost_burst=yes
+no_phone_changes_after_failure=yes (read-only evidence capture only)
+default_flag_config_env=0; default_flag_config_env_example=0; device_config_flag=0
+prior_manifest_lines_preserved=193/193 before append

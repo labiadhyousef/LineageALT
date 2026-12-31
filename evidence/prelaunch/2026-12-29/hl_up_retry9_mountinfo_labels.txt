@@ -1,0 +1,30 @@
+=== hl_up retry9 mountinfo and labels (captured post-return at 2026-12-29T18:27:47Z) ===
+source=read-only adb shell after auto-return
+
+/dev binder paths and labels:
+lrwxrwxrwx 1 root root 20 2026-12-29 13:26 /dev/binder -> /dev/binderfs/binder
+lrwxrwxrwx 1 root root 22 2026-12-29 13:26 /dev/hwbinder -> /dev/binderfs/hwbinder
+lrwxrwxrwx 1 root root 23 2026-12-29 13:26 /dev/vndbinder -> /dev/binderfs/vndbinder
+u:object_r:binderfs:s0      /dev/binderfs
+u:object_r:socket_device:s0 /dev/socket
+
+/dev/binderfs contents:
+total 0
+crw-rw-rw- 1 root root 234,   1 2026-12-29 13:26 binder
+crw------- 1 root root 234,   0 2026-12-29 13:26 binder-control
+drwxr-xr-x 3 root root        0 2026-12-29 13:26 binder_logs
+drwxr-xr-x 2 root root        0 2026-12-29 13:26 features
+crw-rw-rw- 1 root root 234,   2 2026-12-29 13:26 hwbinder
+crw-rw-rw- 1 root root 234,   3 2026-12-29 13:26 vndbinder
+
+host mountinfo (/dev, binder, socket):
+42 41 0:16 / /dev rw,nosuid,relatime shared:2 - tmpfs tmpfs rw,seclabel,size=1787364k,nr_inodes=446841,mode=755
+167 42 0:31 / /dev/binderfs rw,relatime shared:36 - binder binder rw,max=1048576,stats=global
+
+host honorlineage mounts/loops after auto-return:
+
+/hl_binderfs on host after auto-return:
+ls: /hl_binderfs: No such file or directory
+
+Guest inner.sh mount namespace exited with rc=1, so its /hl_binderfs mountinfo is no longer visible.
+guest_boot.log shows pre-transition mount + pivot, then /dev/socket tmpfs and binder bind steps passed, then mkdir warnings and heartbeat check failure.

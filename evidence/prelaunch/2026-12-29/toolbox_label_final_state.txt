@@ -1,0 +1,21 @@
+date=2026-12-29T11:08:42Z
+=== local hashes ===
+a6bf5f3ec29f271eedad0fddb288487ab5d609e64cc759ef24c1f8332bfb76ef  LineageALT/runtime/inner.sh
+444d2a3fee6937fd20622ffe0ad6286127bd09141e217ac8fe79e0cbcbb97254  LineageALT/runtime/prepare.sh
+=== device hashes ===
+a6bf5f3ec29f271eedad0fddb288487ab5d609e64cc759ef24c1f8332bfb76ef  /data/local/tmp/honorlineage/runtime/inner.sh
+444d2a3fee6937fd20622ffe0ad6286127bd09141e217ac8fe79e0cbcbb97254  /data/local/tmp/honorlineage/runtime/prepare.sh
+ca8c0db778362789e3f26726eab4ad9c649ec97e04df00526bfa3edd07c3fdee  /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+=== device state ===
+getenforce=Enforcing
+boot_id=42c99267-22dd-4069-8739-63f5d9a2b498
+flag=0
+36:HL_WATCHDOG_EXCEPTION_APPROVED=0
+--- busybox label
+-rwx------ 1 root root u:object_r:toolbox_exec:s0  1710600 2026-12-28 18:30 /data/local/tmp/honorlineage/data/local/hlbin/busybox
+--- services
+zygote64=1431
+zygote=1432
+system_server=2384
+netd=1430
+surfaceflinger=1723

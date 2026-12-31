@@ -1,0 +1,6 @@
+13472.29 81700.06
+f25d53c6-c2c1-46f4-bc87-a4f361d4b68c
+1
+0
+total 4
+-rw-rw-rw- 1 root root 10 2026-12-28 18:30 orig_selinux

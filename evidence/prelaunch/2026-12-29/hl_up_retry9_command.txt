@@ -1,0 +1,5 @@
+=== hl_up retry9 command ===
+host_utc=2026-12-29T18:21:04Z
+command: adb -s [REDACTED_DEVICE_SERIAL] shell 'HL_WATCHDOG_EXCEPTION_APPROVED=1 /system/bin/sh /data/local/tmp/honorlineage/runtime/hl up'
+device_config_flag_before=36:HL_WATCHDOG_EXCEPTION_APPROVED=0
+baseline: switch.log=24686 guest_boot.log=3 hl_switch.log=11 return.log=54 watchdog.log=72 crash_count=12 audit_lost=22421

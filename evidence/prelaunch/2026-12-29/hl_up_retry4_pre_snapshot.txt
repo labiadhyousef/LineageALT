@@ -1,0 +1,55 @@
+=== hl_up retry4 pre-snapshot ===
+date_utc=2026-12-29T13:19:20Z
+serial=[REDACTED_DEVICE_SERIAL]
+device
+--- local config flags and hashes ---
+config.env:36:HL_WATCHDOG_EXCEPTION_APPROVED=0
+config.env.example:36:HL_WATCHDOG_EXCEPTION_APPROVED=0
+1588d1acc0f64d0725627741ac0702b83531f6bf9907033bb16e7b6f29da8d4b  runtime/selinux_rules.txt
+d9dc10079f78ced74263e00cb311c8577e6af98c955ab1263122a906ab90a7a9  runtime/return.sh
+44f04f613a07f7f74c609d1676878929bc59dd272e3228b632bf81de09880d3b  runtime/switch.sh
+51675c6d5c48b3a4903578bddb7d9a83555015ae2c2b5b0dd2459c1b27163726  config.env
+51675c6d5c48b3a4903578bddb7d9a83555015ae2c2b5b0dd2459c1b27163726  config.env.example
+--- device identity/security/host state ---
+boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6
+uptime=3177.90 20592.04
+selinux=Enforcing
+vbstate=green
+flash_locked=1
+boot_completed=1
+zygote=running
+zygote_secondary=running
+surfaceflinger=running
+netd=running
+bootanim=stopped
+pids=20989 23377 23383 23566
+root_id=uid=0(root) gid=0(root) groups=0(root),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r),1078(ext_data_rw),1079(ext_obb_rw),3001(net_bt_admin),3002(net_bt),3003(inet),3006(net_bw_stats),3009(readproc),3011(uhid),3012(readtracefs) context=u:r:ksu:s0
+ksud=ksud 3.4.2 (uapi: 5)
+--- device hashes ---
+1588d1acc0f64d0725627741ac0702b83531f6bf9907033bb16e7b6f29da8d4b  /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+d9dc10079f78ced74263e00cb311c8577e6af98c955ab1263122a906ab90a7a9  /data/local/tmp/honorlineage/runtime/return.sh
+44f04f613a07f7f74c609d1676878929bc59dd272e3228b632bf81de09880d3b  /data/local/tmp/honorlineage/runtime/switch.sh
+51675c6d5c48b3a4903578bddb7d9a83555015ae2c2b5b0dd2459c1b27163726  /data/local/tmp/honorlineage/config.env
+50b5411a8d1276ce5f6af414defd7fe5f64af9ebde7d4b9df26649ebd2afdaef  /data/local/tmp/honorlineage/crash_dmesg.log
+eba2283379cd4a78462641f49be8fc1aa80d5ed63ec270bd8bbec4775c9f5980  /data/local/tmp/honorlineage/crash_logcat_tail.log
+--- flag ---
+36:HL_WATCHDOG_EXCEPTION_APPROVED=0
+--- hl mounts ---
+--- hl loops ---
+--- leases/session/lock ---
+ls: /data/local/tmp/honorlineage/.hl.lock: No such file or directory
+ls: /data/local/tmp/honorlineage/host_backup/session_active: No such file or directory
+ls: /data/local/tmp/honorlineage/host_backup/watchdog_active: No such file or directory
+-rw-rw-rw- 1 root root 0 2026-12-29 13:56 /data/local/tmp/honorlineage/host_backup/planned_exit
+--- crashlog files present ---
+-rw-rw-rw- 1 root root  9046 2026-12-29 13:56 /data/local/tmp/honorlineage/crash_dmesg.log
+-rw-rw-rw- 1 root root 30170 2026-12-29 13:56 /data/local/tmp/honorlineage/crash_logcat_tail.log
+--- audit_lost baseline ---
+[ 3018.427410] audit: audit_lost=8660 audit_rate_limit=5 audit_backlog_limit=64
+[ 3138.842369] audit: audit_lost=8674 audit_rate_limit=5 audit_backlog_limit=64
+dmesg_avc_count=0
+logcat_avc_count=10
+--- manifest baseline ---
+193 evidence/prelaunch/2026-12-29/SHA256SUMS.txt
+af0c84b8786a49bc438bf0853db07e04df2607bb21ff045252496fc9daa1c489  -
+manifest_check_rc=0 ok=193

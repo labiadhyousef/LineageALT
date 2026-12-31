@@ -1,0 +1,40 @@
+=== hl_up retry6 failure lines and AVCs ===
+guest_boot.log:
+[inner] Pivoting root to /data/local/tmp/honorlineage/rootfs...
+mount: mounting binder on /hl_binderfs failed: Permission denied
+[inner] FATAL: private BinderFS mount failed; refusing guest boot
+---
+hl_switch.log:
+[16:30:42] [switch] SELinux policy preflight passed (strict parse)
+[16:30:42] [switch] Running prepare.sh...
+[16:31:12] [switch] prepare.sh complete: staging rootfs mounted and verified
+[switch] watchdog lease active (pid 30714)
+[16:31:17] [switch] Stopping host framework (guest_audio=0 guest_camera=0 guest_media=0)...
+[16:31:21] [switch] Snapshotting quiescent host credential state...
+[16:31:23] [switch] Synced memory-only ro.build.version.sdk_full=35.0
+[16:31:23] [switch] Launching guest LineageOS 23.2 container (inner.sh, HL_FORCE_JIT_ZYGOTE=1)...
+[16:31:23] [switch] Applied SELinux policy rules from /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+[16:31:23] [switch] Verified hl_guest_enter transition (hl_launcher enforcing)
+[16:31:24] [switch] Guest container launched. Logs: /data/local/tmp/honorlineage/guest_boot.log
+---
+failsafe/launch lines in switch.log new:
+2735:[16:31:24] [switch] Guest container launched. Logs: /data/local/tmp/honorlineage/guest_boot.log
+2736:[16:31:24] [failsafe] inner.sh exited (rc=1)
+2737:[16:31:24] [failsafe] New crash captures: /data/local/tmp/honorlineage/crash_dmesg_20261229-163124.log /data/local/tmp/honorlineage/crash_logcat_tail_20261229-163124.log
+2738:[16:31:27] [failsafe] Auto-returning to MagicOS 10 in-place...
+---
+hl_launcher / binderfs AVC lines (crash logcat tail 20261229-163124):
+142:12-29 16:31:22.939 30908 30908 W loc_launcher: type=1400 audit(0.0:18264): avc:  denied  { read } for  name="u:object_r:exported_bluetooth_prop:s0" dev="tmpfs" ino=358 scontext=u:r:vendor_location:s0 tcontext=u:object_r:exported_bluetooth_prop:s0 tclass=file permissive=0
+237:12-29 16:31:24.295 30971 30971 W sh      : type=1400 audit(0.0:18265): avc:  denied  { ioctl } for  path="/data/local/tmp/honorlineage/guest_boot.log" dev="dm-26" ino=1505424 ioctlcmd=0x5401 scontext=u:r:hl_launcher:s0 tcontext=u:object_r:shell_data_file:s0 tclass=file permissive=0
+238:12-29 16:31:24.367 30983 30983 W readlink: type=1400 audit(0.0:18266): avc:  denied  { search } for  name="1" dev="proc" ino=9908 scontext=u:r:hl_launcher:s0 tcontext=u:r:init:s0 tclass=dir permissive=0
+242:12-29 16:31:24.503 30993 30993 W ls      : type=1400 audit(0.0:18267): avc:  denied  { ioctl } for  path="pipe:[1165486]" dev="pipefs" ino=1165486 ioctlcmd=0x5401 scontext=u:r:hl_launcher:s0 tcontext=u:r:hl_launcher:s0 tclass=fifo_file permissive=0
+243:12-29 16:31:24.503 30993 30993 W ls      : type=1400 audit(0.0:18268): avc:  denied  { ioctl } for  path="pipe:[1165486]" dev="pipefs" ino=1165486 ioctlcmd=0x5401 scontext=u:r:hl_launcher:s0 tcontext=u:r:hl_launcher:s0 tclass=fifo_file permissive=0
+244:12-29 16:31:24.535 30999 30999 W busybox : type=1400 audit(0.0:18269): avc:  denied  { search } for  name="/" dev="binder" ino=1 scontext=u:r:hl_launcher:s0 tcontext=u:object_r:unlabeled:s0 tclass=dir permissive=0
+245:12-29 16:31:24.535 30999 30999 W busybox : type=1400 audit(0.0:18270): avc:  denied  { search } for  name="/" dev="binder" ino=1 scontext=u:r:hl_launcher:s0 tcontext=u:object_r:unlabeled:s0 tclass=dir permissive=0
+---
+exact first failure line:
+mount: mounting binder on /hl_binderfs failed: Permission denied
+exact fatal line:
+[inner] FATAL: private BinderFS mount failed; refusing guest boot
+exact first denial AVC:
+12-29 16:31:24.535 30999 30999 W busybox : type=1400 audit(0.0:18269): avc:  denied  { search } for  name="/" dev="binder" ino=1 scontext=u:r:hl_launcher:s0 tcontext=u:object_r:unlabeled:s0 tclass=dir permissive=0

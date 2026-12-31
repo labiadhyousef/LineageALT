@@ -1,0 +1,6 @@
+[19:44:11] [return] Starting return to MagicOS 10 (inplace=1, guest_only=0)...
+[19:44:11] [return] Killed 0 guest process(es) in pass 1
+[19:44:15] [return] Killed 0 guest process(es) in pass 2
+[19:44:18] [return] Restored normal charging & stock speed defaults (hl_charge.sh)
+[19:44:19] [return] In-place Gate A passed. Restarting MagicOS 10 framework...
+[19:44:53] [return] MagicOS 10 system_server restored in-place (pid=24490).

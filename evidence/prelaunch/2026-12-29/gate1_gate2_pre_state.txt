@@ -1,0 +1,18 @@
+whoami=uid=0(root) gid=0(root) groups=0(root),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r),1078(ext_data_rw),1079(ext_obb_rw),3001(net_bt_admin),3002(net_bt),3003(inet),3006(net_bw_stats),3009(readproc),3011(uhid),3012(readtracefs) context=u:r:ksu:s0
+boot_id=e65192a3-ddf7-4141-8bea-f719f27d77de
+selinux=Enforcing
+vbstate=green
+ksud=lrwxrwxrwx 1 root root 14 2026-10-01 17:59 /data/adb/ksu/bin/ksud -> /data/adb/ksud
+--- before runtime hashes ---
+86e3e47f186aee16f3afc0f4f76c84a92efeb1512f67acb669dab5a6cbd1b753  /data/local/tmp/honorlineage/runtime/switch.sh
+a6bf5f3ec29f271eedad0fddb288487ab5d609e64cc759ef24c1f8332bfb76ef  /data/local/tmp/honorlineage/runtime/inner.sh
+ca8c0db778362789e3f26726eab4ad9c649ec97e04df00526bfa3edd07c3fdee  /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+444d2a3fee6937fd20622ffe0ad6286127bd09141e217ac8fe79e0cbcbb97254  /data/local/tmp/honorlineage/runtime/prepare.sh
+MISSING /data/local/tmp/honorlineage/scripts/gen_guest_selinux.py
+--- crashlogs ---
+-rw-rw-rw- 1 root root  9484 2026-12-29 12:16 /data/local/tmp/honorlineage/crash_dmesg.log
+-rw-rw-rw- 1 root root 30706 2026-12-29 12:16 /data/local/tmp/honorlineage/crash_logcat_tail.log
+c5655fb30756da4ef98edef054ab05e90804d591f7c2bcba15450fd52b8903cb  /data/local/tmp/honorlineage/crash_dmesg.log
+9dab44596943e80bf11ec2a5448504d0e3c67bd21efb66272084b209c59212b9  /data/local/tmp/honorlineage/crash_logcat_tail.log
+--- defaults ---
+36:HL_WATCHDOG_EXCEPTION_APPROVED=0

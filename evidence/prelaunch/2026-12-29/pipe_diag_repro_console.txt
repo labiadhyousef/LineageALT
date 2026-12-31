@@ -1,0 +1,10 @@
+date=2026-12-29T09:51:45Z
+--- hl_launcher command substitution probe
+launcher_domain=
+launcher_after
+LAUNCHER_SUBST_RC=0
+--- hl_sh command substitution probe
+cat: xwrite: Permission denied
+sh_domain=
+sh_after
+SH_SUBST_RC=0

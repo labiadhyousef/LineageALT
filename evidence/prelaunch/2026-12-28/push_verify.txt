@@ -1,0 +1,8 @@
+86e3e47f186aee16f3afc0f4f76c84a92efeb1512f67acb669dab5a6cbd1b753  /data/local/tmp/honorlineage/runtime/switch.sh
+1f9f0ec3a1b6b2e7cde5b867e3fcb34ba19df8820683e790c3fc69981161a9bc  /data/local/tmp/honorlineage/runtime/prepare.sh
+99a2a701f0b220234c0f43a1799a14d662bcbb27f3d9474e5e8317916f788796  /data/local/tmp/honorlineage/runtime/inner.sh
+fe54c03c4a396611f24725bed1cf7a0e26f06c0d50076508bfff332e5db24d6b  /data/local/tmp/honorlineage/runtime/hl_wd_recover.sh
+-rwxr-xr-x 1 root root   1119 2026-12-28 21:13 /data/local/tmp/honorlineage/runtime/hl_wd_recover.sh
+-rwxr-xr-x 1 root root  23842 2026-12-28 20:32 /data/local/tmp/honorlineage/runtime/inner.sh
+-rwxr-xr-x 1 root root 108180 2026-12-28 20:28 /data/local/tmp/honorlineage/runtime/prepare.sh
+-rwxr-xr-x 1 root root  38129 2026-12-28 21:14 /data/local/tmp/honorlineage/runtime/switch.sh

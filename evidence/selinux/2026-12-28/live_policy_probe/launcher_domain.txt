@@ -1,0 +1,2 @@
+launcher_domain=u:r:hl_launcher:s0
+LAUNCHER_RC=0

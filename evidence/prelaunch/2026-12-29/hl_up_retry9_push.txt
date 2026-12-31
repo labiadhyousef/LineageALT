@@ -1,0 +1,14 @@
+=== hl_up retry9 push (selinux_rules.txt only) ===
+host_utc=2026-12-29T18:20:50Z
+--- local hash ---
+81f0a7a5d49feafa43810c2d9ac92c9337af4cd0d9108806325246a564f97def  runtime/selinux_rules.txt
+--- push ---
+runtime/selinux_rules.txt: 1 file pushed, 0 skipped. 175.3 MB/s (174990 bytes in 0.001s)
+--- device verify ---
+-rw-r--r-- 1 root root 174990 2026-12-29 19:16 /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+81f0a7a5d49feafa43810c2d9ac92c9337af4cd0d9108806325246a564f97def  /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+913d94c903e82203f897392d33dc84377a7892bfbc3c23cce576bba6d8e73d4d  /data/local/tmp/honorlineage/runtime/inner.sh
+a962b9b87f5ea17f486d3b6fda90c970626f61b184f813a438cdddfc5ca60afb  /data/local/tmp/honorlineage/runtime/prepare.sh
+28889537af2c0f2d72018f455cf967c0d2d912cea6bc28a7452c1d218ae027ab  /data/local/tmp/honorlineage/runtime/switch.sh
+1547:allow hl_launcher socket_device dir { search getattr mounton }
+36:HL_WATCHDOG_EXCEPTION_APPROVED=0

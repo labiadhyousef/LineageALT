@@ -1,0 +1,7 @@
+=== pre-retry3 logcat audit snapshot ===
+date_utc=2026-12-29T12:53:03Z
+--- logcat avc denied count (filtered) ---
+0
+--- logcat audit_lost lines ---
+--- logcat AVC denied lines matching honorlineage/hl_ ---
+--- last 20 logcat AVC denied lines ---

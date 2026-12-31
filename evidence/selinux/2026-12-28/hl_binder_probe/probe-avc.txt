@@ -1,0 +1,2 @@
+12-28 01:25:30.346 19802 19802 W hl_binder_mgr_a: type=1400 audit(0.0:6639): avc:  denied  { search } for  name="19802" dev="proc" ino=245745 scontext=u:r:hl_binder:s0 tcontext=u:r:hl_binder:s0 tclass=dir permissive=0
+12-28 01:25:31.430 19809 19809 W hl_binder_mgr_b: type=1400 audit(0.0:6640): avc:  denied  { search } for  name="19809" dev="proc" ino=246766 scontext=u:r:hl_binder:s0 tcontext=u:r:hl_binder:s0 tclass=dir permissive=0

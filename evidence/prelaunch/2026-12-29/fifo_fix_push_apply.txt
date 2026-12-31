@@ -1,0 +1,19 @@
+--- sha
+ca8c0db778362789e3f26726eab4ad9c649ec97e04df00526bfa3edd07c3fdee  /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+--- check
+CHECK_RC=0
+--- apply
+APPLY_RC=0
+400327 /tmp/ksud_apply4.out
+--- after
+getenforce=Enforcing
+boot_id=e0ddbf0e-0742-4044-8fe9-e3a588609526
+uptime=22054.78 70941.55
+flag=0
+--- watchdog markers
+--- services
+zygote64: 1439
+zygote: 1440
+system_server: 2422
+netd: 1438
+surfaceflinger: 1704

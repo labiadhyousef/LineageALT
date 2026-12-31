@@ -1,0 +1,97 @@
+=== changes for retry fixes ===
+date_utc=2026-12-29T13:09:39Z
+--- runtime/return.sh diff ---
+diff --git a/runtime/return.sh b/runtime/return.sh
+index 23cc47f..7fd0b3c 100755
+--- a/runtime/return.sh
++++ b/runtime/return.sh
+@@ -359,17 +359,14 @@ for svc in dubaid hiview distributedfiledaemon hwpged powerlogd emcomd iGraphics
+ done
+ sleep 2
+ setprop ctl.start zygote 2>/dev/null || true
++setprop ctl.start zygote_secondary 2>/dev/null || true
+ 
+ i=0
+-while [ $i -lt 45 ]; do
+-  if pidof system_server >/dev/null 2>&1; then
++while [ $i -lt 75 ]; do
++  if pidof system_server >/dev/null 2>&1 && \
++     [ "$(getprop init.svc.zygote_secondary 2>/dev/null)" = "running" ] && \
++     [ "$(getprop sys.boot_completed 2>/dev/null)" = "1" ]; then
+     say "MagicOS 10 system_server restored in-place (pid=$(pidof system_server))."
+-    j=0
+-    while [ $j -lt 20 ]; do
+-      [ "$(getprop service.bootanim.exit 2>/dev/null)" = "1" ] && break
+-      sleep 1
+-      j=$((j + 1))
+-    done
+     # Kernel watchdog controls are never written by this port.
+     exit 0
+   fi
+@@ -377,4 +374,4 @@ while [ $i -lt 45 ]; do
+   i=$((i + 1))
+ done
+ 
+-clean_reboot "MagicOS 10 system_server did not start within 45s"
++clean_reboot "MagicOS 10 in-place framework did not complete within 75s (zygote_secondary=$(getprop init.svc.zygote_secondary 2>/dev/null || echo unknown), sys.boot_completed=$(getprop sys.boot_completed 2>/dev/null || echo unknown))"
+--- generator rootfs rule block ---
+   339	    # --- launcher filesystem mount privileges (private namespace setup in inner.sh) ---
+   340	    out.append("allow hl_launcher labeledfs filesystem { mount remount unmount }")
+   341	    out.append("allow hl_launcher tmpfs filesystem { mount unmount }")
+   342	    out.append("allow hl_launcher proc filesystem { mount unmount }")
+   343	    out.append("allow hl_launcher binderfs filesystem { mount unmount }")
+   344	    out.append("allow hl_launcher postinstall_mnt_dir dir { getattr mounton open read search }")
+   345	    out.append("")
+   346	
+   347	    # --- common filesystem access ---
+   348	    for d in DOMAINS:
+   349	        files = READ_EXEC_FILES_SYSTEM if d in SYSTEM_DOMAINS else READ_EXEC_FILES
+   350	        for t in files:
+   351	            out.append(f"allow {d} {t} file {{ read open getattr map execute }}")
+   352	        for t in COMMON_DIRS:
+   353	            if d == "hl_launcher" and t == "rootfs":
+   354	                # inner.sh runs `mount --make-rprivate /` before pivot_root.
+   355	                out.append("allow hl_launcher rootfs dir { search getattr mounton }")
+   356	            else:
+   357	                out.append(f"allow {d} {t} dir {{ search getattr }}")
+   358	        out.append(f"allow {d} {d} dir {{ search getattr }}")
+   359	        out.append(f"allow {d} {d} file {{ read open getattr }}")
+   360	        out.append(f"allow {d} {d} lnk_file {{ read getattr }}")
+   361	        out.append(f"allow {d} proc file {{ read open getattr }}")
+   362	        out.append(f"allow {d} tmpfs file {{ read open getattr map }}")
+--- new unit test ---
+   281	    def test_postinstall_pivot_rule_present_and_narrow(self):
+   282	        section = gsel.build_section()
+   283	        rule = "allow hl_launcher postinstall_mnt_dir dir { getattr mounton open read search }"
+   284	        self.assertIn(rule, section)
+   285	        self.assertEqual(
+   286	            [line for line in section if " postinstall_mnt_dir " in line],
+   287	            [rule],
+   288	        )
+   289	
+   290	    def test_rootfs_mounton_rule_present_and_narrow(self):
+   291	        section = gsel.build_section()
+   292	        rule = "allow hl_launcher rootfs dir { search getattr mounton }"
+   293	        self.assertIn(rule, section)
+   294	        self.assertEqual(
+   295	            [line for line in section if line.startswith("allow hl_launcher rootfs dir ")],
+   296	            [rule],
+   297	        )
+   298	        self.assertEqual(
+   299	            [line for line in section if " rootfs dir " in line and " mounton " in line],
+   300	            [rule],
+   301	        )
+   302	
+   303	    def test_validator_rejects_unknown_class_as_type_and_forbidden_target(self):
+   304	        bad = ["allow hl_launcher chr_file file { read }"]
+   305	        errors = gsel.validate(bad, gsel.load_host_policy())
+   306	        self.assertTrue(any("unknown target type 'chr_file'" in e for e in errors), errors)
+   307	
+--- generated rules line ---
+1531:allow hl_launcher postinstall_mnt_dir dir { getattr mounton open read search }
+1537:allow hl_launcher rootfs dir { search getattr mounton }
+--- local hashes after edits ---
+d9dc10079f78ced74263e00cb311c8577e6af98c955ab1263122a906ab90a7a9  runtime/return.sh
+1588d1acc0f64d0725627741ac0702b83531f6bf9907033bb16e7b6f29da8d4b  runtime/selinux_rules.txt
+e76d91adc90110b94e53265ee26e3aadb02698f4ea87061f856607f5fa78180f  scripts/gen_guest_selinux.py
+dbdb5f2c0d0992556dde3c1accff80f72b32cf041073da66fcf67abf732b8cf0  patcher/tests/test_guest_selinux.py

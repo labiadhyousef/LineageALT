@@ -1,0 +1,614 @@
+=== poll 1 2026-12-29T12:25:04Z ===
+boot_id=e65192a3-ddf7-4141-8bea-f719f27d77de
+selinux=Enforcing
+lock=none
+session_active=none
+wd_active=none
+wd_pid=none
+guest_boot_tail:
+switch_log_tail:
+[13:18:38] [switch] SELinux policy preflight passed (strict parse)
+[13:18:38] [switch] Running prepare.sh...
+[13:19:07] [switch] prepare-only teardown: unmounting/detaching staging (host services untouched)
+[13:19:08] [switch] PREPARE_ONLY TEARDOWN: clean (no staging mounts/loops)
+[13:19:08] [switch] PREPARE_ONLY: teardown complete; staging mounts/loops verified clean.
+hl_switch_tail:
+audit_lost_tail:
+[ 3757.547358] audit: audit_lost=4739 audit_rate_limit=5 audit_backlog_limit=64
+avc_hl:
+avc_tail:
+[ 4001.398439] SELinux: avc:  denied  { find } for pid=2021 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 4005.189457] SELinux: avc:  denied  { find } for pid=2021 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+mounts_hl:
+pids:
+  975 servicemanager              servicemanager
+  976 hwservicemanager            hwservicemanager
+  977 vndservicemanager           vndservicemanager /dev/vndbinder
+ 1440 zygote64                    zygote64
+ 1714 surfaceflinger              surfaceflinger
+ 2379 system_server               system_server
+=== poll 2 2026-12-29T12:25:06Z ===
+boot_id=e65192a3-ddf7-4141-8bea-f719f27d77de
+selinux=Enforcing
+lock=/data/local/tmp/honorlineage/.hl.lock
+session_active=none
+wd_active=none
+wd_pid=none
+guest_boot_tail:
+switch_log_tail:
+[13:19:07] [switch] prepare-only teardown: unmounting/detaching staging (host services untouched)
+[13:19:08] [switch] PREPARE_ONLY TEARDOWN: clean (no staging mounts/loops)
+[13:19:08] [switch] PREPARE_ONLY: teardown complete; staging mounts/loops verified clean.
+[13:25:04] [switch] SELinux policy preflight passed (strict parse)
+[13:25:04] [switch] Running prepare.sh...
+hl_switch_tail:
+[13:25:04] [switch] SELinux policy preflight passed (strict parse)
+[13:25:04] [switch] Running prepare.sh...
+audit_lost_tail:
+[ 3757.547358] audit: audit_lost=4739 audit_rate_limit=5 audit_backlog_limit=64
+avc_hl:
+avc_tail:
+[ 4001.398439] SELinux: avc:  denied  { find } for pid=2021 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 4005.189457] SELinux: avc:  denied  { find } for pid=2021 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+mounts_hl:
+pids:
+  975 servicemanager              servicemanager
+  976 hwservicemanager            hwservicemanager
+  977 vndservicemanager           vndservicemanager /dev/vndbinder
+ 1440 zygote64                    zygote64
+ 1714 surfaceflinger              surfaceflinger
+ 2379 system_server               system_server
+=== poll 3 2026-12-29T12:25:09Z ===
+boot_id=e65192a3-ddf7-4141-8bea-f719f27d77de
+selinux=Enforcing
+lock=/data/local/tmp/honorlineage/.hl.lock
+session_active=none
+wd_active=none
+wd_pid=none
+guest_boot_tail:
+switch_log_tail:
+[13:19:07] [switch] prepare-only teardown: unmounting/detaching staging (host services untouched)
+[13:19:08] [switch] PREPARE_ONLY TEARDOWN: clean (no staging mounts/loops)
+[13:19:08] [switch] PREPARE_ONLY: teardown complete; staging mounts/loops verified clean.
+[13:25:04] [switch] SELinux policy preflight passed (strict parse)
+[13:25:04] [switch] Running prepare.sh...
+hl_switch_tail:
+[13:25:04] [switch] SELinux policy preflight passed (strict parse)
+[13:25:04] [switch] Running prepare.sh...
+audit_lost_tail:
+[ 3757.547358] audit: audit_lost=4739 audit_rate_limit=5 audit_backlog_limit=64
+avc_hl:
+avc_tail:
+[ 4001.398439] SELinux: avc:  denied  { find } for pid=2021 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 4005.189457] SELinux: avc:  denied  { find } for pid=2021 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+mounts_hl:
+pids:
+  975 servicemanager              servicemanager
+  976 hwservicemanager            hwservicemanager
+  977 vndservicemanager           vndservicemanager /dev/vndbinder
+ 1440 zygote64                    zygote64
+ 1714 surfaceflinger              surfaceflinger
+ 2379 system_server               system_server
+=== poll 4 2026-12-29T12:25:12Z ===
+boot_id=e65192a3-ddf7-4141-8bea-f719f27d77de
+selinux=Enforcing
+lock=/data/local/tmp/honorlineage/.hl.lock
+session_active=none
+wd_active=none
+wd_pid=none
+guest_boot_tail:
+switch_log_tail:
+[13:19:07] [switch] prepare-only teardown: unmounting/detaching staging (host services untouched)
+[13:19:08] [switch] PREPARE_ONLY TEARDOWN: clean (no staging mounts/loops)
+[13:19:08] [switch] PREPARE_ONLY: teardown complete; staging mounts/loops verified clean.
+[13:25:04] [switch] SELinux policy preflight passed (strict parse)
+[13:25:04] [switch] Running prepare.sh...
+hl_switch_tail:
+[13:25:04] [switch] SELinux policy preflight passed (strict parse)
+[13:25:04] [switch] Running prepare.sh...
+audit_lost_tail:
+[ 3757.547358] audit: audit_lost=4739 audit_rate_limit=5 audit_backlog_limit=64
+avc_hl:
+avc_tail:
+[ 4001.398439] SELinux: avc:  denied  { find } for pid=2021 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 4005.189457] SELinux: avc:  denied  { find } for pid=2021 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+mounts_hl:
+pids:
+  975 servicemanager              servicemanager
+  976 hwservicemanager            hwservicemanager
+  977 vndservicemanager           vndservicemanager /dev/vndbinder
+ 1440 zygote64                    zygote64
+ 1714 surfaceflinger              surfaceflinger
+ 2379 system_server               system_server
+=== poll 5 2026-12-29T12:25:14Z ===
+boot_id=e65192a3-ddf7-4141-8bea-f719f27d77de
+selinux=Enforcing
+lock=/data/local/tmp/honorlineage/.hl.lock
+session_active=none
+wd_active=none
+wd_pid=none
+guest_boot_tail:
+switch_log_tail:
+[13:19:07] [switch] prepare-only teardown: unmounting/detaching staging (host services untouched)
+[13:19:08] [switch] PREPARE_ONLY TEARDOWN: clean (no staging mounts/loops)
+[13:19:08] [switch] PREPARE_ONLY: teardown complete; staging mounts/loops verified clean.
+[13:25:04] [switch] SELinux policy preflight passed (strict parse)
+[13:25:04] [switch] Running prepare.sh...
+hl_switch_tail:
+[13:25:04] [switch] SELinux policy preflight passed (strict parse)
+[13:25:04] [switch] Running prepare.sh...
+audit_lost_tail:
+[ 3757.547358] audit: audit_lost=4739 audit_rate_limit=5 audit_backlog_limit=64
+avc_hl:
+avc_tail:
+[ 4001.398439] SELinux: avc:  denied  { find } for pid=2021 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 4005.189457] SELinux: avc:  denied  { find } for pid=2021 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+mounts_hl:
+pids:
+  975 servicemanager              servicemanager
+  976 hwservicemanager            hwservicemanager
+  977 vndservicemanager           vndservicemanager /dev/vndbinder
+ 1440 zygote64                    zygote64
+ 1714 surfaceflinger              surfaceflinger
+ 2379 system_server               system_server
+=== poll 6 2026-12-29T12:25:17Z ===
+boot_id=e65192a3-ddf7-4141-8bea-f719f27d77de
+selinux=Enforcing
+lock=/data/local/tmp/honorlineage/.hl.lock
+session_active=none
+wd_active=none
+wd_pid=none
+guest_boot_tail:
+switch_log_tail:
+system_ext_seapp_contexts_patched: OK
+system_ext_service_contexts_patched: OK
+vold_patched: OK
+zygote_exec: OK
+[prepare] Mounted system.raw on /data/local/tmp/honorlineage/rootfs via /dev/block/loop42 (ro)
+hl_switch_tail:
+[13:25:04] [switch] SELinux policy preflight passed (strict parse)
+[13:25:04] [switch] Running prepare.sh...
+audit_lost_tail:
+[ 3757.547358] audit: audit_lost=4739 audit_rate_limit=5 audit_backlog_limit=64
+avc_hl:
+avc_tail:
+[ 4001.398439] SELinux: avc:  denied  { find } for pid=2021 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 4005.189457] SELinux: avc:  denied  { find } for pid=2021 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+mounts_hl:
+8647 279 7:336 / /data/local/tmp/honorlineage/rootfs ro,relatime - ext4 /dev/block/loop42 ro,seclabel
+8719 8647 0:235 / /data/local/tmp/honorlineage/rootfs/proc rw,relatime - proc proc rw
+8720 8647 0:19 / /data/local/tmp/honorlineage/rootfs/sys rw,relatime - sysfs sysfs rw,seclabel
+8721 8720 0:14 / /data/local/tmp/honorlineage/rootfs/sys/fs/selinux rw,relatime - selinuxfs selinuxfs rw
+8722 8720 0:25 / /data/local/tmp/honorlineage/rootfs/sys/fs/cgroup rw,nosuid,nodev,noexec,relatime - cgroup2 none rw,memory_recursiveprot
+pids:
+  975 servicemanager              servicemanager
+  976 hwservicemanager            hwservicemanager
+  977 vndservicemanager           vndservicemanager /dev/vndbinder
+ 1440 zygote64                    zygote64
+ 1714 surfaceflinger              surfaceflinger
+ 2379 system_server               system_server
+=== poll 7 2026-12-29T12:25:20Z ===
+boot_id=e65192a3-ddf7-4141-8bea-f719f27d77de
+selinux=Enforcing
+lock=/data/local/tmp/honorlineage/.hl.lock
+session_active=none
+wd_active=none
+wd_pid=none
+guest_boot_tail:
+switch_log_tail:
+system_ext_seapp_contexts_patched: OK
+system_ext_service_contexts_patched: OK
+vold_patched: OK
+zygote_exec: OK
+[prepare] Mounted system.raw on /data/local/tmp/honorlineage/rootfs via /dev/block/loop42 (ro)
+hl_switch_tail:
+[13:25:04] [switch] SELinux policy preflight passed (strict parse)
+[13:25:04] [switch] Running prepare.sh...
+audit_lost_tail:
+avc_hl:
+avc_tail:
+[ 4001.398439] SELinux: avc:  denied  { find } for pid=2021 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 4005.189457] SELinux: avc:  denied  { find } for pid=2021 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+mounts_hl:
+8647 279 7:336 / /data/local/tmp/honorlineage/rootfs ro,relatime - ext4 /dev/block/loop42 ro,seclabel
+8719 8647 0:235 / /data/local/tmp/honorlineage/rootfs/proc rw,relatime - proc proc rw
+8720 8647 0:19 / /data/local/tmp/honorlineage/rootfs/sys rw,relatime - sysfs sysfs rw,seclabel
+8721 8720 0:14 / /data/local/tmp/honorlineage/rootfs/sys/fs/selinux rw,relatime - selinuxfs selinuxfs rw
+8722 8720 0:25 / /data/local/tmp/honorlineage/rootfs/sys/fs/cgroup rw,nosuid,nodev,noexec,relatime - cgroup2 none rw,memory_recursiveprot
+pids:
+  975 servicemanager              servicemanager
+  976 hwservicemanager            hwservicemanager
+  977 vndservicemanager           vndservicemanager /dev/vndbinder
+ 1440 zygote64                    zygote64
+ 1714 surfaceflinger              surfaceflinger
+ 2379 system_server               system_server
+=== poll 8 2026-12-29T12:25:22Z ===
+boot_id=e65192a3-ddf7-4141-8bea-f719f27d77de
+selinux=Enforcing
+lock=/data/local/tmp/honorlineage/.hl.lock
+session_active=none
+wd_active=none
+wd_pid=none
+guest_boot_tail:
+switch_log_tail:
+system_ext_service_contexts_patched: OK
+vold_patched: OK
+zygote_exec: OK
+[prepare] Mounted system.raw on /data/local/tmp/honorlineage/rootfs via /dev/block/loop42 (ro)
+[prepare] Mounted guest apex.raw (ext4 ro) on /data/local/tmp/honorlineage/rootfs/apex via /dev/block/loop43
+hl_switch_tail:
+[13:25:04] [switch] SELinux policy preflight passed (strict parse)
+[13:25:04] [switch] Running prepare.sh...
+audit_lost_tail:
+avc_hl:
+avc_tail:
+[ 4001.398439] SELinux: avc:  denied  { find } for pid=2021 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 4005.189457] SELinux: avc:  denied  { find } for pid=2021 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+mounts_hl:
+8647 279 7:336 / /data/local/tmp/honorlineage/rootfs ro,relatime - ext4 /dev/block/loop42 ro,seclabel
+8719 8647 0:235 / /data/local/tmp/honorlineage/rootfs/proc rw,relatime - proc proc rw
+8720 8647 0:19 / /data/local/tmp/honorlineage/rootfs/sys rw,relatime - sysfs sysfs rw,seclabel
+8721 8720 0:14 / /data/local/tmp/honorlineage/rootfs/sys/fs/selinux rw,relatime - selinuxfs selinuxfs rw
+8722 8720 0:25 / /data/local/tmp/honorlineage/rootfs/sys/fs/cgroup rw,nosuid,nodev,noexec,relatime - cgroup2 none rw,memory_recursiveprot
+pids:
+  975 servicemanager              servicemanager
+  976 hwservicemanager            hwservicemanager
+  977 vndservicemanager           vndservicemanager /dev/vndbinder
+ 1440 zygote64                    zygote64
+ 1714 surfaceflinger              surfaceflinger
+ 2379 system_server               system_server
+=== poll 9 2026-12-29T12:25:25Z ===
+boot_id=e65192a3-ddf7-4141-8bea-f719f27d77de
+selinux=Enforcing
+lock=/data/local/tmp/honorlineage/.hl.lock
+session_active=none
+wd_active=none
+wd_pid=none
+guest_boot_tail:
+switch_log_tail:
+system_ext_service_contexts_patched: OK
+vold_patched: OK
+zygote_exec: OK
+[prepare] Mounted system.raw on /data/local/tmp/honorlineage/rootfs via /dev/block/loop42 (ro)
+[prepare] Mounted guest apex.raw (ext4 ro) on /data/local/tmp/honorlineage/rootfs/apex via /dev/block/loop43
+hl_switch_tail:
+[13:25:04] [switch] SELinux policy preflight passed (strict parse)
+[13:25:04] [switch] Running prepare.sh...
+audit_lost_tail:
+avc_hl:
+avc_tail:
+[ 4001.398439] SELinux: avc:  denied  { find } for pid=2021 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 4005.189457] SELinux: avc:  denied  { find } for pid=2021 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+mounts_hl:
+8647 279 7:336 / /data/local/tmp/honorlineage/rootfs ro,relatime - ext4 /dev/block/loop42 ro,seclabel
+8719 8647 0:235 / /data/local/tmp/honorlineage/rootfs/proc rw,relatime - proc proc rw
+8720 8647 0:19 / /data/local/tmp/honorlineage/rootfs/sys rw,relatime - sysfs sysfs rw,seclabel
+8721 8720 0:14 / /data/local/tmp/honorlineage/rootfs/sys/fs/selinux rw,relatime - selinuxfs selinuxfs rw
+8722 8720 0:25 / /data/local/tmp/honorlineage/rootfs/sys/fs/cgroup rw,nosuid,nodev,noexec,relatime - cgroup2 none rw,memory_recursiveprot
+pids:
+  975 servicemanager              servicemanager
+  976 hwservicemanager            hwservicemanager
+  977 vndservicemanager           vndservicemanager /dev/vndbinder
+ 1440 zygote64                    zygote64
+ 1714 surfaceflinger              surfaceflinger
+ 2379 system_server               system_server
+=== poll 10 2026-12-29T12:25:27Z ===
+boot_id=e65192a3-ddf7-4141-8bea-f719f27d77de
+selinux=Enforcing
+lock=/data/local/tmp/honorlineage/.hl.lock
+session_active=none
+wd_active=none
+wd_pid=none
+guest_boot_tail:
+switch_log_tail:
+vold_patched: OK
+zygote_exec: OK
+[prepare] Mounted system.raw on /data/local/tmp/honorlineage/rootfs via /dev/block/loop42 (ro)
+[prepare] Mounted guest apex.raw (ext4 ro) on /data/local/tmp/honorlineage/rootfs/apex via /dev/block/loop43
+[prepare] Bound host /product/apex -> /data/local/tmp/honorlineage/rootfs/system/product/apex (ro)
+hl_switch_tail:
+[13:25:04] [switch] SELinux policy preflight passed (strict parse)
+[13:25:04] [switch] Running prepare.sh...
+audit_lost_tail:
+avc_hl:
+avc_tail:
+[ 4001.398439] SELinux: avc:  denied  { find } for pid=2021 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 4005.189457] SELinux: avc:  denied  { find } for pid=2021 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+mounts_hl:
+8647 279 7:336 / /data/local/tmp/honorlineage/rootfs ro,relatime - ext4 /dev/block/loop42 ro,seclabel
+8719 8647 0:235 / /data/local/tmp/honorlineage/rootfs/proc rw,relatime - proc proc rw
+8720 8647 0:19 / /data/local/tmp/honorlineage/rootfs/sys rw,relatime - sysfs sysfs rw,seclabel
+8721 8720 0:14 / /data/local/tmp/honorlineage/rootfs/sys/fs/selinux rw,relatime - selinuxfs selinuxfs rw
+8722 8720 0:25 / /data/local/tmp/honorlineage/rootfs/sys/fs/cgroup rw,nosuid,nodev,noexec,relatime - cgroup2 none rw,memory_recursiveprot
+pids:
+  975 servicemanager              servicemanager
+  976 hwservicemanager            hwservicemanager
+  977 vndservicemanager           vndservicemanager /dev/vndbinder
+ 1440 zygote64                    zygote64
+ 1714 surfaceflinger              surfaceflinger
+ 2379 system_server               system_server
+=== poll 11 2026-12-29T12:25:30Z ===
+boot_id=e65192a3-ddf7-4141-8bea-f719f27d77de
+selinux=Enforcing
+lock=/data/local/tmp/honorlineage/.hl.lock
+session_active=none
+wd_active=none
+wd_pid=none
+guest_boot_tail:
+switch_log_tail:
+[prepare] Bound host /product/apex -> /data/local/tmp/honorlineage/rootfs/system/product/apex (ro)
+[prepare] Bound host NetworkStackGoogle -> /data/local/tmp/honorlineage/rootfs/system/priv-app/NetworkStack (ro)
+[prepare] Bound host CaptivePortalLoginGoogle -> /data/local/tmp/honorlineage/rootfs/system/app/CaptivePortalLogin (ro)
+[prepare] PREBAKED: using prebaked system_ext apex; skipping host /system_ext/apex bind (ro bind rprivate EINVAL)
+[prepare] Mounted prebuilt system_ext.raw (ext4 ro) on /data/local/tmp/honorlineage/rootfs/system/system_ext via /dev/block/loop44
+hl_switch_tail:
+[13:25:04] [switch] SELinux policy preflight passed (strict parse)
+[13:25:04] [switch] Running prepare.sh...
+audit_lost_tail:
+avc_hl:
+avc_tail:
+[ 4001.398439] SELinux: avc:  denied  { find } for pid=2021 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 4005.189457] SELinux: avc:  denied  { find } for pid=2021 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+mounts_hl:
+8647 279 7:336 / /data/local/tmp/honorlineage/rootfs ro,relatime - ext4 /dev/block/loop42 ro,seclabel
+8719 8647 0:235 / /data/local/tmp/honorlineage/rootfs/proc rw,relatime - proc proc rw
+8720 8647 0:19 / /data/local/tmp/honorlineage/rootfs/sys rw,relatime - sysfs sysfs rw,seclabel
+8721 8720 0:14 / /data/local/tmp/honorlineage/rootfs/sys/fs/selinux rw,relatime - selinuxfs selinuxfs rw
+8722 8720 0:25 / /data/local/tmp/honorlineage/rootfs/sys/fs/cgroup rw,nosuid,nodev,noexec,relatime - cgroup2 none rw,memory_recursiveprot
+pids:
+  975 servicemanager              servicemanager
+  976 hwservicemanager            hwservicemanager
+  977 vndservicemanager           vndservicemanager /dev/vndbinder
+ 1440 zygote64                    zygote64
+ 1714 surfaceflinger              surfaceflinger
+ 2379 system_server               system_server
+=== poll 12 2026-12-29T12:25:32Z ===
+boot_id=e65192a3-ddf7-4141-8bea-f719f27d77de
+selinux=Enforcing
+lock=/data/local/tmp/honorlineage/.hl.lock
+session_active=none
+wd_active=none
+wd_pid=none
+guest_boot_tail:
+switch_log_tail:
+[prepare] Bound host /product/apex -> /data/local/tmp/honorlineage/rootfs/system/product/apex (ro)
+[prepare] Bound host NetworkStackGoogle -> /data/local/tmp/honorlineage/rootfs/system/priv-app/NetworkStack (ro)
+[prepare] Bound host CaptivePortalLoginGoogle -> /data/local/tmp/honorlineage/rootfs/system/app/CaptivePortalLogin (ro)
+[prepare] PREBAKED: using prebaked system_ext apex; skipping host /system_ext/apex bind (ro bind rprivate EINVAL)
+[prepare] Mounted prebuilt system_ext.raw (ext4 ro) on /data/local/tmp/honorlineage/rootfs/system/system_ext via /dev/block/loop44
+hl_switch_tail:
+[13:25:04] [switch] SELinux policy preflight passed (strict parse)
+[13:25:04] [switch] Running prepare.sh...
+audit_lost_tail:
+avc_hl:
+avc_tail:
+[ 4001.398439] SELinux: avc:  denied  { find } for pid=2021 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 4005.189457] SELinux: avc:  denied  { find } for pid=2021 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+mounts_hl:
+8647 279 7:336 / /data/local/tmp/honorlineage/rootfs ro,relatime - ext4 /dev/block/loop42 ro,seclabel
+8719 8647 0:235 / /data/local/tmp/honorlineage/rootfs/proc rw,relatime - proc proc rw
+8720 8647 0:19 / /data/local/tmp/honorlineage/rootfs/sys rw,relatime - sysfs sysfs rw,seclabel
+8721 8720 0:14 / /data/local/tmp/honorlineage/rootfs/sys/fs/selinux rw,relatime - selinuxfs selinuxfs rw
+8722 8720 0:25 / /data/local/tmp/honorlineage/rootfs/sys/fs/cgroup rw,nosuid,nodev,noexec,relatime - cgroup2 none rw,memory_recursiveprot
+pids:
+  975 servicemanager              servicemanager
+  976 hwservicemanager            hwservicemanager
+  977 vndservicemanager           vndservicemanager /dev/vndbinder
+ 1440 zygote64                    zygote64
+ 1714 surfaceflinger              surfaceflinger
+ 2379 system_server               system_server
+=== poll 13 2026-12-29T12:25:35Z ===
+boot_id=e65192a3-ddf7-4141-8bea-f719f27d77de
+selinux=Enforcing
+lock=/data/local/tmp/honorlineage/.hl.lock
+session_active=none
+wd_active=none
+wd_pid=none
+guest_boot_tail:
+switch_log_tail:
+[prepare] Bound host CaptivePortalLoginGoogle -> /data/local/tmp/honorlineage/rootfs/system/app/CaptivePortalLogin (ro)
+[prepare] PREBAKED: using prebaked system_ext apex; skipping host /system_ext/apex bind (ro bind rprivate EINVAL)
+[prepare] Mounted prebuilt system_ext.raw (ext4 ro) on /data/local/tmp/honorlineage/rootfs/system/system_ext via /dev/block/loop44
+[prepare] prepare.sh completed cleanly.
+[13:25:33] [switch] prepare.sh complete: staging rootfs mounted and verified
+hl_switch_tail:
+[13:25:04] [switch] SELinux policy preflight passed (strict parse)
+[13:25:04] [switch] Running prepare.sh...
+[13:25:33] [switch] prepare.sh complete: staging rootfs mounted and verified
+audit_lost_tail:
+avc_hl:
+avc_tail:
+[ 4001.398439] SELinux: avc:  denied  { find } for pid=2021 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 4005.189457] SELinux: avc:  denied  { find } for pid=2021 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+mounts_hl:
+8647 279 7:336 / /data/local/tmp/honorlineage/rootfs ro,relatime - ext4 /dev/block/loop42 ro,seclabel
+8719 8647 0:235 / /data/local/tmp/honorlineage/rootfs/proc rw,relatime - proc proc rw
+8720 8647 0:19 / /data/local/tmp/honorlineage/rootfs/sys rw,relatime - sysfs sysfs rw,seclabel
+8721 8720 0:14 / /data/local/tmp/honorlineage/rootfs/sys/fs/selinux rw,relatime - selinuxfs selinuxfs rw
+8722 8720 0:25 / /data/local/tmp/honorlineage/rootfs/sys/fs/cgroup rw,nosuid,nodev,noexec,relatime - cgroup2 none rw,memory_recursiveprot
+pids:
+  975 servicemanager              servicemanager
+  976 hwservicemanager            hwservicemanager
+  977 vndservicemanager           vndservicemanager /dev/vndbinder
+ 1440 zygote64                    zygote64
+ 1714 surfaceflinger              surfaceflinger
+ 2379 system_server               system_server
+=== poll 14 2026-12-29T12:25:37Z ===
+boot_id=e65192a3-ddf7-4141-8bea-f719f27d77de
+selinux=Enforcing
+lock=/data/local/tmp/honorlineage/.hl.lock
+session_active=none
+wd_active=none
+wd_pid=none
+guest_boot_tail:
+switch_log_tail:
+[prepare] Bound host CaptivePortalLoginGoogle -> /data/local/tmp/honorlineage/rootfs/system/app/CaptivePortalLogin (ro)
+[prepare] PREBAKED: using prebaked system_ext apex; skipping host /system_ext/apex bind (ro bind rprivate EINVAL)
+[prepare] Mounted prebuilt system_ext.raw (ext4 ro) on /data/local/tmp/honorlineage/rootfs/system/system_ext via /dev/block/loop44
+[prepare] prepare.sh completed cleanly.
+[13:25:33] [switch] prepare.sh complete: staging rootfs mounted and verified
+hl_switch_tail:
+[13:25:04] [switch] SELinux policy preflight passed (strict parse)
+[13:25:04] [switch] Running prepare.sh...
+[13:25:33] [switch] prepare.sh complete: staging rootfs mounted and verified
+audit_lost_tail:
+avc_hl:
+avc_tail:
+[ 4001.398439] SELinux: avc:  denied  { find } for pid=2021 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 4005.189457] SELinux: avc:  denied  { find } for pid=2021 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+mounts_hl:
+8647 279 7:336 / /data/local/tmp/honorlineage/rootfs ro,relatime - ext4 /dev/block/loop42 ro,seclabel
+8719 8647 0:235 / /data/local/tmp/honorlineage/rootfs/proc rw,relatime - proc proc rw
+8720 8647 0:19 / /data/local/tmp/honorlineage/rootfs/sys rw,relatime - sysfs sysfs rw,seclabel
+8721 8720 0:14 / /data/local/tmp/honorlineage/rootfs/sys/fs/selinux rw,relatime - selinuxfs selinuxfs rw
+8722 8720 0:25 / /data/local/tmp/honorlineage/rootfs/sys/fs/cgroup rw,nosuid,nodev,noexec,relatime - cgroup2 none rw,memory_recursiveprot
+pids:
+  975 servicemanager              servicemanager
+  976 hwservicemanager            hwservicemanager
+  977 vndservicemanager           vndservicemanager /dev/vndbinder
+ 1440 zygote64                    zygote64
+ 1714 surfaceflinger              surfaceflinger
+ 2379 system_server               system_server
+=== poll 15 2026-12-29T12:25:40Z ===
+boot_id=e65192a3-ddf7-4141-8bea-f719f27d77de
+selinux=Enforcing
+lock=/data/local/tmp/honorlineage/.hl.lock
+session_active=none
+wd_active=/data/local/tmp/honorlineage/host_backup/watchdog_active
+wd_pid=1358
+guest_boot_tail:
+switch_log_tail:
+[prepare] Mounted prebuilt system_ext.raw (ext4 ro) on /data/local/tmp/honorlineage/rootfs/system/system_ext via /dev/block/loop44
+[prepare] prepare.sh completed cleanly.
+[13:25:33] [switch] prepare.sh complete: staging rootfs mounted and verified
+[hl_wd 4055887] feed-once rc=0 dry_run=0
+[13:25:38] [switch] Stopping host framework (guest_audio=0 guest_camera=0 guest_media=0)...
+hl_switch_tail:
+[13:25:04] [switch] SELinux policy preflight passed (strict parse)
+[13:25:04] [switch] Running prepare.sh...
+[13:25:33] [switch] prepare.sh complete: staging rootfs mounted and verified
+[switch] watchdog lease active (pid 1358)
+[13:25:38] [switch] Stopping host framework (guest_audio=0 guest_camera=0 guest_media=0)...
+audit_lost_tail:
+avc_hl:
+avc_tail:
+[ 4001.398439] SELinux: avc:  denied  { find } for pid=2021 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 4005.189457] SELinux: avc:  denied  { find } for pid=2021 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+mounts_hl:
+8647 279 7:336 / /data/local/tmp/honorlineage/rootfs ro,relatime - ext4 /dev/block/loop42 ro,seclabel
+8719 8647 0:235 / /data/local/tmp/honorlineage/rootfs/proc rw,relatime - proc proc rw
+8720 8647 0:19 / /data/local/tmp/honorlineage/rootfs/sys rw,relatime - sysfs sysfs rw,seclabel
+8721 8720 0:14 / /data/local/tmp/honorlineage/rootfs/sys/fs/selinux rw,relatime - selinuxfs selinuxfs rw
+8722 8720 0:25 / /data/local/tmp/honorlineage/rootfs/sys/fs/cgroup rw,nosuid,nodev,noexec,relatime - cgroup2 none rw,memory_recursiveprot
+pids:
+  975 servicemanager              servicemanager
+  976 hwservicemanager            hwservicemanager
+  977 vndservicemanager           vndservicemanager /dev/vndbinder
+ 2379 [system_server]             [system_server]
+=== poll 16 2026-12-29T12:25:43Z ===
+boot_id=e65192a3-ddf7-4141-8bea-f719f27d77de
+selinux=Enforcing
+lock=/data/local/tmp/honorlineage/.hl.lock
+session_active=/data/local/tmp/honorlineage/host_backup/session_active
+wd_active=/data/local/tmp/honorlineage/host_backup/watchdog_active
+wd_pid=1358
+guest_boot_tail:
+switch_log_tail:
+[prepare] prepare.sh completed cleanly.
+[13:25:33] [switch] prepare.sh complete: staging rootfs mounted and verified
+[hl_wd 4055887] feed-once rc=0 dry_run=0
+[13:25:38] [switch] Stopping host framework (guest_audio=0 guest_camera=0 guest_media=0)...
+[13:25:42] [switch] Snapshotting quiescent host credential state...
+hl_switch_tail:
+[13:25:04] [switch] Running prepare.sh...
+[13:25:33] [switch] prepare.sh complete: staging rootfs mounted and verified
+[switch] watchdog lease active (pid 1358)
+[13:25:38] [switch] Stopping host framework (guest_audio=0 guest_camera=0 guest_media=0)...
+[13:25:42] [switch] Snapshotting quiescent host credential state...
+audit_lost_tail:
+avc_hl:
+avc_tail:
+[ 4001.398439] SELinux: avc:  denied  { find } for pid=2021 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 4005.189457] SELinux: avc:  denied  { find } for pid=2021 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+mounts_hl:
+8647 279 7:336 / /data/local/tmp/honorlineage/rootfs ro,relatime - ext4 /dev/block/loop42 ro,seclabel
+8719 8647 0:235 / /data/local/tmp/honorlineage/rootfs/proc rw,relatime - proc proc rw
+8720 8647 0:19 / /data/local/tmp/honorlineage/rootfs/sys rw,relatime - sysfs sysfs rw,seclabel
+8721 8720 0:14 / /data/local/tmp/honorlineage/rootfs/sys/fs/selinux rw,relatime - selinuxfs selinuxfs rw
+8722 8720 0:25 / /data/local/tmp/honorlineage/rootfs/sys/fs/cgroup rw,nosuid,nodev,noexec,relatime - cgroup2 none rw,memory_recursiveprot
+pids:
+  975 servicemanager              servicemanager
+  976 hwservicemanager            hwservicemanager
+  977 vndservicemanager           vndservicemanager /dev/vndbinder
+=== poll 17 2026-12-29T12:25:46Z ===
+boot_id=e65192a3-ddf7-4141-8bea-f719f27d77de
+selinux=Enforcing
+lock=/data/local/tmp/honorlineage/.hl.lock
+session_active=/data/local/tmp/honorlineage/host_backup/session_active
+wd_active=/data/local/tmp/honorlineage/host_backup/watchdog_active
+wd_pid=1358
+guest_boot_tail:
+switch_log_tail:
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["hwservicemanager_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["fingerprint_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+[13:25:45] [switch] Applied SELinux policy rules from /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+[13:25:45] [switch] Verified hl_guest_enter transition (hl_launcher enforcing)
+[13:25:45] [switch] Guest container launched. Logs: /data/local/tmp/honorlineage/guest_boot.log
+hl_switch_tail:
+[13:25:44] [switch] Synced memory-only ro.build.version.sdk_full=35.0
+[13:25:44] [switch] Launching guest LineageOS 23.2 container (inner.sh, HL_FORCE_JIT_ZYGOTE=1)...
+[13:25:45] [switch] Applied SELinux policy rules from /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+[13:25:45] [switch] Verified hl_guest_enter transition (hl_launcher enforcing)
+[13:25:45] [switch] Guest container launched. Logs: /data/local/tmp/honorlineage/guest_boot.log
+audit_lost_tail:
+avc_hl:
+avc_tail:
+[ 4001.398439] SELinux: avc:  denied  { find } for pid=2021 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 4005.189457] SELinux: avc:  denied  { find } for pid=2021 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+mounts_hl:
+8647 279 7:336 / /data/local/tmp/honorlineage/rootfs ro,relatime - ext4 /dev/block/loop42 ro,seclabel
+8719 8647 0:235 / /data/local/tmp/honorlineage/rootfs/proc rw,relatime - proc proc rw
+8720 8647 0:19 / /data/local/tmp/honorlineage/rootfs/sys rw,relatime - sysfs sysfs rw,seclabel
+8721 8720 0:14 / /data/local/tmp/honorlineage/rootfs/sys/fs/selinux rw,relatime - selinuxfs selinuxfs rw
+8722 8720 0:25 / /data/local/tmp/honorlineage/rootfs/sys/fs/cgroup rw,nosuid,nodev,noexec,relatime - cgroup2 none rw,memory_recursiveprot
+pids:
+  975 servicemanager              servicemanager
+  976 hwservicemanager            hwservicemanager
+  977 vndservicemanager           vndservicemanager /dev/vndbinder
+=== poll 18 2026-12-29T12:25:48Z ===
+boot_id=e65192a3-ddf7-4141-8bea-f719f27d77de
+selinux=Enforcing
+lock=none
+session_active=/data/local/tmp/honorlineage/host_backup/session_active
+wd_active=/data/local/tmp/honorlineage/host_backup/watchdog_active
+wd_pid=1358
+guest_boot_tail:
+[inner] Pivoting root to /data/local/tmp/honorlineage/rootfs...
+[inner] FATAL: /data/local/tmp/honorlineage/rootfs/postinstall missing; refusing pivot
+switch_log_tail:
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["fingerprint_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+[13:25:45] [switch] Applied SELinux policy rules from /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+[13:25:45] [switch] Verified hl_guest_enter transition (hl_launcher enforcing)
+[13:25:45] [switch] Guest container launched. Logs: /data/local/tmp/honorlineage/guest_boot.log
+[13:25:45] [failsafe] inner.sh exited (rc=1)
+hl_switch_tail:
+[13:25:44] [switch] Synced memory-only ro.build.version.sdk_full=35.0
+[13:25:44] [switch] Launching guest LineageOS 23.2 container (inner.sh, HL_FORCE_JIT_ZYGOTE=1)...
+[13:25:45] [switch] Applied SELinux policy rules from /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+[13:25:45] [switch] Verified hl_guest_enter transition (hl_launcher enforcing)
+[13:25:45] [switch] Guest container launched. Logs: /data/local/tmp/honorlineage/guest_boot.log
+audit_lost_tail:
+avc_hl:
+avc_tail:
+[ 4001.398439] SELinux: avc:  denied  { find } for pid=2021 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 4005.189457] SELinux: avc:  denied  { find } for pid=2021 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+mounts_hl:
+8647 279 7:336 / /data/local/tmp/honorlineage/rootfs ro,relatime - ext4 /dev/block/loop42 ro,seclabel
+8719 8647 0:235 / /data/local/tmp/honorlineage/rootfs/proc rw,relatime - proc proc rw
+8720 8647 0:19 / /data/local/tmp/honorlineage/rootfs/sys rw,relatime - sysfs sysfs rw,seclabel
+8721 8720 0:14 / /data/local/tmp/honorlineage/rootfs/sys/fs/selinux rw,relatime - selinuxfs selinuxfs rw
+8722 8720 0:25 / /data/local/tmp/honorlineage/rootfs/sys/fs/cgroup rw,nosuid,nodev,noexec,relatime - cgroup2 none rw,memory_recursiveprot
+pids:
+  975 servicemanager              servicemanager
+  976 hwservicemanager            hwservicemanager
+  977 vndservicemanager           vndservicemanager /dev/vndbinder

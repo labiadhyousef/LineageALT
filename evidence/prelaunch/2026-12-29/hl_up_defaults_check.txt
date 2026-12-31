@@ -1,0 +1,10 @@
+=== local default flag values ===
+LineageALT/config.env:36:HL_WATCHDOG_EXCEPTION_APPROVED=0
+LineageALT/config.env.example:36:HL_WATCHDOG_EXCEPTION_APPROVED=0
+LineageALT/build.sh:107:HL_WATCHDOG_EXCEPTION_APPROVED=0
+=== runtime script defaults ===
+LineageALT/runtime/hl:74:HL_WATCHDOG_EXCEPTION_APPROVED="${HL_WATCHDOG_EXCEPTION_APPROVED:-0}"
+LineageALT/runtime/switch.sh:30:HL_WATCHDOG_EXCEPTION_APPROVED="${HL_WATCHDOG_EXCEPTION_APPROVED:-0}"
+=== device config pre-test (from hl_up_pre_snapshot.txt) ===
+80:36:HL_WATCHDOG_EXCEPTION_APPROVED=0
+=== pre-test crashlogs verified unchanged: yes ===

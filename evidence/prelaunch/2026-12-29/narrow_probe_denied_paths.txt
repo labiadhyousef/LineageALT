@@ -1,0 +1,18 @@
+date=2026-12-29T10:42:37Z
+--- helper verify
+VERIFY_RC=0
+--- hl_launcher ksu busybox
+/system/bin/sh: /data/adb/ksu/bin/busybox: inaccessible or not found
+KSU_BB_RC=127
+--- hl_launcher staged busybox version
+/system/bin/sh: /data/local/tmp/honorlineage/data/local/hlbin/busybox: Permission denied
+STAGED_BB_RC=126
+--- hl_sh staged busybox version
+/system/bin/sh: /data/local/tmp/honorlineage/data/local/hlbin/busybox: Permission denied
+SH_STAGED_BB_RC=126
+--- hl_launcher staged busybox mount help
+/system/bin/sh: /data/local/tmp/honorlineage/data/local/hlbin/busybox: Permission denied
+STAGED_MOUNT_RC=126
+--- hl_launcher staged busybox pivot_root help
+/system/bin/sh: /data/local/tmp/honorlineage/data/local/hlbin/busybox: Permission denied
+STAGED_PIVOT_RC=126

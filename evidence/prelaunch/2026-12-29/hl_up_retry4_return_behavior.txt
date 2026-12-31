@@ -1,0 +1,27 @@
+=== retry4 return.sh behavior ===
+date_utc=2026-12-29T13:27:14Z
+--- switch.log failsafe/return lines (retry4 segment) ---
+[14:24:21] [failsafe] inner.sh exited (rc=1)
+[14:24:21] [failsafe] New crash captures: /data/local/tmp/honorlineage/crash_dmesg_20261229-142421.log /data/local/tmp/honorlineage/crash_logcat_tail_20261229-142421.log
+[14:24:25] [failsafe] Auto-returning to MagicOS 10 in-place...
+[14:24:25] [return] Starting return to MagicOS 10 (inplace=1, guest_only=0)...
+[14:24:25] [return] Killed 0 guest process(es) in pass 1
+[14:24:29] [return] Killed 0 guest process(es) in pass 2
+/data/local/tmp/honorlineage/runtime/return.sh[335]: can't create /data/local/tmp/honorlineage/state/bypass_charging: No such file or directory
+[14:24:32] [return] Restored normal charging & stock speed defaults (hl_charge.sh)
+[14:24:33] [return] In-place Gate A passed. Restarting MagicOS 10 framework...
+[14:25:06] [return] MagicOS 10 system_server restored in-place (pid=10667).
+--- return.log retry4 lines (device local time) ---
+[14:24:25] [return] Starting return to MagicOS 10 (inplace=1, guest_only=0)...
+[14:24:25] [return] Killed 0 guest process(es) in pass 1
+[14:24:29] [return] Killed 0 guest process(es) in pass 2
+[14:24:32] [return] Restored normal charging & stock speed defaults (hl_charge.sh)
+[14:24:33] [return] In-place Gate A passed. Restarting MagicOS 10 framework...
+[14:25:06] [return] MagicOS 10 system_server restored in-place (pid=10667).
+--- in-place completion evidence ---
+return_log_completion=[14:25:06] MagicOS 10 system_server restored in-place (pid=10667).
+post_boot_completed=1
+post_boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6 (unchanged)
+post_zygote=running; zygote_secondary=running; surfaceflinger=running; system_server_pid=10667
+post_clean_reboot_fallback=no; return.sh did not fall back to clean_reboot
+note=return.sh[335] warning about missing /data/local/tmp/honorlineage/state/bypass_charging was non-fatal

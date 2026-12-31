@@ -1,0 +1,2 @@
+4d23c1d35ae083494549d527c02c8408f1ea66a9b65f9dc364898b09d215348b  /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+UPDATED_CHECK_RC=0

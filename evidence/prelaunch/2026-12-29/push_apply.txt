@@ -1,0 +1,14 @@
+--- hashes
+86e3e47f186aee16f3afc0f4f76c84a92efeb1512f67acb669dab5a6cbd1b753  /data/local/tmp/honorlineage/runtime/switch.sh
+1f9f0ec3a1b6b2e7cde5b867e3fcb34ba19df8820683e790c3fc69981161a9bc  /data/local/tmp/honorlineage/runtime/prepare.sh
+99a2a701f0b220234c0f43a1799a14d662bcbb27f3d9474e5e8317916f788796  /data/local/tmp/honorlineage/runtime/inner.sh
+fe54c03c4a396611f24725bed1cf7a0e26f06c0d50076508bfff332e5db24d6b  /data/local/tmp/honorlineage/runtime/hl_wd_recover.sh
+fb97122d99a6f257ffbb0c0bd2d0d8231c8d25e5cf7336705598e7a22ebb9269  /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+--- check
+CHECK_RC=0
+--- apply
+APPLY_RC=0
+397352 /tmp/ksud_apply.out
+--- after
+getenforce=Enforcing
+boot_id=e0ddbf0e-0742-4044-8fe9-e3a588609526

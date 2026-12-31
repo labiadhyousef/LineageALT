@@ -1,0 +1,32 @@
+=== hl_up retry7 push/apply of Fix 1 runtime files ===
+date_utc=2026-12-29T17:15:57Z
+--- local files ---
+426d0208ba5e9f0b4a5d22d0a5a3350f652985e69b75fe8afc9b2afa342344f5  runtime/inner.sh
+a962b9b87f5ea17f486d3b6fda90c970626f61b184f813a438cdddfc5ca60afb  runtime/prepare.sh
+--- push inner.sh ---
+runtime/inner.sh: 1 file pushed, 0 skipped. 137.3 MB/s (28551 bytes in 0.000s)
+--- push prepare.sh ---
+runtime/prepare.sh: 1 file pushed, 0 skipped. 103.0 MB/s (108581 bytes in 0.001s)
+--- set mode/owner and verify ---
+-rwxr-xr-x 1 root root  28551 2026-12-29 17:28 /data/local/tmp/honorlineage/runtime/inner.sh
+-rwxr-xr-x 1 root root 108581 2026-12-29 17:28 /data/local/tmp/honorlineage/runtime/prepare.sh
+-rw-r--r-- 1 root root 174982 2026-12-29 16:15 /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+-rw-r--r-- 1 root root  39406 2026-12-29 14:37 /data/local/tmp/honorlineage/runtime/switch.sh
+426d0208ba5e9f0b4a5d22d0a5a3350f652985e69b75fe8afc9b2afa342344f5  /data/local/tmp/honorlineage/runtime/inner.sh
+a962b9b87f5ea17f486d3b6fda90c970626f61b184f813a438cdddfc5ca60afb  /data/local/tmp/honorlineage/runtime/prepare.sh
+28889537af2c0f2d72018f455cf967c0d2d912cea6bc28a7452c1d218ae027ab  /data/local/tmp/honorlineage/runtime/switch.sh
+f21216e87c6b2de028d3d232eaa5c8c7ad36b3bf28d6101882d9089d5d2ab5ff  /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+51675c6d5c48b3a4903578bddb7d9a83555015ae2c2b5b0dd2459c1b27163726  /data/local/tmp/honorlineage/config.env
+36:HL_WATCHDOG_EXCEPTION_APPROVED=0
+crash_count=8
+boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6
+selinux=Enforcing
+--- crashlogs unchanged check (all 8 hashes) ---
+0cebdc5767ab5dd6c097154ee7a174941454edd120f3b7db24da45d6e7b8ee63  /data/local/tmp/honorlineage/crash_logcat_tail_20261229-163124.log
+4b373047a16c014c6856a183b6bf52e5981a6a02263b88114dd97e6acfcbaef2  /data/local/tmp/honorlineage/crash_dmesg_20261229-142421.log
+50b5411a8d1276ce5f6af414defd7fe5f64af9ebde7d4b9df26649ebd2afdaef  /data/local/tmp/honorlineage/crash_dmesg.log
+7bbba2752a5496247925b51d8845a159611a44dcc56a2359b9cc75899d440fed  /data/local/tmp/honorlineage/crash_dmesg_20261229-145914.log
+8bae28cd767bd1b82104e78e0f37ae7100792248689c6462347f9ab2b35e9ee1  /data/local/tmp/honorlineage/crash_logcat_tail_20261229-142421.log
+e14f4db56c7109ef7bcd8d3c4a4e5982325e35ba3bbda1ac48f95b736d363e50  /data/local/tmp/honorlineage/crash_logcat_tail_20261229-145914.log
+eba2283379cd4a78462641f49be8fc1aa80d5ed63ec270bd8bbec4775c9f5980  /data/local/tmp/honorlineage/crash_logcat_tail.log
+f444d9ab07317143ddba566da1f96c225eeadb6ed84d71a439983529aa6ddcd2  /data/local/tmp/honorlineage/crash_dmesg_20261229-163124.log

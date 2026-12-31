@@ -1,0 +1,75 @@
+Pre-launch verification probes (2026-12-29, after user reboot)
+
+State: boot_id=e0ddbf0e-0742-4044-8fe9-e3a588609526, Enforcing, sys.boot_completed=1.
+Runtime guest SELinux policy applied in item 6 did NOT persist across reboot:
+  after_reboot_policy.bin has no hl_* types (runtime-only, fail closed for guest).
+Evidence checksums: existing crashlogs/evidence verified; new SHA256SUMS.txt here.
+No guest launch, no host service stops, no mounts, no /proc or /sys writes,
+HL_WATCHDOG_EXCEPTION_APPROVED remains 0 (no watchdog flags set).
+
+1) hl_launcher dac_override context
+   Policy snapshot (live_policy.bin, pre-reboot applied item 6 rules):
+     only capability rule: allow hl_launcher hl_launcher capability { setpcap }.
+     NOT allowed: dac_override, dac_read_search, sys_admin, chown, fowner,
+     setuid, setgid, setfcap, sys_nice, sys_chroot, net_admin, net_raw.
+   hl_guest_enter kInnerCaps grants CAP_SYS_ADMIN, CAP_CHOWN, CAP_DAC_OVERRIDE,
+   CAP_DAC_READ_SEARCH, CAP_FOWNER, CAP_SETUID, CAP_SETGID, CAP_SETFCAP,
+   CAP_SETPCAP, CAP_SYS_NICE, CAP_SYS_CHROOT, CAP_NET_ADMIN, CAP_NET_RAW.
+   Because SELinux checks tclass=capability separately from kernel caps, the
+   first DAC-denied access (e.g. guest files owned system:system 0600 or
+   system:shell 0640 like data/misc/adb/adb_keys) logs:
+     avc denied { dac_override } capability=1 scontext=u:r:hl_launcher:s0
+     tcontext=u:r:hl_launcher:s0 tclass=capability permissive=0
+   This exact AVC was captured live in item 6 (see
+   evidence/selinux/2026-12-28/live_policy_probe/avc_hl.txt).
+   Result: BLOCKER. hl_launcher cannot do DAC-override work.
+
+2) hl_zygote transition readiness
+   Policy allows:
+     dyntransition hl_launcher -> hl_zygote
+     dyntransition hl_zygote -> hl_sys_srv_start, hl_sys_srv, hl_app, hl_isolated_app
+     hl_zygote zygote_exec file { entrypoint execute execute_no_trans getattr map open read }
+   Staged binary exists, root-owned, label u:object_r:zygote_exec:s0, 0700.
+   Patched seapp_contexts (out/plat_seapp_contexts_patched) maps:
+     isSystemServer=true -> hl_sys_srv_start; apps -> hl_app; _isolated -> hl_isolated_app.
+   However hl_zygote has ZERO capability allow rules, while kZygoteCaps expects
+   chown, dac_override, dac_read_search, fowner, setgid, setuid, kill,
+   net_bind_service, net_broadcast, net_admin, net_raw, ipc_lock, sys_boot,
+   sys_nice, sys_time, sys_tty_config, wake_alarm, block_suspend.
+   Live zygote transition was NOT executed (would start guest zygote; forbidden).
+   Result: BLOCKER (transition rules present, capability rules missing).
+
+3) Binder isolation integration
+   Policy snapshot:
+     binder allow rules from hl_* to non-hl targets: 0
+     service_manager allow rules from hl_* except hl_system_service: 0
+     guest binder calls/transfers are allowed only between hl_* domains.
+   inner.sh sets up fail-closed private binderfs at /hl_binderfs, bind mounts
+   binder/hwbinder/vndbinder into /dev, and replaces /dev/socket with private tmpfs.
+   Staging has /data/local/tmp/honorlineage/rootfs/hl_binderfs (label system_file).
+   BUT inner.sh runs in hl_launcher and its first steps (mount --make-rprivate,
+   pivot_root, mount -t binder /hl_binderfs, mount -t tmpfs /dev/socket) require
+   SELinux capability sys_admin, which is NOT allowed (only setpcap).
+   Live mount test NOT run (mount changes require Rule-6 approval and are not read-only).
+   Result: BLOCKER (mount capability sys_admin missing; private binderfs will fail closed).
+
+4) Host-service lookup/call denials (incl. vold_service)
+   Policy snapshot:
+     any allow targeting vold_service from hl_*: 0
+       (vold_service find only for apexd, gsid, system_server, update_verifier, vdc, vold)
+     hl_* -> host daemon/service types (vold, installd, servicemanager, hwservicemanager,
+       system_server, zygote, vold_service, keystore, update_engine_service,
+       recovery_service): 0 allow rules
+     service_manager find from hl_*: only to hl_system_service (guest service type)
+     binder call/transfer from hl_*: only to hl_* domains
+   Therefore host-service lookup/call is deny-by-omission under enforcing policy.
+   Live lookup probe (e.g. service check vold from hl_sh) NOT rerun after reboot
+   because hl_* policy is reset and re-applying policy is not read-only.
+   Result: PASS (static policy proof).
+
+Overall go/no-go before launch: NO-GO.
+Blockers: hl_launcher capability set (sys_admin, dac_override, chown, fowner,
+setuid, setgid, dac_read_search, setfcap, sys_nice, sys_chroot, net_admin,
+net_raw, and perhaps mac_admin/relabel for chcon) and hl_zygote capability set
+are missing; Binder isolation mount and inner.sh pivot steps will fail closed.
+Rule-4 decision still needed for /data/local/tmp/.hl_restore_ksu_<uid>.json.

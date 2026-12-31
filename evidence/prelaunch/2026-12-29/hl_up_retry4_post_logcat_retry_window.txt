@@ -1,0 +1,77 @@
+=== retry4 logcat window (avc/hl_launcher/fatal/zygote) ===
+date_utc=2026-12-29T13:26:40Z
+window_device_local=12-29 14:23:00..14:26:30
+12-29 14:24:34.869 10602 10602 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 10602 (virtualcamera.p), pid 10602 (virtualcamera.p)
+12-29 14:26:28.959 14968 14968 W binder:14968_4: type=1400 audit(0.0:13163): avc:  denied  { read } for  name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=573 scontext=u:r:gmscore_app:s0:c522,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0
+12-29 14:26:28.959 14968 14968 W binder:14968_4: type=1400 audit(0.0:13164): avc:  denied  { read } for  name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=206 scontext=u:r:gmscore_app:s0:c522,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0
+12-29 14:26:30.167 18963 18963 W getprop : type=1400 audit(0.0:13165): avc:  denied  { map } for  path="/dev/__properties__/u:object_r:honor_perf_persist_public_read_prop:s0" dev="tmpfs" ino=410 scontext=u:r:priv_app:s0:c522,c768 tcontext=u:object_r:honor_perf_persist_public_read_prop:s0 tclass=file permissive=0
+12-29 14:26:30.187 18963 18963 W getprop : type=1400 audit(0.0:13166): avc:  denied  { open } for  path="/dev/__properties__/u:object_r:ims_debug_prop:s0" dev="tmpfs" ino=433 scontext=u:r:priv_app:s0:c522,c768 tcontext=u:object_r:ims_debug_prop:s0 tclass=file permissive=0
+12-29 14:26:30.199 18963 18963 W getprop : type=1400 audit(0.0:13167): avc:  denied  { open } for  path="/dev/__properties__/u:object_r:logcat_prop:s0" dev="tmpfs" ino=463 scontext=u:r:priv_app:s0:c522,c768 tcontext=u:object_r:logcat_prop:s0 tclass=file permissive=0
+12-29 14:26:30.451 18969 18969 W mount   : type=1400 audit(0.0:13168): avc:  denied  { search } for  name="vendor" dev="tmpfs" ino=2 scontext=u:r:priv_app:s0:c522,c768 tcontext=u:object_r:mnt_vendor_file:s0 tclass=dir permissive=0
+12-29 14:26:30.451 18969 18969 W mount   : type=1400 audit(0.0:13169): avc:  denied  { search } for  name="vendor" dev="tmpfs" ino=2 scontext=u:r:priv_app:s0:c522,c768 tcontext=u:object_r:mnt_vendor_file:s0 tclass=dir permissive=0
+12-29 14:26:30.451 18969 18969 W mount   : type=1400 audit(0.0:13170): avc:  denied  { getattr } for  path="/metadata" dev="sda16" ino=2 scontext=u:r:priv_app:s0:c522,c768 tcontext=u:object_r:metadata_file:s0 tclass=dir permissive=0
+12-29 14:26:30.451 18969 18969 W mount   : type=1400 audit(0.0:13171): avc:  denied  { getattr } for  path="/vendor/firmware_mnt" dev="sde56" ino=1 scontext=u:r:priv_app:s0:c522,c768 tcontext=u:object_r:firmware_file:s0 tclass=dir permissive=0
+12-29 14:26:30.451 18969 18969 W mount   : type=1400 audit(0.0:13172): avc:  denied  { getattr } for  name="/" dev="sde56" ino=1 scontext=u:r:priv_app:s0:c522,c768 tcontext=u:object_r:firmware_file:s0 tclass=filesystem permissive=0
+12-29 14:26:31.730 10667 18998 E HwSysResManagerService: iawared: Error path /proc/13591/smaps_simple
+12-29 14:26:31.754 10667 18998 E HwSysResManagerService: iawared: Error path /proc/11327/smaps_simple
+12-29 14:26:32.246 11327 11577 E ndroid.systemui: Can't open /proc/smaps_group_types: No such file or directory
+12-29 14:26:32.659 11327 11327 W com.android.systemui: type=1400 audit(0.0:13605): avc:  denied  { read } for  comm=5369676E616C2043617463686572 name="com.android.systemui" dev="dm-26" ino=3053 scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:user_profile_data_file:s0 tclass=dir permissive=0
+12-29 14:26:33.571 13988 13988 W lowpool[3]: type=1400 audit(0.0:13606): avc:  denied  { read } for  name="block" dev="sysfs" ino=40400 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:sysfs_block:s0 tclass=dir permissive=0
+12-29 14:26:34.359 10667 18998 E HwSysResManagerService: iawared: Error path /proc/18620/smaps_simple
+12-29 14:26:34.371 10667 18998 E HwSysResManagerService: iawared: Error path /proc/18573/smaps_simple
+12-29 14:26:34.392 10667 18998 E HwSysResManagerService: iawared: Error path /proc/18537/smaps_simple
+12-29 14:26:34.588 19063 19063 E [VipSchedProxy:]: Vip Success open /proc/vip/ioctl
+12-29 14:26:34.681  1139  1846 I sscrpcd : vendor/qcom/proprietary/adsprpc/src/apps_std_imp.c:860: Successfully opened file /proc/device-tree/nfc_exist/nfc_exist_flag
+12-29 14:26:34.688 10667 10714 W Process : Unable to open /proc/18573/status
+12-29 14:26:35.082 10667 10714 W Process : Unable to open /proc/18439/status
+12-29 14:26:35.083 10667 10714 W Process : Unable to open /proc/18230/status
+12-29 14:26:35.083 10667 10714 W Process : Unable to open /proc/15231/status
+12-29 14:26:35.268 10667 10714 W Process : Unable to open /proc/18396/status
+12-29 14:26:35.268 10667 10714 W Process : Unable to open /proc/14436/status
+12-29 14:26:35.268 10667 10714 W Process : Unable to open /proc/15181/status
+12-29 14:26:35.268 10667 10714 W Process : Unable to open /proc/18067/status
+12-29 14:26:35.269 10667 10714 W Process : Unable to open /proc/18823/status
+12-29 14:26:35.269 10667 10714 W Process : Unable to open /proc/18766/status
+12-29 14:26:35.348 19137 19137 E [VipSchedProxy:]: Vip Success open /proc/vip/ioctl
+12-29 14:26:35.361 10667 10714 W Process : Unable to read /proc/14576/status
+12-29 14:26:35.381 10667 10714 W Process : Unable to open /proc/18742/status
+12-29 14:26:35.381 10667 10714 W Process : Unable to open /proc/14356/status
+12-29 14:26:35.382 10667 10714 W Process : Unable to open /proc/18370/status
+12-29 14:26:35.382 10667 10714 W Process : Unable to open /proc/18326/status
+12-29 14:26:35.382 10667 10714 W Process : Unable to open /proc/18710/status
+12-29 14:26:35.382 10667 10714 W Process : Unable to open /proc/13536/status
+12-29 14:26:35.383 10667 10714 W Process : Unable to open /proc/18671/status
+12-29 14:26:35.383 10667 10714 W Process : Unable to open /proc/13745/status
+12-29 14:26:35.383 10667 10714 W Process : Unable to open /proc/16290/status
+12-29 14:26:35.383 10667 10714 W Process : Unable to open /proc/18268/status
+12-29 14:26:35.383 10667 10714 W Process : Unable to open /proc/18642/status
+12-29 14:26:35.383 10667 10714 W Process : Unable to open /proc/16564/status
+12-29 14:26:35.384 10667 10714 W Process : Unable to open /proc/13907/status
+12-29 14:26:35.384 10667 10714 W Process : Unable to open /proc/16419/status
+12-29 14:26:35.401 10667 10714 W Process : Unable to open /proc/15661/status
+12-29 14:26:35.404 10667 10714 W Process : Unable to open /proc/13082/status
+12-29 14:26:35.405 10667 10714 W Process : Unable to open /proc/15339/status
+12-29 14:26:35.405 10667 10714 W Process : Unable to open /proc/12759/status
+12-29 14:26:35.421 10667 10714 W Process : Unable to open /proc/17546/status
+12-29 14:26:35.422 10667 10714 W Process : Unable to open /proc/15499/status
+12-29 14:26:35.475 10667 10714 W Process : Unable to open /proc/14043/status
+12-29 14:26:35.476 10667 10714 W Process : Unable to open /proc/18135/status
+12-29 14:26:35.478 10667 10714 W Process : Unable to open /proc/16761/status
+12-29 14:26:35.707 19170 19170 E [VipSchedProxy:]: Vip Success open /proc/vip/ioctl
+12-29 14:26:35.839 14968 14968 W binder:14968_5: type=1400 audit(0.0:13607): avc:  denied  { read } for  name="block" dev="sysfs" ino=40400 scontext=u:r:gmscore_app:s0:c522,c768 tcontext=u:object_r:sysfs_block:s0 tclass=dir permissive=0
+12-29 14:26:36.435 14968 14968 W lowpool[2]: type=1400 audit(0.0:13608): avc:  denied  { read } for  name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=573 scontext=u:r:gmscore_app:s0:c522,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0
+12-29 14:26:36.435 14968 14968 W lowpool[2]: type=1400 audit(0.0:13609): avc:  denied  { read } for  name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=206 scontext=u:r:gmscore_app:s0:c522,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0
+12-29 14:26:36.657 19214 19214 E [VipSchedProxy:]: Vip Success open /proc/vip/ioctl
+12-29 14:26:37.070 19258 19258 E [VipSchedProxy:]: Vip Success open /proc/vip/ioctl
+12-29 14:26:37.433 19286 19286 E [VipSchedProxy:]: Vip Success open /proc/vip/ioctl
+12-29 14:26:37.608 19306 19306 E [VipSchedProxy:]: Vip Success open /proc/vip/ioctl
+12-29 14:26:38.079 19392 19392 E [VipSchedProxy:]: Vip Success open /proc/vip/ioctl
+12-29 14:26:38.363 19435 19435 E [VipSchedProxy:]: Vip Success open /proc/vip/ioctl
+12-29 14:26:38.551 14968 14968 W binder:14968_5: type=1400 audit(0.0:13610): avc:  denied  { read } for  name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=573 scontext=u:r:gmscore_app:s0:c522,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0
+12-29 14:26:38.555 14968 14968 W binder:14968_5: type=1400 audit(0.0:13611): avc:  denied  { read } for  name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=206 scontext=u:r:gmscore_app:s0:c522,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0
+12-29 14:26:38.604 19469 19469 E [VipSchedProxy:]: Vip Success open /proc/vip/ioctl
+12-29 14:26:38.715 14968 14968 W lowpool[2]: type=1400 audit(0.0:13612): avc:  denied  { read } for  name="block" dev="sysfs" ino=40400 scontext=u:r:gmscore_app:s0:c522,c768 tcontext=u:object_r:sysfs_block:s0 tclass=dir permissive=0
+12-29 14:26:38.875 19495 19495 E [VipSchedProxy:]: Vip Success open /proc/vip/ioctl
+12-29 14:26:39.379 10667 10714 W Process : Unable to open /proc/19392/status
+12-29 14:26:39.412 10667 10714 W Process : Unable to open /proc/19286/status
+12-29 14:26:39.427 19562 19562 E [VipSchedProxy:]: Vip Success open /proc/vip/ioctl

@@ -1,0 +1,35 @@
+=== Fix 1 BinderFS pre-mount patch and checks (PC-only) ===
+scope=PC working tree only; no device push/apply; no hl up/retry7; no flash; no prebake rebuild/push; crashlogs untouched; watchdog flag remains 0
+
+patch:
+- runtime/inner.sh: mount private BinderFS at $ROOTFS/hl_binderfs before helper domain transition; verify mount, nodes/control, and binderfs root label before and after transition; after pivot verify /hl_binderfs and never mount from hl_launcher.
+- runtime/prepare.sh: remove obsolete $STAGE/hl_binderfs_mnt creation and host staging bind mount; keep rootfs /hl_binderfs directory checks.
+- runtime/switch.sh: unchanged.
+- runtime/selinux_rules.txt: unchanged (generator not edited).
+- patcher/tests/test_guest_selinux.py: add BinderfsPremountFlowTests (2 tests).
+
+source_sha256:
+426d0208ba5e9f0b4a5d22d0a5a3350f652985e69b75fe8afc9b2afa342344f5  runtime/inner.sh
+a962b9b87f5ea17f486d3b6fda90c970626f61b184f813a438cdddfc5ca60afb  runtime/prepare.sh
+28889537af2c0f2d72018f455cf967c0d2d912cea6bc28a7452c1d218ae027ab  runtime/switch.sh
+f21216e87c6b2de028d3d232eaa5c8c7ad36b3bf28d6101882d9089d5d2ab5ff  runtime/selinux_rules.txt
+aab60c4c6d8cca3b205cac5aa8a2e30389ad29dbe805d5924abfce88336f8eb1  patcher/tests/test_guest_selinux.py
+
+syntax:
+sh -n runtime/inner.sh = OK
+sh -n runtime/prepare.sh = OK
+sh -n runtime/switch.sh = OK
+
+tests:
+command=python3 -m unittest discover -s patcher/tests -v
+result=Ran 65 tests in 11.336s, OK
+new_tests:
+- BinderfsPremountFlowTests.test_inner_mounts_before_transition_and_verifies_after_pivot = ok
+- BinderfsPremountFlowTests.test_prepare_drops_obsolete_binderfs_staging_bind = ok
+test_log=evidence/prelaunch/2026-12-29/binderfs_fix1_test_suite.log.txt
+test_log_sha256=0b651e7b3210b211d82239d21ed18125619dda3affc32c488772d577fc13a3ee
+
+manifest:
+entries_before_append=260
+sha256_lines_1_260_before_append=c67ffe7bcea11ed5d88369993d2ba08f253d4702a5f5a096e795cf652a0019d8
+append_only_past_line_260=yes

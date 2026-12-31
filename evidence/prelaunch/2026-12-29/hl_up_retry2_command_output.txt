@@ -1,0 +1,5 @@
+start_utc=2026-12-29T12:25:04Z
+command=adb shell 'HL_WATCHDOG_EXCEPTION_APPROVED=1 /system/bin/sh /data/local/tmp/honorlineage/runtime/hl up'
+hl: switching to LineageOS 22.2 in background (~25-35s). Log: /data/local/tmp/honorlineage/hl_switch.log
+HL_UP_CMD_RC=0
+end_utc=2026-12-29T12:25:04Z

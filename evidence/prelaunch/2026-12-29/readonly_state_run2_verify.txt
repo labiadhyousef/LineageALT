@@ -1,0 +1,30 @@
+=== read-only state and Run 2 stats verification ===
+utc=2026-12-29T14:33:26Z
+device=[REDACTED_DEVICE_SERIAL]
+boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6
+selinux=Enforcing
+vbstate=green
+flash_locked=1
+device_flag=HL_WATCHDOG_EXCEPTION_APPROVED=0
+device_switch_sha=28889537af2c0f2d72018f455cf967c0d2d912cea6bc28a7452c1d218ae027ab
+device_config_sha=51675c6d5c48b3a4903578bddb7d9a83555015ae2c2b5b0dd2459c1b27163726
+device_switch_line61=  local leftovers=0 p
+device_switch_line64=    "$BB" umount -l "$p" 2>/dev/null || "$BB" umount "$p" 2>/dev/null || true
+mounts=0
+loops=0
+lock=none
+session_active=none
+watchdog_active=none
+run1_sha=2e71e7d8d6f41258e3653cbe5da484dfe61a45ba10adb452cb558c1d0a817c7e
+run2_sha=31dd44196678fa2f1bcdce82f608bc99a47c634d3d274f3fa805798305948c57
+run1_died=59 run1_kill=177
+run2_died=60 run2_kill=178
+crash_dmesg_sha=50b5411a8d1276ce5f6af414defd7fe5f64af9ebde7d4b9df26649ebd2afdaef
+crash_logcat_sha=eba2283379cd4a78462641f49be8fc1aa80d5ed63ec270bd8bbec4775c9f5980
+pc_flag_config=HL_WATCHDOG_EXCEPTION_APPROVED=0
+pc_flag_example=HL_WATCHDOG_EXCEPTION_APPROVED=0
+pc_switch_sha=28889537af2c0f2d72018f455cf967c0d2d912cea6bc28a7452c1d218ae027ab
+pc_switch_line61=  local leftovers=0 p
+pc_switch_line64=    "$BB" umount -l "$p" 2>/dev/null || "$BB" umount "$p" 2>/dev/null || true
+pc_config_sha=51675c6d5c48b3a4903578bddb7d9a83555015ae2c2b5b0dd2459c1b27163726
+note=switch.sh fix currently at line 64 on both PC/device; line 61 is local leftovers; hashes match

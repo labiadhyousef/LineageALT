@@ -1,0 +1,24 @@
+--- /tmp/selinux_rules.before.txt	2026-12-29 09:58:46.634361242 +0100
++++ LineageALT/runtime/selinux_rules.txt	2026-12-29 09:59:38.341146456 +0100
+@@ -115,6 +115,7 @@
+ allow hl_launcher hl_launcher file { write }
+ allow hl_launcher hl_launcher process { getcap setcap }
+ allow hl_launcher hl_launcher capability { setpcap }
++allow hl_launcher hl_launcher capability { sys_admin chown dac_override fowner sys_nice }
+ 
+ allow hl_launcher hl_zygote process { dyntransition }
+ allow hl_launcher hl_servicemanager process { dyntransition }
+@@ -198,6 +199,7 @@
+ allow hl_zygote hl_launcher fd { use }
+ allow hl_zygote hl_launcher fifo_file { write }
+ 
++allow hl_zygote hl_zygote capability { chown dac_override dac_read_search fowner setgid setuid }
+ allow hl_zygote hl_sys_srv_start process { dyntransition }
+ allow hl_zygote hl_sys_srv process { dyntransition }
+ allow hl_zygote hl_app process { dyntransition }
+@@ -2679,4 +2681,5 @@
+ 
+ 
+ 
++
+ 

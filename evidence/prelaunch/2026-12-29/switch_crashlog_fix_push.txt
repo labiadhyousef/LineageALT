@@ -1,0 +1,27 @@
+=== switch.sh push before retry4 ===
+date_utc=2026-12-29T13:19:12Z
+--- local hash ---
+44f04f613a07f7f74c609d1676878929bc59dd272e3228b632bf81de09880d3b  runtime/switch.sh
+--- device hashes before ---
+ac93479efa50a3cb1dd26a065e4403c23f1d06bec1da4e32aed1198251c6deb0  /data/local/tmp/honorlineage/runtime/switch.sh
+1588d1acc0f64d0725627741ac0702b83531f6bf9907033bb16e7b6f29da8d4b  /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+d9dc10079f78ced74263e00cb311c8577e6af98c955ab1263122a906ab90a7a9  /data/local/tmp/honorlineage/runtime/return.sh
+50b5411a8d1276ce5f6af414defd7fe5f64af9ebde7d4b9df26649ebd2afdaef  /data/local/tmp/honorlineage/crash_dmesg.log
+eba2283379cd4a78462641f49be8fc1aa80d5ed63ec270bd8bbec4775c9f5980  /data/local/tmp/honorlineage/crash_logcat_tail.log
+51675c6d5c48b3a4903578bddb7d9a83555015ae2c2b5b0dd2459c1b27163726  /data/local/tmp/honorlineage/config.env
+--- adb push switch.sh ---
+runtime/switch.sh: 1 file pushed, 0 skipped. 189.3 MB/s (39234 bytes in 0.000s)
+push_rc=0
+--- device hashes after ---
+44f04f613a07f7f74c609d1676878929bc59dd272e3228b632bf81de09880d3b  /data/local/tmp/honorlineage/runtime/switch.sh
+1588d1acc0f64d0725627741ac0702b83531f6bf9907033bb16e7b6f29da8d4b  /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+d9dc10079f78ced74263e00cb311c8577e6af98c955ab1263122a906ab90a7a9  /data/local/tmp/honorlineage/runtime/return.sh
+50b5411a8d1276ce5f6af414defd7fe5f64af9ebde7d4b9df26649ebd2afdaef  /data/local/tmp/honorlineage/crash_dmesg.log
+eba2283379cd4a78462641f49be8fc1aa80d5ed63ec270bd8bbec4775c9f5980  /data/local/tmp/honorlineage/crash_logcat_tail.log
+51675c6d5c48b3a4903578bddb7d9a83555015ae2c2b5b0dd2459c1b27163726  /data/local/tmp/honorlineage/config.env
+-rw-rw-rw- 1 root root  9046 2026-12-29 13:56 /data/local/tmp/honorlineage/crash_dmesg.log
+-rw-rw-rw- 1 root root 30170 2026-12-29 13:56 /data/local/tmp/honorlineage/crash_logcat_tail.log
+-rw-r--r-- 1 root root 39234 2026-12-29 14:18 /data/local/tmp/honorlineage/runtime/switch.sh
+1531:allow hl_launcher postinstall_mnt_dir dir { getattr mounton open read search }
+1537:allow hl_launcher rootfs dir { search getattr mounton }
+36:HL_WATCHDOG_EXCEPTION_APPROVED=0

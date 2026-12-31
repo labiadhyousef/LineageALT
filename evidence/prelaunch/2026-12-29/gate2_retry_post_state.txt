@@ -1,0 +1,123 @@
+=== post-retry state ===
+boot_id=e65192a3-ddf7-4141-8bea-f719f27d77de
+selinux=Enforcing
+vbstate=green
+init.svc.zygote=running
+init.svc.zygote_secondary=running
+pidof_system_server=2379
+--- staging mounts/loops ---
+0
+NO_HL_LOOPS
+--- crashlogs ---
+c5655fb30756da4ef98edef054ab05e90804d591f7c2bcba15450fd52b8903cb  /data/local/tmp/honorlineage/crash_dmesg.log
+9dab44596943e80bf11ec2a5448504d0e3c67bd21efb66272084b209c59212b9  /data/local/tmp/honorlineage/crash_logcat_tail.log
+--- defaults ---
+36:HL_WATCHDOG_EXCEPTION_APPROVED=0
+=== post-retry dmesg AVCs (last 400 lines) ===
+[ 3634.676961] SELinux: avc:  denied  { find } for pid=2379 uid=1000 name=vendor.honor.hardware.hyperhold.IPersistingData/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 3634.691611] SELinux: avc:  denied  { find } for pid=2379 uid=1000 name=vendor.honor.hardware.hyperhold.IPersistingData/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+=== post-retry dmesg audit_lost lines ===
+[ 3547.290443] audit: audit_lost=4714 audit_rate_limit=5 audit_backlog_limit=64
+[ 3600.264779] audit: audit_lost=4725 audit_rate_limit=5 audit_backlog_limit=64
+=== post-retry logcat AVCs ===
+=== post-retry dmesg tail ===
+[ 3682.470648] KernelSU: hook_manager: unmark 31093 exec /system/bin/extra_free_kbytes.sh
+[ 3682.510466] init 7: Service 'exec 99 (/system/bin/extra_free_kbytes.sh 65536)' (pid 31093) exited with status 0 waiting took 0.043000 seconds
+[ 3682.510577] init 7: Sending signal 9 to service 'exec 99 (/system/bin/extra_free_kbytes.sh 65536)' (pid 31093) process group...
+[ 3682.511446] libprocessgroup 7: Removed cgroup /sys/fs/cgroup/uid_0/pid_31093
+[ 3682.816117] init 7: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3683.072581] [drm:panel_mipi_error_check [msm_drm]] [LCD /I]: not support mipi error check
+[ 3683.086536] [drm:dsi_display_validate_status [msm_drm]] [msm-dsi-info]: read_val[0]:0x9c, expect_val[0]:0x9c
+[ 3683.817942] init 7: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3683.840495] [I/adsp_battery] bat_update,e=1 cap=10000 t=220 fc=5009 v=4418000 c=-213 rm=4967 h=1 cl=5 l=10000 soh=100
+[ 3683.859678] healthd: battery l=100 v=4418 t=22.0 h=2 st=2 c=213 fc=5180000 cc=483 chg=a
+[ 3683.866870] HealthLoop: boot time =3754, time = 154
+[ 3683.866921] HealthLoop: charge done status:1, interval_sleep = 446, charge done sleep!!!!!
+[ 3683.873193] healthd: battery l=100 v=4418 t=22.0 h=2 st=2 c=213 fc=5180000 cc=483 chg=a
+[ 3683.878969] HealthLoop: boot time =3754, time = 154
+[ 3683.879109] HealthLoop: charge done status:1, interval_sleep = 446, charge done sleep!!!!!
+[ 3684.054698] sd 0:0:0:0: [sda] Synchronizing SCSI cache
+[ 3684.315536] sysfs get chg type = 9
+[ 3684.316090] sysfs get chg type = 9
+[ 3684.607060] gh-watchdog hypervisor:qcom,gh-watchdog: Pet watchdog when [2026:12:29 12:19:26]
+[ 3684.607456] (virq:irq_count)- GICv3:IPI(1):8669804 GICv3:arch_timer(11):3902358 GICv3:ufshcd(141):1763224 GICv3:IPI(2):1435532 GICv3:IPI(6):1287718 ipcc:glink-native-adsp(287):504109 GICv3:ipcc_0(137):503786 GICv3:msm_drm(200):263174 GICv3:apps_rsc(132):254562 GICv3:msm-vidc(201):213100 
+[ 3684.607548] (cpu:irq_count)- 0:3348270 1:3279155 2:3625172 3:4041262 4:1031491 5:1020048 6:1503919 7:1404046 
+[ 3684.607594] (ipi:irq_count)- 0:8669804 1:1435532 2:0 3:0 4:0 5:1287718 6:0 
+[ 3684.819319] init 7: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3685.821148] init 7: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3686.824102] init 7: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3687.410557] init 7: processing action (sys.sysctl.extra_free_kbytes=*) from (/system/etc/init/hw/init.rc:1359)
+[ 3687.412566] init 29: starting service 'exec 100 (/system/bin/extra_free_kbytes.sh 30526)'...
+[ 3687.424130] KernelSU: hook_manager: unmark 31099 exec /system/bin/extra_free_kbytes.sh
+[ 3687.424456] init 29: ... started service 'exec 100 (/system/bin/extra_free_kbytes.sh 30526)' has pid 31099
+[ 3687.424620] init 29: SVC_EXEC service 'exec 100 (/system/bin/extra_free_kbytes.sh 30526)' pid 31099 (uid 0 gid 0+0 context default) started; waiting...
+[ 3687.461460] init 29: Service 'exec 100 (/system/bin/extra_free_kbytes.sh 30526)' (pid 31099) exited with status 0 waiting took 0.041000 seconds
+[ 3687.461597] init 29: Sending signal 9 to service 'exec 100 (/system/bin/extra_free_kbytes.sh 30526)' (pid 31099) process group...
+[ 3687.462188] libprocessgroup 29: Removed cgroup /sys/fs/cgroup/uid_0/pid_31099
+[ 3687.825192] init 29: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3688.192457] [drm:panel_mipi_error_check [msm_drm]] [LCD /I]: not support mipi error check
+[ 3688.200455] [drm:dsi_display_validate_status [msm_drm]] [msm-dsi-info]: read_val[0]:0x9c, expect_val[0]:0x9c
+[ 3688.827111] init 29: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3689.259947] hangdetect userpet kicked from system_server
+[ 3689.339357] sysfs get chg type = 9
+[ 3689.339981] sysfs get chg type = 9
+[ 3689.829255] init 29: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3690.751197] sd 0:0:0:0: [sda] Synchronizing SCSI cache
+[ 3690.832345] init 22: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3691.593939] InitWatchdog: init_watchdog is kicked
+[ 3691.833656] init 22: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3692.835808] init 22: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3693.311410] [drm:panel_mipi_error_check [msm_drm]] [LCD /I]: not support mipi error check
+[ 3693.334386] [drm:dsi_display_validate_status [msm_drm]] [msm-dsi-info]: read_val[0]:0x9c, expect_val[0]:0x9c
+[ 3693.389606] KernelSU: handle_setresuid from 0 to 1000
+[ 3693.389728] [hw_procnetstat] hook_datastat: iface:wlan0, unable to find socket, set as default_sk. Packet Information: ipv6, in, pf:10, protocol:17, sport:443, dport:48186 ip: saddr is: 2a03:2880:f33c:0120:face:b00c:0000:0167, daddr is: 2c0f:4280:3000:2110:b107:cd25:49de:9b7
+[ 3693.430418] KernelSU: handle_setresuid from 0 to 10127
+[ 3693.448392] KernelSU: handle_setresuid from 0 to 1010127
+[ 3693.569245] [hw_procnetstat] hook_datastat: iface:wlan0, unable to find socket, set as default_sk. Packet Information: ipv6, in, pf:10, protocol:17, sport:443, dport:48358 ip: saddr is: 2a03:2880:f33c:0120:face:b00c:0000:0167, daddr is: 2c0f:4280:3000:2110:b107:cd25:49de:9b7
+[ 3693.569437] [hw_procnetstat] hook_datastat: iface:wlan0, unable to find socket, set as default_sk. Packet Information: ipv6, in, pf:10, protocol:17, sport:443, dport:48358 ip: saddr is: 2a03:2880:f33c:0120:face:b00c:0000:0167, daddr is: 2c0f:4280:3000:2110:b107:cd25:49de:9b7
+[ 3693.569759] [hw_procnetstat] hook_datastat: iface:wlan0, unable to find socket, set as default_sk. Packet Information: ipv6, in, pf:10, protocol:17, sport:443, dport:48358 ip: saddr is: 2a03:2880:f33c:0120:face:b00c:0000:0167, daddr is: 2c0f:4280:3000:2110:b107:cd25:49de:9b7
+[ 3693.569897] [hw_procnetstat] hook_datastat: iface:wlan0, unable to find socket, set as default_sk. Packet Information: ipv6, in, pf:10, protocol:17, sport:443, dport:48358 ip: saddr is: 2a03:2880:f33c:0120:face:b00c:0000:0167, daddr is: 2c0f:4280:3000:2110:b107:cd25:49de:9b7
+[ 3693.569961] [hw_procnetstat] hook_datastat: iface:wlan0, unable to find socket, set as default_sk. Packet Information: ipv6, in, pf:10, protocol:17, sport:443, dport:48358 ip: saddr is: 2a03:2880:f33c:0120:face:b00c:0000:0167, daddr is: 2c0f:4280:3000:2110:b107:cd25:49de:9b7
+[ 3693.624742] [hw_procnetstat] hook_datastat: iface:wlan0, unable to find socket, set as default_sk. Packet Information: ipv6, in, pf:10, protocol:17, sport:443, dport:48358 ip: saddr is: 2a03:2880:f33c:0120:face:b00c:0000:0167, daddr is: 2c0f:4280:3000:2110:b107:cd25:49de:9b7
+[ 3693.624972] [hw_procnetstat] hook_datastat: iface:wlan0, unable to find socket, set as default_sk. Packet Information: ipv6, in, pf:10, protocol:17, sport:443, dport:48358 ip: saddr is: 2a03:2880:f33c:0120:face:b00c:0000:0167, daddr is: 2c0f:4280:3000:2110:b107:cd25:49de:9b7
+[ 3693.625108] [hw_procnetstat] hook_datastat: iface:wlan0, unable to find socket, set as default_sk. Packet Information: ipv6, in, pf:10, protocol:17, sport:443, dport:48358 ip: saddr is: 2a03:2880:f33c:0120:face:b00c:0000:0167, daddr is: 2c0f:4280:3000:2110:b107:cd25:49de:9b7
+[ 3693.631720] [hw_procnetstat] hook_datastat: iface:wlan0, unable to find socket, set as default_sk. Packet Information: ipv6, in, pf:10, protocol:17, sport:443, dport:48358 ip: saddr is: 2a03:2880:f33c:0120:face:b00c:0000:0167, daddr is: 2c0f:4280:3000:2110:b107:cd25:49de:9b7
+[ 3693.772555] KernelSU: handle_setresuid from 0 to 10051
+[ 3693.837398] init 22: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3694.078912] gh-watchdog hypervisor:qcom,gh-watchdog: Pet watchdog when [2026:12:29 12:19:35]
+[ 3694.079695] (virq:irq_count)- GICv3:IPI(1):8690661 GICv3:arch_timer(11):3911324 GICv3:ufshcd(141):1768076 GICv3:IPI(2):1437948 GICv3:IPI(6):1289666 ipcc:glink-native-adsp(287):505235 GICv3:ipcc_0(137):504912 GICv3:msm_drm(200):264310 GICv3:apps_rsc(132):255027 GICv3:msm-vidc(201):213100 
+[ 3694.079745] (cpu:irq_count)- 0:3356666 1:3292164 2:3634576 3:4048529 4:1032533 5:1021032 6:1505382 7:1406023 
+[ 3694.079761] (ipi:irq_count)- 0:8690661 1:1437948 2:0 3:0 4:0 5:1289666 6:0 
+[ 3694.080376] [I/adsp_battery] bat_update,e=1 cap=10000 t=220 fc=5009 v=4418000 c=-209 rm=4967 h=1 cl=5 l=10000 soh=100
+[ 3694.126876] healthd: battery l=100 v=4418 t=22.0 h=2 st=2 c=209 fc=5180000 cc=483 chg=a
+[ 3694.140943] HealthLoop: boot time =3764, time = 164
+[ 3694.140967] HealthLoop: charge done status:1, interval_sleep = 436, charge done sleep!!!!!
+[ 3694.150203] healthd: battery l=100 v=4419 t=22.0 h=2 st=2 c=216 fc=5180000 cc=483 chg=a
+[ 3694.159608] HealthLoop: boot time =3764, time = 164
+[ 3694.159747] HealthLoop: charge done status:1, interval_sleep = 436, charge done sleep!!!!!
+[ 3694.181666] QSEECOM: qseecom_reentrancy_send_resp: lstnr 28672 send resp, wakeup
+[ 3694.185167] QSEECOM: qseecom_reentrancy_send_resp: lstnr 28672 send resp, wakeup
+[ 3694.198291] scan_dbse_worker_rs flags = 1
+[ 3694.359499] sysfs get chg type = 9
+[ 3694.359906] sysfs get chg type = 9
+[ 3694.589038] KernelSU: handle_setresuid from 0 to 10138
+[ 3694.592533] cpuload_freeze: cpuset highload:bg_loag:93,fg_load:76
+[ 3694.717069] binder_cleanup_transaction: 54 callbacks suppressed
+[ 3694.717077] binder: undelivered transaction 2408950, process died.
+[ 3694.717099] binder: undelivered transaction 2409194, process died.
+[ 3694.717914] binder: undelivered transaction 2408752, process died.
+[ 3694.838155] init 22: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3695.614998] hungtask: honor_hungtask detect is running
+[ 3695.615036] hungtask: whitetmplist[0].name init
+[ 3695.615053] hungtask: whitelist[0]-init-1
+[ 3695.615065] hungtask: whitetmplist[1].name system_server
+[ 3695.616179] hungtask: whitelist[1]-system_server-2379
+[ 3695.616191] hungtask: whitetmplist[2].name surfaceflinger
+[ 3695.616834] hungtask: whitelist[2]-surfaceflinger-1714
+[ 3695.617900] maple_zygote64-1440, system_server-2379
+[ 3695.617923] watchdog pid-2509
+[ 3695.841930] init 22: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3696.843520] init 22: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3697.844075] init 22: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3698.288331] logd: logdr: UID=0 GID=0 PID=31313 n tail=500 logMask=99 pid=0 start=0ns deadline=0ns
+[ 3698.431940] [drm:panel_mipi_error_check [msm_drm]] [LCD /I]: not support mipi error check

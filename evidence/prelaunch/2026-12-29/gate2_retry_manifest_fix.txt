@@ -1,0 +1,38 @@
+=== local manifest before push ===
+d4294b747f97d0c128539f85d6f9d789c85acb4f04fbbca15a424441cd7ddfdc  out/manifest.sha256
+6:1094af6780d6024fba73948b61194fa863e6309ea2451e44f61d4c64912c91d5  hl_wd
+=== push manifest ===
+out/manifest.sha256: 1 file pushed, 0 skipped. 23.3 MB/s (2244 bytes in 0.000s)
+=== local/device hashes after push ===
+d4294b747f97d0c128539f85d6f9d789c85acb4f04fbbca15a424441cd7ddfdc  out/manifest.sha256
+1094af6780d6024fba73948b61194fa863e6309ea2451e44f61d4c64912c91d5  out/hl_wd
+d4294b747f97d0c128539f85d6f9d789c85acb4f04fbbca15a424441cd7ddfdc  /data/local/tmp/honorlineage/out/manifest.sha256
+1094af6780d6024fba73948b61194fa863e6309ea2451e44f61d4c64912c91d5  /data/local/tmp/honorlineage/out/hl_wd
+6:1094af6780d6024fba73948b61194fa863e6309ea2451e44f61d4c64912c91d5  hl_wd
+=== verify device manifest self-check ===
+framework_patched.jar: OK
+hl_guest_enter: OK
+hl_guest_heartbeat: OK
+hl_loop_fix: OK
+hl_rt_kick: OK
+hl_wd: OK
+host_installd_honor.txt: OK
+installd_patched: OK
+libandroid_runtime_patched.so: OK
+libcamera_client_patched.so: OK
+libstagefright_patched.so: OK
+plat_hwservice_contexts_patched: OK
+plat_seapp_contexts_patched: OK
+plat_service_contexts_patched: OK
+product_hwservice_contexts_patched: OK
+product_seapp_contexts_patched: OK
+product_service_contexts_patched: OK
+service.incremental_patched.so: OK
+services_patched.jar: OK
+susfs_ctl: OK
+system_ext_hwservice_contexts_patched: OK
+system_ext_seapp_contexts_patched: OK
+system_ext_service_contexts_patched: OK
+vold_patched: OK
+zygote_exec: OK
+MANIFEST_CHECK_RC=0

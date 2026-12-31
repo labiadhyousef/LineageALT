@@ -1,0 +1,8 @@
+-rwxr-xr-x 1 root root u:object_r:hl_guest_enter_exec:s0  895360 2026-12-29 10:05 /dev/hl_selinux_check/hl_guest_enter
+VERIFY_RC=0
+/system/bin/sh: /system/bin/cat: inaccessible or not found
+INNER_DOMAIN_RC=127
+/system/bin/sh: /system/bin/cat: inaccessible or not found
+SH_DOMAIN_RC=127
+/system/bin/sh: /system/bin/service: Permission denied
+SH_VOLD_CHECK_RC=126

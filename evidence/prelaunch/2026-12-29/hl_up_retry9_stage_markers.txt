@@ -1,0 +1,19 @@
+=== hl_up retry9 stage markers ===
+Launch command UTC: 2026-12-29T18:21:04Z (19:21:04 CET local).
+Timestamps below are device local (CET = UTC+1).
+
+19:21:11 local  SELinux policy preflight passed; prepare.sh started
+19:21:40 local  prepare.sh complete (loops 42/43/44)
+19:21:45 local  Stopping host framework
+19:21:49 local  Snapshotting quiescent host credential state
+19:21:51 local  Launching guest container; policy applied; transition verified; guest launched
+19:21:51 local  inner: Mounting private BinderFS before domain transition...
+19:21:51 local  inner: Pivoting root
+19:21:51 local  inner: BinderFS/binder/socket checks passed; mkdir warnings printed
+19:21:52 local  inner: Starting guest heartbeat...
+19:21:53 local  inner: FATAL hl_guest_heartbeat missing; refusing guest boot (rc=1)
+19:21:53 local  failsafe captured crash_dmesg_20261229-192153.log / crash_logcat_tail_20261229-192153.log
+19:21:56 local  failsafe auto-return started
+19:21:56 local  return started
+19:22:04 local  return Gate A passed; restarting MagicOS framework
+19:22:38 local  MagicOS 10 system_server restored in-place (pid=8361)

@@ -1,0 +1,132 @@
+# Retry17 PC-only SELinux generator/policy check (read-only device; no push; no hl up)
+date_utc=2026-12-30T11:17:18Z
+config_flag_config_env=36:HL_WATCHDOG_EXCEPTION_APPROVED=0
+config_flag_config_env_example=36:HL_WATCHDOG_EXCEPTION_APPROVED=0
+---SHA256---
+b4d99053eee341d34f5e828e688e2a1d4bbb9deb3c401c6ec0a259e3b6b96be9  scripts/gen_guest_selinux.py
+3abfdc7ad87a3a6251584d9b77acda2dfc6ed8d25f7c5c46fef975d7e4c5b85c  runtime/selinux_rules.txt
+370f9a76bc629b589b7fc2f7a388e4a7bed0d71e351be1ede624c4a51878a54f  patcher/tests/test_guest_selinux.py
+e4319c0a22984ceff59f8bf19c86a0917f1ae1d65e41737b44fd35df8579467a  local_sha256.txt
+---GEN CHECK---
+OK: 2658 lines, 20 domains, all enforced (host policy checked)
+---UNIT TESTS---
+test_negative_executable_call_after_annotation_is_still_flagged (test_a15_framework_fixes.AnnotationScanTest.test_negative_executable_call_after_annotation_is_still_flagged) ... ok
+test_positive_annotations_are_not_executable_violations (test_a15_framework_fixes.AnnotationScanTest.test_positive_annotations_are_not_executable_violations) ... ok
+test_negative_missing_or_mismatched_files_fail_closed (test_a15_framework_fixes.FrameworkGuardTest.test_negative_missing_or_mismatched_files_fail_closed) ... ok
+test_negative_verifier_rejects_unguarded_tree (test_a15_framework_fixes.FrameworkGuardTest.test_negative_verifier_rejects_unguarded_tree) ... ok
+test_positive_helpers_insert_entry_guards (test_a15_framework_fixes.FrameworkGuardTest.test_positive_helpers_insert_entry_guards) ... ok
+test_positive_verifier_passes_guarded_tree (test_a15_framework_fixes.FrameworkGuardTest.test_positive_verifier_passes_guarded_tree) ... ok
+test_negative_multiple_matches_fails_closed (test_a15_framework_fixes.InitAppsHelperFixTest.test_negative_multiple_matches_fails_closed) ... ok
+test_negative_zero_matches_fails_closed (test_a15_framework_fixes.InitAppsHelperFixTest.test_negative_zero_matches_fails_closed) ... ok
+test_positive_preserves_private_and_is_idempotent (test_a15_framework_fixes.InitAppsHelperFixTest.test_positive_preserves_private_and_is_idempotent) ... ok
+test_positive_preserves_public (test_a15_framework_fixes.InitAppsHelperFixTest.test_positive_preserves_public) ... ok
+test_inner_checks_and_logs_each_private_binder_node_label_before_bind (test_guest_selinux.BinderfsPremountFlowTests.test_inner_checks_and_logs_each_private_binder_node_label_before_bind) ... ok
+test_inner_mounts_before_transition_and_verifies_after_pivot (test_guest_selinux.BinderfsPremountFlowTests.test_inner_mounts_before_transition_and_verifies_after_pivot) ... ok
+test_prepare_drops_obsolete_binderfs_staging_bind (test_guest_selinux.BinderfsPremountFlowTests.test_prepare_drops_obsolete_binderfs_staging_bind) ... ok
+test_symlinked_dev_binder_bind_check_is_symlink_aware_and_fail_closed (test_guest_selinux.BinderfsPremountFlowTests.test_symlinked_dev_binder_bind_check_is_symlink_aware_and_fail_closed) ... ok
+test_capability_allowlists_are_minimal (test_guest_selinux.GuestPolicyGeneratorTests.test_capability_allowlists_are_minimal) ... ok
+test_fork_and_toolbox_exec_rules_are_narrow (test_guest_selinux.GuestPolicyGeneratorTests.test_fork_and_toolbox_exec_rules_are_narrow) ... ok
+test_generated_section_is_in_sync_with_rules_file (test_guest_selinux.GuestPolicyGeneratorTests.test_generated_section_is_in_sync_with_rules_file) ... ok
+test_generated_section_is_valid_and_has_no_unknown_types (test_guest_selinux.GuestPolicyGeneratorTests.test_generated_section_is_valid_and_has_no_unknown_types) ... ok
+test_heartbeat_write_rule_present (test_guest_selinux.GuestPolicyGeneratorTests.test_heartbeat_write_rule_present) ... ok
+test_launcher_binder_bind_mounton_rules_present_and_narrow (test_guest_selinux.GuestPolicyGeneratorTests.test_launcher_binder_bind_mounton_rules_present_and_narrow) ... ok
+test_launcher_binderfs_rules_present_and_narrow (test_guest_selinux.GuestPolicyGeneratorTests.test_launcher_binderfs_rules_present_and_narrow) ... ok
+test_launcher_guest_enter_exec_has_execute_no_trans_and_narrow (test_guest_selinux.GuestPolicyGeneratorTests.test_launcher_guest_enter_exec_has_execute_no_trans_and_narrow) ... ok
+test_launcher_heartbeat_exec_access_rule_present_and_narrow (test_guest_selinux.GuestPolicyGeneratorTests.test_launcher_heartbeat_exec_access_rule_present_and_narrow) ... ok
+test_launcher_setcurrent_matches_dyntransition_targets (test_guest_selinux.GuestPolicyGeneratorTests.test_launcher_setcurrent_matches_dyntransition_targets) ... ok
+test_launcher_socket_device_mounton_rule_present_and_narrow (test_guest_selinux.GuestPolicyGeneratorTests.test_launcher_socket_device_mounton_rule_present_and_narrow) ... ok
+test_no_host_control_or_storage_access (test_guest_selinux.GuestPolicyGeneratorTests.test_no_host_control_or_storage_access) ... ok
+test_postinstall_pivot_rule_present_and_narrow (test_guest_selinux.GuestPolicyGeneratorTests.test_postinstall_pivot_rule_present_and_narrow) ... ok
+test_proc_mounton_rule_present_and_narrow (test_guest_selinux.GuestPolicyGeneratorTests.test_proc_mounton_rule_present_and_narrow) ... ok
+test_rootfs_mounton_rule_present_and_narrow (test_guest_selinux.GuestPolicyGeneratorTests.test_rootfs_mounton_rule_present_and_narrow) ... ok
+test_self_pipe_fifo_rules_are_narrow (test_guest_selinux.GuestPolicyGeneratorTests.test_self_pipe_fifo_rules_are_narrow) ... ok
+test_service_manager_startup_rules_present_and_narrow (test_guest_selinux.GuestPolicyGeneratorTests.test_service_manager_startup_rules_present_and_narrow) ... ok
+test_transition_and_service_types_are_correct (test_guest_selinux.GuestPolicyGeneratorTests.test_transition_and_service_types_are_correct) ... ok
+test_validator_rejects_unknown_class_as_type_and_forbidden_target (test_guest_selinux.GuestPolicyGeneratorTests.test_validator_rejects_unknown_class_as_type_and_forbidden_target) ... ok
+test_validator_syntax_constraints (test_guest_selinux.GuestPolicyGeneratorTests.test_validator_syntax_constraints) ... ok
+test_rejects_missing_or_duplicate_string (test_guest_selinux.LibandroidRuntimePatchTests.test_rejects_missing_or_duplicate_string) ... ok
+test_rejects_unterminated_string (test_guest_selinux.LibandroidRuntimePatchTests.test_rejects_unterminated_string) ... ok
+test_replaces_unique_nul_terminated_domain_in_place (test_guest_selinux.LibandroidRuntimePatchTests.test_replaces_unique_nul_terminated_domain_in_place) ... ok
+test_maps_system_server_isolated_and_apps (test_guest_selinux.SeappContextTests.test_maps_system_server_isolated_and_apps) ... ok
+test_preserves_comments_and_blank_lines (test_guest_selinux.SeappContextTests.test_preserves_comments_and_blank_lines) ... ok
+test_rejects_missing_or_duplicate_domain (test_guest_selinux.SeappContextTests.test_rejects_missing_or_duplicate_domain) ... ok
+test_empty_input_stays_empty (test_guest_selinux.ServiceContextTests.test_empty_input_stays_empty) ... ok
+test_hwservice_target_context (test_guest_selinux.ServiceContextTests.test_hwservice_target_context) ... ok
+test_rejects_malformed_entry (test_guest_selinux.ServiceContextTests.test_rejects_malformed_entry) ... ok
+test_rewrites_every_active_entry (test_guest_selinux.ServiceContextTests.test_rewrites_every_active_entry) ... ok
+test_build_script_builds_helper (test_hl_guest_enter.HlGuestEnterTest.test_build_script_builds_helper) ... ok
+test_target_program_mismatch_rejected (test_hl_guest_enter.HlGuestEnterTest.test_target_program_mismatch_rejected) ... ok
+test_unknown_target_and_usage_fail_closed (test_hl_guest_enter.HlGuestEnterTest.test_unknown_target_and_usage_fail_closed) ... ok
+test_verify_fails_closed_without_launcher_domain (test_hl_guest_enter.HlGuestEnterTest.test_verify_fails_closed_without_launcher_domain) ... ok
+test_absent_path_is_skipped_and_existing_file_is_rotated (test_runtime_rotation.RuntimeRotationTests.test_absent_path_is_skipped_and_existing_file_is_rotated) ... ok
+test_existing_directory_is_rotated_without_losing_contents (test_runtime_rotation.RuntimeRotationTests.test_existing_directory_is_rotated_without_losing_contents) ... ok
+test_generated_app_storage_helper_rotates_state_and_checks_lock_owner (test_runtime_rotation.RuntimeRotationTests.test_generated_app_storage_helper_rotates_state_and_checks_lock_owner) ... ok
+test_inner_uses_config_gates_and_fails_closed_on_uncertain_socket_or_lock (test_runtime_rotation.RuntimeRotationTests.test_inner_uses_config_gates_and_fails_closed_on_uncertain_socket_or_lock) ... ok
+test_mv_failure_returns_error_without_losing_source (test_runtime_rotation.RuntimeRotationTests.test_mv_failure_returns_error_without_losing_source) ... ok
+test_no_phone_delete_commands_remain_in_scoped_scripts (test_runtime_rotation.RuntimeRotationTests.test_no_phone_delete_commands_remain_in_scoped_scripts) ... ok
+test_prepare_can_quarantine_a_directory_outside_module_tree (test_runtime_rotation.RuntimeRotationTests.test_prepare_can_quarantine_a_directory_outside_module_tree) ... ok
+test_repeated_rotations_get_distinct_names (test_runtime_rotation.RuntimeRotationTests.test_repeated_rotations_get_distinct_names) ... ok
+test_suffix_collision_fails_without_moving_source (test_runtime_rotation.RuntimeRotationTests.test_suffix_collision_fails_without_moving_source) ... ok
+test_a15_already_patched_vold_is_idempotent (test_vold_patch.VoldPatchTest.test_a15_already_patched_vold_is_idempotent) ... ok
+test_a15_fails_if_vendor_marker_present (test_vold_patch.VoldPatchTest.test_a15_fails_if_vendor_marker_present) ... ok
+test_a15_fails_when_registration_missing_or_ambiguous (test_vold_patch.VoldPatchTest.test_a15_fails_when_registration_missing_or_ambiguous) ... ok
+test_a15_renames_vold_to_gvld_without_a16_patch (test_vold_patch.VoldPatchTest.test_a15_renames_vold_to_gvld_without_a16_patch) ... ok
+test_a16_applies_try_start_patch (test_vold_patch.VoldPatchTest.test_a16_applies_try_start_patch) ... ok
+test_a16_fails_when_pattern_missing_or_ambiguous (test_vold_patch.VoldPatchTest.test_a16_fails_when_pattern_missing_or_ambiguous) ... ok
+test_failed_validation_leaves_no_partial_output (test_vold_patch.VoldPatchTest.test_failed_validation_leaves_no_partial_output) ... ok
+test_repeated_patching_produces_identical_output (test_vold_patch.VoldPatchTest.test_repeated_patching_produces_identical_output) ... ok
+test_unknown_api_fails_closed (test_vold_patch.VoldPatchTest.test_unknown_api_fails_closed) ... ok
+test_failure_marker_refuses_restart (test_watchdog_lease.WatchdogLeaseTest.test_failure_marker_refuses_restart) ... ok
+test_feed_failure_recovers (test_watchdog_lease.WatchdogLeaseTest.test_feed_failure_recovers) ... ok
+test_feed_once_modes (test_watchdog_lease.WatchdogLeaseTest.test_feed_once_modes) ... ok
+test_feeds_and_clean_revoke (test_watchdog_lease.WatchdogLeaseTest.test_feeds_and_clean_revoke) ... ok
+test_heartbeat_helper_exits_when_parent_dies (test_watchdog_lease.WatchdogLeaseTest.test_heartbeat_helper_exits_when_parent_dies) ... ok
+test_missing_lease_refuses (test_watchdog_lease.WatchdogLeaseTest.test_missing_lease_refuses) ... ok
+test_new_code_has_no_forbidden_writes (test_watchdog_lease.WatchdogLeaseTest.test_new_code_has_no_forbidden_writes) ... ok
+test_recover_script_default_timeout_is_strictly_under_60s (test_watchdog_lease.WatchdogLeaseTest.test_recover_script_default_timeout_is_strictly_under_60s) ... ok
+test_recover_script_runs_return_with_timeout_then_reboots (test_watchdog_lease.WatchdogLeaseTest.test_recover_script_runs_return_with_timeout_then_reboots) ... ok
+test_recovery_timeout_kills_entire_process_group (test_watchdog_lease.WatchdogLeaseTest.test_recovery_timeout_kills_entire_process_group) ... ok
+test_rt_kick_source_and_build_hook (test_watchdog_lease.WatchdogLeaseTest.test_rt_kick_source_and_build_hook) ... ok
+test_stale_heartbeat_recovers_once (test_watchdog_lease.WatchdogLeaseTest.test_stale_heartbeat_recovers_once) ... ok
+test_start_deadline_without_heartbeat (test_watchdog_lease.WatchdogLeaseTest.test_start_deadline_without_heartbeat) ... ok
+test_switch_integration_requires_feed_command_and_lease (test_watchdog_lease.WatchdogLeaseTest.test_switch_integration_requires_feed_command_and_lease) ... ok
+Ran 80 tests in 11.178s
+OK
+---LOCAL SHA CHECK---
+runtime/switch.sh: OK
+runtime/selinux_rules.txt: OK
+config.env: OK
+config.env.example: OK
+runtime/hl: OK
+runtime/prepare.sh: OK
+runtime/inner.sh: OK
+runtime/return.sh: OK
+---MANIFEST PREFIX LINES 1-342---
+d4ae0297a4095f775722039017de8a59c67f14830ecc401d1fc2db487cc427e0  -
+---NEW RULES---
+117:allow hl_launcher selinuxfs file { getattr open read }
+322:allow hl_servicemanager selinuxfs dir { search getattr open read }
+323:allow hl_servicemanager selinuxfs file { getattr open read map }
+324:allow hl_servicemanager hl_servicemanager netlink_selinux_socket { create read write bind getattr }
+325:allow hl_servicemanager kernel security { compute_av }
+326:allow hl_hwservicemanager selinuxfs dir { search getattr open read }
+327:allow hl_hwservicemanager selinuxfs file { getattr open read map }
+328:allow hl_hwservicemanager hl_hwservicemanager netlink_selinux_socket { create read write bind getattr }
+329:allow hl_hwservicemanager kernel security { compute_av }
+330:allow hl_servicemanager service_contexts_file file { getattr open read map }
+331:allow hl_servicemanager vendor_service_contexts_file file { getattr open read map }
+332:allow hl_hwservicemanager hwservice_contexts_file file { getattr open read map }
+460:allow hl_servicemanager hl_servicemanager binder { set_context_mgr call transfer }
+481:allow hl_hwservicemanager hl_hwservicemanager binder { set_context_mgr call transfer }
+---SWITCH APPLY PATH---
+851-  [ -x "$KSU_BIN" ] || selinux_fail "ksud missing/not executable at policy apply"
+852-  [ -f "$RT/selinux_rules.txt" ] || selinux_fail "missing $RT/selinux_rules.txt at policy apply"
+853:  if ! "$KSU_BIN" sepolicy apply "$RT/selinux_rules.txt" >>"$LOG" 2>&1; then
+854:    selinux_fail "ksud sepolicy apply failed; refusing to launch unconfined guest"
+855-  fi
+856-  say "Applied SELinux policy rules from $RT/selinux_rules.txt"
+857-  _hl_helper="$STAGE/data/local/hlbin/hl_guest_enter"
+858-  [ -f "$_hl_helper" ] || selinux_fail "missing guest helper $_hl_helper"
+859-  if ! chcon u:object_r:hl_guest_enter_exec:s0 "$_hl_helper" >>"$LOG" 2>&1; then
+---RESULT---
+RESULT=PC_ONLY_CHECKS_PASS; no push; no device command; no hl up

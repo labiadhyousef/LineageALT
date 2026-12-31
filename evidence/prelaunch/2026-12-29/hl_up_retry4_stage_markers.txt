@@ -1,0 +1,592 @@
+[13:23:42] iter=1 FLAGS=[]
+boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6
+uptime=3440.03
+selinux=Enforcing
+boot_completed=1
+zygote=running
+zygote_secondary=running
+surfaceflinger=running
+system_server=23566
+netd=23383
+session_active=no
+watchdog_active=no
+hl_lock=yes
+planned_exit=yes
+audit_lost=[ 3138.842369] audit: audit_lost=8674 audit_rate_limit=5 audit_backlog_limit=64
+hl_switch_tail=
+switch_tail=[13:56:38] [return] MagicOS 10 system_server restored in-place (pid=21301).
+sw_new_tail=
+sw_new_failsafe=
+ret_new_tail=
+wd_new_tail=
+guest_boot_tail=
+crash_files=/data/local/tmp/honorlineage/crash_dmesg.log,/data/local/tmp/honorlineage/crash_logcat_tail.log,
+[13:23:44] iter=2 FLAGS=[]
+boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6
+uptime=3441.57
+selinux=Enforcing
+boot_completed=1
+zygote=running
+zygote_secondary=running
+surfaceflinger=running
+system_server=23566
+netd=23383
+session_active=no
+watchdog_active=no
+hl_lock=yes
+planned_exit=yes
+audit_lost=[ 3138.842369] audit: audit_lost=8674 audit_rate_limit=5 audit_backlog_limit=64
+hl_switch_tail=[14:23:42] [switch] Running prepare.sh...
+switch_tail=[14:23:42] [switch] Running prepare.sh...
+sw_new_tail=[14:23:42] [switch] Running prepare.sh...
+sw_new_failsafe=
+ret_new_tail=
+wd_new_tail=
+guest_boot_tail=
+crash_files=/data/local/tmp/honorlineage/crash_dmesg.log,/data/local/tmp/honorlineage/crash_logcat_tail.log,
+[13:23:45] iter=3 FLAGS=[]
+boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6
+uptime=3443.22
+selinux=Enforcing
+boot_completed=1
+zygote=running
+zygote_secondary=running
+surfaceflinger=running
+system_server=23566
+netd=23383
+session_active=no
+watchdog_active=no
+hl_lock=yes
+planned_exit=yes
+audit_lost=[ 3138.842369] audit: audit_lost=8674 audit_rate_limit=5 audit_backlog_limit=64
+hl_switch_tail=[14:23:42] [switch] Running prepare.sh...
+switch_tail=[14:23:42] [switch] Running prepare.sh...
+sw_new_tail=[14:23:42] [switch] Running prepare.sh...
+sw_new_failsafe=
+ret_new_tail=
+wd_new_tail=
+guest_boot_tail=
+crash_files=/data/local/tmp/honorlineage/crash_dmesg.log,/data/local/tmp/honorlineage/crash_logcat_tail.log,
+[13:23:47] iter=4 FLAGS=[]
+boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6
+uptime=3444.88
+selinux=Enforcing
+boot_completed=1
+zygote=running
+zygote_secondary=running
+surfaceflinger=running
+system_server=23566
+netd=23383
+session_active=no
+watchdog_active=no
+hl_lock=yes
+planned_exit=yes
+audit_lost=[ 3138.842369] audit: audit_lost=8674 audit_rate_limit=5 audit_backlog_limit=64
+hl_switch_tail=[14:23:42] [switch] Running prepare.sh...
+switch_tail=[14:23:42] [switch] Running prepare.sh...
+sw_new_tail=[14:23:42] [switch] Running prepare.sh...
+sw_new_failsafe=
+ret_new_tail=
+wd_new_tail=
+guest_boot_tail=
+crash_files=/data/local/tmp/honorlineage/crash_dmesg.log,/data/local/tmp/honorlineage/crash_logcat_tail.log,
+[13:23:49] iter=5 FLAGS=[]
+boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6
+uptime=3446.54
+selinux=Enforcing
+boot_completed=1
+zygote=running
+zygote_secondary=running
+surfaceflinger=running
+system_server=23566
+netd=23383
+session_active=no
+watchdog_active=no
+hl_lock=yes
+planned_exit=yes
+audit_lost=[ 3138.842369] audit: audit_lost=8674 audit_rate_limit=5 audit_backlog_limit=64
+hl_switch_tail=[14:23:42] [switch] Running prepare.sh...
+switch_tail=[14:23:42] [switch] Running prepare.sh...
+sw_new_tail=[14:23:42] [switch] Running prepare.sh...
+sw_new_failsafe=
+ret_new_tail=
+wd_new_tail=
+guest_boot_tail=
+crash_files=/data/local/tmp/honorlineage/crash_dmesg.log,/data/local/tmp/honorlineage/crash_logcat_tail.log,
+[13:23:50] iter=6 FLAGS=[]
+boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6
+uptime=3448.23
+selinux=Enforcing
+boot_completed=1
+zygote=running
+zygote_secondary=running
+surfaceflinger=running
+system_server=23566
+netd=23383
+session_active=no
+watchdog_active=no
+hl_lock=yes
+planned_exit=yes
+audit_lost=[ 3138.842369] audit: audit_lost=8674 audit_rate_limit=5 audit_backlog_limit=64
+hl_switch_tail=[14:23:42] [switch] Running prepare.sh...
+switch_tail=[14:23:42] [switch] Running prepare.sh...
+sw_new_tail=[14:23:42] [switch] Running prepare.sh...
+sw_new_failsafe=
+ret_new_tail=
+wd_new_tail=
+guest_boot_tail=
+crash_files=/data/local/tmp/honorlineage/crash_dmesg.log,/data/local/tmp/honorlineage/crash_logcat_tail.log,
+[13:23:52] iter=7 FLAGS=[]
+boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6
+uptime=3449.86
+selinux=Enforcing
+boot_completed=1
+zygote=running
+zygote_secondary=running
+surfaceflinger=running
+system_server=23566
+netd=23383
+session_active=no
+watchdog_active=no
+hl_lock=yes
+planned_exit=yes
+audit_lost=[ 3138.842369] audit: audit_lost=8674 audit_rate_limit=5 audit_backlog_limit=64
+hl_switch_tail=[14:23:42] [switch] Running prepare.sh...
+switch_tail=[14:23:42] [switch] Running prepare.sh...
+sw_new_tail=[14:23:42] [switch] Running prepare.sh...
+sw_new_failsafe=
+ret_new_tail=
+wd_new_tail=
+guest_boot_tail=
+crash_files=/data/local/tmp/honorlineage/crash_dmesg.log,/data/local/tmp/honorlineage/crash_logcat_tail.log,
+[13:23:54] iter=8 FLAGS=[]
+boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6
+uptime=3451.48
+selinux=Enforcing
+boot_completed=1
+zygote=running
+zygote_secondary=running
+surfaceflinger=running
+system_server=23566
+netd=23383
+session_active=no
+watchdog_active=no
+hl_lock=yes
+planned_exit=yes
+audit_lost=[ 3138.842369] audit: audit_lost=8674 audit_rate_limit=5 audit_backlog_limit=64
+hl_switch_tail=[14:23:42] [switch] Running prepare.sh...
+switch_tail=zygote_exec: OK
+sw_new_tail=zygote_exec: OK
+sw_new_failsafe=
+ret_new_tail=
+wd_new_tail=
+guest_boot_tail=
+crash_files=/data/local/tmp/honorlineage/crash_dmesg.log,/data/local/tmp/honorlineage/crash_logcat_tail.log,
+[13:23:55] iter=9 FLAGS=[]
+boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6
+uptime=3452.99
+selinux=Enforcing
+boot_completed=1
+zygote=running
+zygote_secondary=running
+surfaceflinger=running
+system_server=23566
+netd=23383
+session_active=no
+watchdog_active=no
+hl_lock=yes
+planned_exit=yes
+audit_lost=[ 3138.842369] audit: audit_lost=8674 audit_rate_limit=5 audit_backlog_limit=64
+hl_switch_tail=[14:23:42] [switch] Running prepare.sh...
+switch_tail=[prepare] Mounted system.raw on /data/local/tmp/honorlineage/rootfs via /dev/block/loop42 (ro)
+sw_new_tail=[prepare] Mounted system.raw on /data/local/tmp/honorlineage/rootfs via /dev/block/loop42 (ro)
+sw_new_failsafe=
+ret_new_tail=
+wd_new_tail=
+guest_boot_tail=
+crash_files=/data/local/tmp/honorlineage/crash_dmesg.log,/data/local/tmp/honorlineage/crash_logcat_tail.log,
+[13:23:57] iter=10 FLAGS=[]
+boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6
+uptime=3454.50
+selinux=Enforcing
+boot_completed=1
+zygote=running
+zygote_secondary=running
+surfaceflinger=running
+system_server=23566
+netd=23383
+session_active=no
+watchdog_active=no
+hl_lock=yes
+planned_exit=yes
+audit_lost=[ 3138.842369] audit: audit_lost=8674 audit_rate_limit=5 audit_backlog_limit=64
+hl_switch_tail=[14:23:42] [switch] Running prepare.sh...
+switch_tail=[prepare] Mounted system.raw on /data/local/tmp/honorlineage/rootfs via /dev/block/loop42 (ro)
+sw_new_tail=[prepare] Mounted system.raw on /data/local/tmp/honorlineage/rootfs via /dev/block/loop42 (ro)
+sw_new_failsafe=
+ret_new_tail=
+wd_new_tail=
+guest_boot_tail=
+crash_files=/data/local/tmp/honorlineage/crash_dmesg.log,/data/local/tmp/honorlineage/crash_logcat_tail.log,
+[13:23:58] iter=11 FLAGS=[]
+boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6
+uptime=3456.03
+selinux=Enforcing
+boot_completed=1
+zygote=running
+zygote_secondary=running
+surfaceflinger=running
+system_server=23566
+netd=23383
+session_active=no
+watchdog_active=no
+hl_lock=yes
+planned_exit=yes
+audit_lost=[ 3138.842369] audit: audit_lost=8674 audit_rate_limit=5 audit_backlog_limit=64
+hl_switch_tail=[14:23:42] [switch] Running prepare.sh...
+switch_tail=[prepare] Mounted system.raw on /data/local/tmp/honorlineage/rootfs via /dev/block/loop42 (ro)
+sw_new_tail=[prepare] Mounted system.raw on /data/local/tmp/honorlineage/rootfs via /dev/block/loop42 (ro)
+sw_new_failsafe=
+ret_new_tail=
+wd_new_tail=
+guest_boot_tail=
+crash_files=/data/local/tmp/honorlineage/crash_dmesg.log,/data/local/tmp/honorlineage/crash_logcat_tail.log,
+[13:24:00] iter=12 FLAGS=[]
+boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6
+uptime=3457.52
+selinux=Enforcing
+boot_completed=1
+zygote=running
+zygote_secondary=running
+surfaceflinger=running
+system_server=23566
+netd=23383
+session_active=no
+watchdog_active=no
+hl_lock=yes
+planned_exit=yes
+audit_lost=[ 3138.842369] audit: audit_lost=8674 audit_rate_limit=5 audit_backlog_limit=64
+hl_switch_tail=[14:23:42] [switch] Running prepare.sh...
+switch_tail=[prepare] Mounted guest apex.raw (ext4 ro) on /data/local/tmp/honorlineage/rootfs/apex via /dev/block/loop43
+sw_new_tail=[prepare] Mounted guest apex.raw (ext4 ro) on /data/local/tmp/honorlineage/rootfs/apex via /dev/block/loop43
+sw_new_failsafe=
+ret_new_tail=
+wd_new_tail=
+guest_boot_tail=
+crash_files=/data/local/tmp/honorlineage/crash_dmesg.log,/data/local/tmp/honorlineage/crash_logcat_tail.log,
+[13:24:01] iter=13 FLAGS=[]
+boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6
+uptime=3459.04
+selinux=Enforcing
+boot_completed=1
+zygote=running
+zygote_secondary=running
+surfaceflinger=running
+system_server=23566
+netd=23383
+session_active=no
+watchdog_active=no
+hl_lock=yes
+planned_exit=yes
+audit_lost=[ 3138.842369] audit: audit_lost=8674 audit_rate_limit=5 audit_backlog_limit=64
+hl_switch_tail=[14:23:42] [switch] Running prepare.sh...
+switch_tail=[prepare] Mounted guest apex.raw (ext4 ro) on /data/local/tmp/honorlineage/rootfs/apex via /dev/block/loop43
+sw_new_tail=[prepare] Mounted guest apex.raw (ext4 ro) on /data/local/tmp/honorlineage/rootfs/apex via /dev/block/loop43
+sw_new_failsafe=
+ret_new_tail=
+wd_new_tail=
+guest_boot_tail=
+crash_files=/data/local/tmp/honorlineage/crash_dmesg.log,/data/local/tmp/honorlineage/crash_logcat_tail.log,
+[13:24:03] iter=14 FLAGS=[]
+boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6
+uptime=3460.55
+selinux=Enforcing
+boot_completed=1
+zygote=running
+zygote_secondary=running
+surfaceflinger=running
+system_server=23566
+netd=23383
+session_active=no
+watchdog_active=no
+hl_lock=yes
+planned_exit=yes
+audit_lost=[ 3138.842369] audit: audit_lost=8674 audit_rate_limit=5 audit_backlog_limit=64
+hl_switch_tail=[14:23:42] [switch] Running prepare.sh...
+switch_tail=[prepare] Mounted guest apex.raw (ext4 ro) on /data/local/tmp/honorlineage/rootfs/apex via /dev/block/loop43
+sw_new_tail=[prepare] Mounted guest apex.raw (ext4 ro) on /data/local/tmp/honorlineage/rootfs/apex via /dev/block/loop43
+sw_new_failsafe=
+ret_new_tail=
+wd_new_tail=
+guest_boot_tail=
+crash_files=/data/local/tmp/honorlineage/crash_dmesg.log,/data/local/tmp/honorlineage/crash_logcat_tail.log,
+[13:24:04] iter=15 FLAGS=[]
+boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6
+uptime=3462.08
+selinux=Enforcing
+boot_completed=1
+zygote=running
+zygote_secondary=running
+surfaceflinger=running
+system_server=23566
+netd=23383
+session_active=no
+watchdog_active=no
+hl_lock=yes
+planned_exit=yes
+audit_lost=[ 3138.842369] audit: audit_lost=8674 audit_rate_limit=5 audit_backlog_limit=64
+hl_switch_tail=[14:23:42] [switch] Running prepare.sh...
+switch_tail=[prepare] Bound host CaptivePortalLoginGoogle -> /data/local/tmp/honorlineage/rootfs/system/app/CaptivePortalLogin (ro)
+sw_new_tail=[prepare] Bound host CaptivePortalLoginGoogle -> /data/local/tmp/honorlineage/rootfs/system/app/CaptivePortalLogin (ro)
+sw_new_failsafe=
+ret_new_tail=
+wd_new_tail=
+guest_boot_tail=
+crash_files=/data/local/tmp/honorlineage/crash_dmesg.log,/data/local/tmp/honorlineage/crash_logcat_tail.log,
+[13:24:06] iter=16 FLAGS=[]
+boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6
+uptime=3463.62
+selinux=Enforcing
+boot_completed=1
+zygote=running
+zygote_secondary=running
+surfaceflinger=running
+system_server=23566
+netd=23383
+session_active=no
+watchdog_active=no
+hl_lock=yes
+planned_exit=yes
+audit_lost=[ 3138.842369] audit: audit_lost=8674 audit_rate_limit=5 audit_backlog_limit=64
+hl_switch_tail=[14:23:42] [switch] Running prepare.sh...
+switch_tail=[prepare] Mounted prebuilt system_ext.raw (ext4 ro) on /data/local/tmp/honorlineage/rootfs/system/system_ext via /dev/block/loop44
+sw_new_tail=[prepare] Mounted prebuilt system_ext.raw (ext4 ro) on /data/local/tmp/honorlineage/rootfs/system/system_ext via /dev/block/loop44
+sw_new_failsafe=
+ret_new_tail=
+wd_new_tail=
+guest_boot_tail=
+crash_files=/data/local/tmp/honorlineage/crash_dmesg.log,/data/local/tmp/honorlineage/crash_logcat_tail.log,
+[13:24:07] iter=17 FLAGS=[]
+boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6
+uptime=3465.11
+selinux=Enforcing
+boot_completed=1
+zygote=running
+zygote_secondary=running
+surfaceflinger=running
+system_server=23566
+netd=23383
+session_active=no
+watchdog_active=no
+hl_lock=yes
+planned_exit=yes
+audit_lost=[ 3138.842369] audit: audit_lost=8674 audit_rate_limit=5 audit_backlog_limit=64
+hl_switch_tail=[14:23:42] [switch] Running prepare.sh...
+switch_tail=[prepare] Mounted prebuilt system_ext.raw (ext4 ro) on /data/local/tmp/honorlineage/rootfs/system/system_ext via /dev/block/loop44
+sw_new_tail=[prepare] Mounted prebuilt system_ext.raw (ext4 ro) on /data/local/tmp/honorlineage/rootfs/system/system_ext via /dev/block/loop44
+sw_new_failsafe=
+ret_new_tail=
+wd_new_tail=
+guest_boot_tail=
+crash_files=/data/local/tmp/honorlineage/crash_dmesg.log,/data/local/tmp/honorlineage/crash_logcat_tail.log,
+[13:24:09] iter=18 FLAGS=[]
+boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6
+uptime=3466.63
+selinux=Enforcing
+boot_completed=1
+zygote=running
+zygote_secondary=running
+surfaceflinger=running
+system_server=23566
+netd=23383
+session_active=no
+watchdog_active=no
+hl_lock=yes
+planned_exit=yes
+audit_lost=[ 3138.842369] audit: audit_lost=8674 audit_rate_limit=5 audit_backlog_limit=64
+hl_switch_tail=[14:23:42] [switch] Running prepare.sh...
+switch_tail=[prepare] Mounted prebuilt system_ext.raw (ext4 ro) on /data/local/tmp/honorlineage/rootfs/system/system_ext via /dev/block/loop44
+sw_new_tail=[prepare] Mounted prebuilt system_ext.raw (ext4 ro) on /data/local/tmp/honorlineage/rootfs/system/system_ext via /dev/block/loop44
+sw_new_failsafe=
+ret_new_tail=
+wd_new_tail=
+guest_boot_tail=
+crash_files=/data/local/tmp/honorlineage/crash_dmesg.log,/data/local/tmp/honorlineage/crash_logcat_tail.log,
+[13:24:10] iter=19 FLAGS=[]
+boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6
+uptime=3468.14
+selinux=Enforcing
+boot_completed=1
+zygote=running
+zygote_secondary=running
+surfaceflinger=running
+system_server=23566
+netd=23383
+session_active=no
+watchdog_active=no
+hl_lock=yes
+planned_exit=yes
+audit_lost=[ 3138.842369] audit: audit_lost=8674 audit_rate_limit=5 audit_backlog_limit=64
+hl_switch_tail=[14:24:10] [switch] prepare.sh complete: staging rootfs mounted and verified
+switch_tail=[14:24:10] [switch] prepare.sh complete: staging rootfs mounted and verified
+sw_new_tail=[14:24:10] [switch] prepare.sh complete: staging rootfs mounted and verified
+sw_new_failsafe=
+ret_new_tail=
+wd_new_tail=
+guest_boot_tail=
+crash_files=/data/local/tmp/honorlineage/crash_dmesg.log,/data/local/tmp/honorlineage/crash_logcat_tail.log,
+[13:24:12] iter=20 FLAGS=[]
+boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6
+uptime=3469.73
+selinux=Enforcing
+boot_completed=1
+zygote=running
+zygote_secondary=running
+surfaceflinger=running
+system_server=23566
+netd=23383
+session_active=no
+watchdog_active=no
+hl_lock=yes
+planned_exit=yes
+audit_lost=[ 3138.842369] audit: audit_lost=8674 audit_rate_limit=5 audit_backlog_limit=64
+hl_switch_tail=[14:24:10] [switch] prepare.sh complete: staging rootfs mounted and verified
+switch_tail=[14:24:10] [switch] prepare.sh complete: staging rootfs mounted and verified
+sw_new_tail=[14:24:10] [switch] prepare.sh complete: staging rootfs mounted and verified
+sw_new_failsafe=
+ret_new_tail=
+wd_new_tail=
+guest_boot_tail=
+crash_files=/data/local/tmp/honorlineage/crash_dmesg.log,/data/local/tmp/honorlineage/crash_logcat_tail.log,
+[13:24:13] iter=21 FLAGS=[]
+boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6
+uptime=3471.25
+selinux=Enforcing
+boot_completed=1
+zygote=running
+zygote_secondary=running
+surfaceflinger=running
+system_server=23566
+netd=23383
+session_active=no
+watchdog_active=no
+hl_lock=yes
+planned_exit=yes
+audit_lost=[ 3138.842369] audit: audit_lost=8674 audit_rate_limit=5 audit_backlog_limit=64
+hl_switch_tail=[14:24:10] [switch] prepare.sh complete: staging rootfs mounted and verified
+switch_tail=[14:24:10] [switch] prepare.sh complete: staging rootfs mounted and verified
+sw_new_tail=[14:24:10] [switch] prepare.sh complete: staging rootfs mounted and verified
+sw_new_failsafe=
+ret_new_tail=
+wd_new_tail=
+guest_boot_tail=
+crash_files=/data/local/tmp/honorlineage/crash_dmesg.log,/data/local/tmp/honorlineage/crash_logcat_tail.log,
+[13:24:15] iter=22 FLAGS=[]
+boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6
+uptime=3472.81
+selinux=Enforcing
+boot_completed=1
+zygote=running
+zygote_secondary=running
+surfaceflinger=running
+system_server=
+netd=23383
+session_active=no
+watchdog_active=yes
+hl_lock=yes
+planned_exit=yes
+audit_lost=[ 3138.842369] audit: audit_lost=8674 audit_rate_limit=5 audit_backlog_limit=64
+hl_switch_tail=[14:24:14] [switch] Stopping host framework (guest_audio=0 guest_camera=0 guest_media=0)...
+switch_tail=[14:24:14] [switch] Stopping host framework (guest_audio=0 guest_camera=0 guest_media=0)...
+sw_new_tail=[14:24:14] [switch] Stopping host framework (guest_audio=0 guest_camera=0 guest_media=0)...
+sw_new_failsafe=
+ret_new_tail=
+wd_new_tail=[hl_wd 3471678] alive hb_age_ms=-1 lease=yes last_feed=3471657
+guest_boot_tail=
+crash_files=/data/local/tmp/honorlineage/crash_dmesg.log,/data/local/tmp/honorlineage/crash_logcat_tail.log,
+[13:24:17] iter=23 FLAGS=[]
+boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6
+uptime=3474.86
+selinux=Enforcing
+boot_completed=1
+zygote=stopped
+zygote_secondary=stopped
+surfaceflinger=stopped
+system_server=
+netd=23383
+session_active=no
+watchdog_active=yes
+hl_lock=yes
+planned_exit=yes
+audit_lost=[ 3138.842369] audit: audit_lost=8674 audit_rate_limit=5 audit_backlog_limit=64
+hl_switch_tail=[14:24:14] [switch] Stopping host framework (guest_audio=0 guest_camera=0 guest_media=0)...
+switch_tail=[14:24:14] [switch] Stopping host framework (guest_audio=0 guest_camera=0 guest_media=0)...
+sw_new_tail=[14:24:14] [switch] Stopping host framework (guest_audio=0 guest_camera=0 guest_media=0)...
+sw_new_failsafe=
+ret_new_tail=
+wd_new_tail=[hl_wd 3471678] alive hb_age_ms=-1 lease=yes last_feed=3471657
+guest_boot_tail=
+crash_files=/data/local/tmp/honorlineage/crash_dmesg.log,/data/local/tmp/honorlineage/crash_logcat_tail.log,
+[13:24:18] iter=24 FLAGS=[]
+boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6
+uptime=3476.41
+selinux=Enforcing
+boot_completed=1
+zygote=stopped
+zygote_secondary=stopped
+surfaceflinger=stopped
+system_server=
+netd=23383
+session_active=no
+watchdog_active=yes
+hl_lock=yes
+planned_exit=yes
+audit_lost=[ 3138.842369] audit: audit_lost=8674 audit_rate_limit=5 audit_backlog_limit=64
+hl_switch_tail=[14:24:18] [switch] Snapshotting quiescent host credential state...
+switch_tail=[14:24:18] [switch] Snapshotting quiescent host credential state...
+sw_new_tail=[14:24:18] [switch] Snapshotting quiescent host credential state...
+sw_new_failsafe=
+ret_new_tail=
+wd_new_tail=[hl_wd 3476709] alive hb_age_ms=-1 lease=yes last_feed=3476668
+guest_boot_tail=
+crash_files=/data/local/tmp/honorlineage/crash_dmesg.log,/data/local/tmp/honorlineage/crash_logcat_tail.log,
+[13:24:20] iter=25 FLAGS=[]
+boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6
+uptime=3477.91
+selinux=Enforcing
+boot_completed=1
+zygote=stopped
+zygote_secondary=stopped
+surfaceflinger=stopped
+system_server=
+netd=23383
+session_active=yes
+watchdog_active=yes
+hl_lock=yes
+planned_exit=yes
+audit_lost=[ 3138.842369] audit: audit_lost=8674 audit_rate_limit=5 audit_backlog_limit=64
+hl_switch_tail=[14:24:18] [switch] Snapshotting quiescent host credential state...
+switch_tail=[14:24:18] [switch] Snapshotting quiescent host credential state...
+sw_new_tail=[14:24:18] [switch] Snapshotting quiescent host credential state...
+sw_new_failsafe=
+ret_new_tail=
+wd_new_tail=[hl_wd 3476709] alive hb_age_ms=-1 lease=yes last_feed=3476668
+guest_boot_tail=
+crash_files=/data/local/tmp/honorlineage/crash_dmesg.log,/data/local/tmp/honorlineage/crash_logcat_tail.log,
+[13:24:22] iter=26 FLAG=ADB_DROP rc=255 raw=boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6
+uptime=3479.45
+selinux=Enforcing
+boot_completed=0
+zygote=stopped
+zygote_secondary=stopped
+surfaceflinger=stopped
+system_server=
+netd=23383
+session_active=yes
+watchdog_active=yes
+hl_lock=no
+planned_exit=no
+audit_lost=[ 3479.622954] audit: audit_lost=8707 audit_rate_limit=5 audit_backlog_limit=64
+hl_switch_tail=[14:24:21] [switch] Guest container launched. Logs: /data/local/tmp/honorlineage/guest_boot.log
+switch_tail=[14:24:21] [failsafe] inner.sh exited (rc=1)
+sw_new_tail=[14:24:21] [failsafe] inner.sh exited (rc=1)

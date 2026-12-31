@@ -1,0 +1,3 @@
+[inner] Pivoting root to /data/local/tmp/honorlineage/rootfs...
+mount: /: Permission denied
+[inner] FATAL: mount --make-rprivate / failed; refusing pivot

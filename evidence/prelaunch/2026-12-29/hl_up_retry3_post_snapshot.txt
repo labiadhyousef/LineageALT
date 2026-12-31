@@ -1,0 +1,70 @@
+=== post-retry3 snapshot ===
+date_utc=2026-12-29T12:57:00Z
+serial=[REDACTED_DEVICE_SERIAL]
+whoami=uid=0(root) gid=0(root) groups=0(root),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r),1078(ext_data_rw),1079(ext_obb_rw),3001(net_bt_admin),3002(net_bt),3003(inet),3006(net_bw_stats),3009(readproc),3011(uhid),3012(readtracefs) context=u:r:ksu:s0
+boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6
+selinux=Enforcing
+vbstate=green
+flash_locked=1
+zygote=21285 
+system_server=21301
+surfaceflinger=20989
+init.svc.zygote=running
+init.svc.zygote_secondary=stopped
+init.svc.surfaceflinger=running
+init.svc.adbd=running
+sys.boot_completed=0
+--- config flag ---
+18:HL_GUEST_AUDIO=0          # 0 for minimal boot; keeps host audioserver running
+19:HL_GUEST_CAMERA=0         # 0 for minimal boot; keeps host camera services running
+20:HL_GUEST_MEDIA=0          # 0 for minimal boot; keeps host mediaserver running
+28:HL_ENABLE_SUSFS=0         # Guest-only SUSFS Guard LKM (requires KernelSU Next with embedded SUSFS)
+31:HL_ENABLE_NYAZYGISK=0     # Guest-Native NyaZygisk (requires NYAZYGISK_SRC path)
+36:HL_WATCHDOG_EXCEPTION_APPROVED=0
+--- hl mounts ---
+--- END hl mounts ---
+--- hl loops ---
+--- END hl loops ---
+--- lease/lock ---
+ls: /data/local/tmp/honorlineage/.hl.lock: No such file or directory
+ls: /data/local/tmp/honorlineage/host_backup/watchdog*: No such file or directory
+ls: /data/local/tmp/honorlineage/host_backup/session_active: No such file or directory
+-rw-rw-rw- 1 root root 0 2026-12-29 13:56 /data/local/tmp/honorlineage/host_backup/planned_exit
+--- crashlogs ---
+50b5411a8d1276ce5f6af414defd7fe5f64af9ebde7d4b9df26649ebd2afdaef  /data/local/tmp/honorlineage/crash_dmesg.log
+eba2283379cd4a78462641f49be8fc1aa80d5ed63ec270bd8bbec4775c9f5980  /data/local/tmp/honorlineage/crash_logcat_tail.log
+--- runtime/config hashes ---
+ac93479efa50a3cb1dd26a065e4403c23f1d06bec1da4e32aed1198251c6deb0  /data/local/tmp/honorlineage/runtime/switch.sh
+42880e4af4071a5715fb82936a5d14e258ef38dd6517e775dab1cb2d4fdb2d7c  /data/local/tmp/honorlineage/runtime/inner.sh
+444d2a3fee6937fd20622ffe0ad6286127bd09141e217ac8fe79e0cbcbb97254  /data/local/tmp/honorlineage/runtime/prepare.sh
+aac02053efcfe7cd16ea09772f920591745c8c12b6fd6f1d825ae6777a31c3c6  /data/local/tmp/honorlineage/runtime/return.sh
+824433a246911ab313c43da13fcfa0f3e3825bf544cce57158ea682fc40da72a  /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+51675c6d5c48b3a4903578bddb7d9a83555015ae2c2b5b0dd2459c1b27163726  /data/local/tmp/honorlineage/config.env
+--- rootfs dir ---
+total 21
+drwxrwxrwx  7 root root 3452 2026-12-28 14:58 .
+drwxr-xr-x 13 root root 3452 2026-12-29 13:56 ..
+drwxr-xr-x  2 root root 3452 2026-12-28 14:58 cust
+drwxr-xr-x  2 root root 3452 2026-12-28 14:58 hl_binderfs
+drwxr-xr-x  2 root root 3452 2026-12-28 14:58 preas
+drwxr-xr-x  2 root root 3452 2026-12-28 14:58 product_h
+drwxr-xr-x  2 root root 3452 2026-12-28 14:58 version
+--- guest_boot.log ---
+[inner] Pivoting root to /data/local/tmp/honorlineage/rootfs...
+mount: /: Permission denied
+[inner] FATAL: mount --make-rprivate / failed; refusing pivot
+--- watchdog_status ---
+state=STOPPED reason=signal hb_age_ms=missing lease=yes feed_interval_ms=5000 start_deadline_ms=120000
+--- watchdog_recover exists ---
+ls: /data/local/tmp/honorlineage/watchdog_recover.log: No such file or directory
+--- audit_lost ---
+[ 1810.628611] audit: audit_lost=5303 audit_rate_limit=5 audit_backlog_limit=64
+[ 1811.653728] audit: audit_lost=5328 audit_rate_limit=5 audit_backlog_limit=64
+[ 1814.952489] audit: audit_lost=5340 audit_rate_limit=5 audit_backlog_limit=64
+--- dmesg avc count ---
+4
+--- dmesg avc lines ---
+[ 1831.452240] SELinux: avc:  denied  { find } for pid=21039 uid=1003 name=ITouchservice scontext=u:r:bootanim:s0 tcontext=u:object_r:itouch_service:s0 tclass=service_manager permissive=0
+[ 1831.453522] SELinux: avc:  denied  { find } for pid=21039 uid=1003 name=ITouchservice scontext=u:r:bootanim:s0 tcontext=u:object_r:itouch_service:s0 tclass=service_manager permissive=0
+[ 1831.472831] SELinux: avc:  denied  { find } for pid=21039 uid=1003 name=ITouchservice scontext=u:r:bootanim:s0 tcontext=u:object_r:itouch_service:s0 tclass=service_manager permissive=0
+[ 1831.474075] SELinux: avc:  denied  { find } for pid=21039 uid=1003 name=ITouchservice scontext=u:r:bootanim:s0 tcontext=u:object_r:itouch_service:s0 tclass=service_manager permissive=0

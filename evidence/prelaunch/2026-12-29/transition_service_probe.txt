@@ -1,0 +1,6 @@
+-rwxr-xr-x 1 root root u:object_r:hl_guest_enter_exec:s0  895360 2026-12-29 10:05 /dev/hl_selinux_check/hl_guest_enter
+VERIFY_RC=0
+[hl_guest_enter] setcon to u:r:hl_launcher:s0 failed: Permission denied
+INNER_PROBE_RC=1
+[hl_guest_enter] setcon to u:r:hl_sh:s0 failed: Permission denied
+SH_PROBE_RC=1

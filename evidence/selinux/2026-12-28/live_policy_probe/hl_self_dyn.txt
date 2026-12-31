@@ -1,0 +1,16 @@
+allow hl_launcher hl_zygote process { dyntransition }
+allow hl_launcher hl_servicemanager process { dyntransition }
+allow hl_launcher hl_hwservicemanager process { dyntransition }
+allow hl_launcher hl_vold process { dyntransition }
+allow hl_launcher hl_installd process { dyntransition }
+allow hl_launcher hl_surfaceflinger process { dyntransition }
+allow hl_launcher hl_bootanim process { dyntransition }
+allow hl_launcher hl_wificond process { dyntransition }
+allow hl_launcher hl_idmap2d process { dyntransition }
+allow hl_launcher hl_artd process { dyntransition }
+allow hl_launcher hl_audioserver process { dyntransition }
+allow hl_launcher hl_cameraserver process { dyntransition }
+allow hl_launcher hl_mediaserver process { dyntransition }
+allow hl_launcher hl_sh process { dyntransition }
+allow hl_launcher hl_launcher process { dyntransition }
+allow hl_launcher hl_heartbeat process { dyntransition }

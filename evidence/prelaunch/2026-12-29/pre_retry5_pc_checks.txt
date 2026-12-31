@@ -1,0 +1,73 @@
+=== pre-retry5 PC-side fixes: checks ===
+date_utc=2026-12-29T13:38:59Z
+scope: PC fixes + tests only (no hl up, no retry5, no reboot/flash, no prebake image rebuild/push)
+
+Applied fixes:
+- scripts/gen_guest_selinux.py: add narrow hl_launcher proc dir { search getattr mounton }
+- patcher/tests/test_guest_selinux.py: add proc mounton narrow-rule test
+- runtime/selinux_rules.txt: regenerated via scripts/gen_guest_selinux.py --append
+- runtime/prepare.sh: create 0700 $STAGE/state; stage 0755 $STAGE/hl_binderfs_mnt with
+  u:object_r:postinstall_mnt_dir:s0; bind it over $ROOTFS/hl_binderfs after rootfs mount
+- runtime/inner.sh: use "$BB" awk at post-pivot awk sites (lines 84, 200, 458, 546);
+  fail closed if a private BinderFS node is missing, its bind fails, or the bind is not
+  present in /proc/self/mountinfo
+- runtime/switch.sh: create/chmod 0700 $STAGE/state at startup
+- runtime/return.sh: ensure_state_dir helper (0700) before/guarding bypass_charging writes
+
+Local hashes after edits:
+f2e2433690488a79b075715f7764a6b3574448eaf4df08f05d2676bb3dd6fa1e  scripts/gen_guest_selinux.py
+90de6f8f26c6f8d387fc8ae8e0442a04c1c8757477e3276cced70e807389eb9b  runtime/selinux_rules.txt
+029ed9a79d3a44f1d124ed6ed7ba77c7cf781c5b710bbaa639614d35ebd76935  runtime/prepare.sh
+79d34bb6c8c485539239e870d4652e053125752c79bdd1d21b3feebdced1be3c  runtime/inner.sh
+e9d06a26b6b766a94d3226cf26f66e05117f8eab3a823bc4bc54520fb1cd81b8  runtime/return.sh
+28889537af2c0f2d72018f455cf967c0d2d912cea6bc28a7452c1d218ae027ab  runtime/switch.sh
+609c52158717ca72ad45bffdc5656beb110b484c4f10900add9ad192deebffa4  patcher/tests/test_guest_selinux.py
+51675c6d5c48b3a4903578bddb7d9a83555015ae2c2b5b0dd2459c1b27163726  config.env
+51675c6d5c48b3a4903578bddb7d9a83555015ae2c2b5b0dd2459c1b27163726  config.env.example
+
+Config flag unchanged:
+config.env:36:HL_WATCHDOG_EXCEPTION_APPROVED=0
+config.env.example:36:HL_WATCHDOG_EXCEPTION_APPROVED=0
+
+Checks:
+python3 scripts/gen_guest_selinux.py --check:
+  OK: 2636 lines, 20 domains, all enforced (host policy checked), rc=0
+python3 patcher/tests/test_guest_selinux.py:
+  Ran 24 tests, OK, rc=0
+python3 -m unittest discover -s patcher/tests -p 'test_*.py':
+  Ran 61 tests, OK, rc=0
+sh -n runtime/prepare.sh: rc=0
+sh -n runtime/inner.sh: rc=0
+sh -n runtime/switch.sh: rc=0
+sh -n runtime/return.sh: rc=0
+
+Key generated policy lines:
+1531:allow hl_launcher postinstall_mnt_dir dir { getattr mounton open read search }
+1537:allow hl_launcher rootfs dir { search getattr mounton }
+1538:allow hl_launcher proc dir { search getattr mounton }
+
+Key runtime lines:
+runtime/prepare.sh:
+  166:mkdir -p "$ROOTFS" "$STAGE/data" "$STAGE/state" "$STAGE/hl_binderfs_mnt"
+  167:chown 0:0 "$STAGE/state" "$STAGE/hl_binderfs_mnt" 2>/dev/null || true
+  168:chmod 0700 "$STAGE/state" || die "chmod failed: $STAGE/state"
+  169:chmod 0755 "$STAGE/hl_binderfs_mnt" || die "chmod failed: $STAGE/hl_binderfs_mnt"
+  170:chcon u:object_r:postinstall_mnt_dir:s0 "$STAGE/hl_binderfs_mnt" 2>/dev/null || true
+  529:safe_bind --bind "$STAGE/hl_binderfs_mnt" "$ROOTFS/hl_binderfs" 0
+runtime/inner.sh:
+  84: for _rwm in $("$BB" awk ... /proc/self/mountinfo ...)
+  94-107: BinderFS node existence + mount --bind + /proc/self/mountinfo verification fail closed
+  200: pid=$(pidof surfaceflinger 2>/dev/null | "$BB" awk '{print $1}')
+  458: "$BB" awk ... /proc/net/unix
+  546: _tile_uid=$("$BB" awk -v p="$_tile_pkg" ... /data/system/packages.list ...)
+runtime/switch.sh:
+  46-48: mkdir -p "$STAGE/state" || die; chown 0:0; chmod 0700
+runtime/return.sh:
+  19-24: ensure_state_dir helper (mkdir -p, chown 0:0, chmod 0700, writable check)
+  68: ensure_state_dir || true
+  220/223/249: charging reset ensures state dir before bypass_charging writes
+
+Manifest baseline before append:
+  214 evidence/prelaunch/2026-12-29/SHA256SUMS.txt
+  sha256 a5eb37ad153e15d751cc9373cfa5abcb38e2e50dbcf04518e2a17e1d075983b4
+  head -n 214 sha256 a5eb37ad153e15d751cc9373cfa5abcb38e2e50dbcf04518e2a17e1d075983b4

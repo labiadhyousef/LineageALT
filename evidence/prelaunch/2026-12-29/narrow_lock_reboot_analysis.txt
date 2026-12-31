@@ -1,0 +1,24 @@
+Lock and reboot analysis (read-only findings)
+
+.hl.lock:
+- /data/local/tmp/honorlineage/.hl.lock contains:
+  boot_id=e0ddbf0e-0742-4044-8fe9-e3a588609526 (the old test boot)
+  pid=15806
+- switch.sh and return.sh both set an EXIT trap to remove this lock directory.
+  The lock remained with the old boot ID and pid after the manual reboot interrupted
+  cleanup at the end of the in-place return. Both acquire_lock() functions treat a
+  lock with a different boot_id as stale and remove it automatically on the next run.
+  It was left untouched (no deletion).
+
+Reboot cause evidence:
+- pstore: /sys/fs/pstore is empty; no console-ramoops or panic record.
+- /proc/last_kmsg: none.
+- logcat crash buffer: empty.
+- persist.sys.boot.reason.history newest entry: reboot,1798539838
+  (sys.boot.reason=reboot, sys.resettype=others:UNKNOWN).
+- No watchdog_recover.log; watchdog.log shows feed ok and a clean stop:
+  [hl_wd 11585987] stop signal; exiting cleanly (no recovery)
+- return.log shows in-place return completed framework restart:
+  [11:23:25] [return] MagicOS 10 system_server restored in-place (pid=16279).
+- Result: no evidence of a kernel panic or watchdog reset. The reboot reason is a
+  normal reboot; the user manually restarted after the failed guest attempt.

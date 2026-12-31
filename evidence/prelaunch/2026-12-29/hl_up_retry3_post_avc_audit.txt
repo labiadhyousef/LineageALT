@@ -1,0 +1,16 @@
+=== post-retry3 dmesg AVC/audit snapshot ===
+date_utc=2026-12-29T12:57:18Z
+--- dmesg avc denied count ---
+4
+--- dmesg hl_ AVC lines ---
+--- dmesg all AVC denied lines ---
+[ 1831.452240] SELinux: avc:  denied  { find } for pid=21039 uid=1003 name=ITouchservice scontext=u:r:bootanim:s0 tcontext=u:object_r:itouch_service:s0 tclass=service_manager permissive=0
+[ 1831.453522] SELinux: avc:  denied  { find } for pid=21039 uid=1003 name=ITouchservice scontext=u:r:bootanim:s0 tcontext=u:object_r:itouch_service:s0 tclass=service_manager permissive=0
+[ 1831.472831] SELinux: avc:  denied  { find } for pid=21039 uid=1003 name=ITouchservice scontext=u:r:bootanim:s0 tcontext=u:object_r:itouch_service:s0 tclass=service_manager permissive=0
+[ 1831.474075] SELinux: avc:  denied  { find } for pid=21039 uid=1003 name=ITouchservice scontext=u:r:bootanim:s0 tcontext=u:object_r:itouch_service:s0 tclass=service_manager permissive=0
+--- dmesg audit_lost lines ---
+[ 1810.628611] audit: audit_lost=5303 audit_rate_limit=5 audit_backlog_limit=64
+[ 1811.653728] audit: audit_lost=5328 audit_rate_limit=5 audit_backlog_limit=64
+[ 1814.952489] audit: audit_lost=5340 audit_rate_limit=5 audit_backlog_limit=64
+--- last dmesg audit_lost value ---
+[ 1814.952489] audit: audit_lost=5340 audit_rate_limit=5 audit_backlog_limit=64

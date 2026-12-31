@@ -1,0 +1,42 @@
+poll_start=2026-12-29T10:22:58Z
+--- poll 1 2026-12-29T10:22:58Z rc=0 ---
+boot=e0ddbf0e-0742-4044-8fe9-e3a588609526 se=Enforcing zygote64=1439 zygote=1440 system_server=2422 netd=1438 surfaceflinger=1704 hlinstld=none hl_wd=none 
+markers=
+/data/local/tmp/honorlineage/.hl.lock 
+mounts=
+167 42 0:31 / /dev/binderfs rw,relatime shared:36 - binder binder rw,max=1048576,stats=global
+switch_log_tail=
+[11:22:55] [switch] SELinux policy preflight passed (strict parse)
+[11:22:56] [switch] Running prepare.sh...
+guest_heartbeat=
+none
+--- poll 2 2026-12-29T10:23:02Z rc=0 ---
+boot=e0ddbf0e-0742-4044-8fe9-e3a588609526 se=Enforcing zygote64=1439 zygote=1440 system_server=2422 netd=1438 surfaceflinger=1704 hlinstld=none hl_wd=15434 
+markers=
+/data/local/tmp/honorlineage/host_backup/watchdog_active /data/local/tmp/honorlineage/host_backup/watchdog.pid /data/local/tmp/honorlineage/.hl.lock /data/local/tmp/honorlineage/watchdog_status 
+mounts=
+167 42 0:31 / /dev/binderfs rw,relatime shared:36 - binder binder rw,max=1048576,stats=global
+switch_log_tail=
+[11:22:55] [switch] SELinux policy preflight passed (strict parse)
+[11:22:56] [switch] Running prepare.sh...
+[switch] watchdog lease active (pid 15434)
+[11:23:02] [switch] Stopping host framework (guest_audio=0 guest_camera=0 guest_media=0)...
+guest_heartbeat=
+none
+--- poll 3 2026-12-29T10:23:06Z rc=0 ---
+boot=e0ddbf0e-0742-4044-8fe9-e3a588609526 se=Enforcing zygote64=none zygote=none system_server=none netd=1438 surfaceflinger=none hlinstld=none hl_wd=15434 
+markers=
+/data/local/tmp/honorlineage/host_backup/watchdog_active /data/local/tmp/honorlineage/host_backup/watchdog.pid /data/local/tmp/honorlineage/.hl.lock /data/local/tmp/honorlineage/watchdog_status 
+mounts=
+167 42 0:31 / /dev/binderfs rw,relatime shared:36 - binder binder rw,max=1048576,stats=global
+switch_log_tail=
+[11:22:55] [switch] SELinux policy preflight passed (strict parse)
+[11:22:56] [switch] Running prepare.sh...
+[switch] watchdog lease active (pid 15434)
+[11:23:02] [switch] Stopping host framework (guest_audio=0 guest_camera=0 guest_media=0)...
+guest_heartbeat=
+none
+--- poll 4 2026-12-29T10:23:10Z rc=255 ---
+boot=e0ddbf0e-0742-4044-8fe9-e3a588609526 se=Enforcing zygote64=none zygote=none system_server=none 
+PAUSE: adb disconnect or command failure
+poll_end=2026-12-29T10:23:10Z

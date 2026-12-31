@@ -1,0 +1,17 @@
+Bounded live hl up test result: NO-GO (adb disconnected after host framework stop)
+
+Command run once (no retry):
+  HL_WATCHDOG_EXCEPTION_APPROVED=1 /system/bin/sh /data/local/tmp/honorlineage/runtime/hl up
+Result: STDERR/STDOUT line: hl: switching to LineageOS 22.2 in background (~25-35s). Log: /data/local/tmp/honorlineage/hl_switch.log; HL_UP_CMD_RC=0
+
+Observed delta before adb loss:
+- .hl.lock created; prepare ran; watchdog lease active (hl_wd pid 15434); watchdog_active/watchdog.pid/watchdog_status created.
+- Host framework stopped: poll 3 showed zygote64=none zygote=none system_server=none surfaceflinger=none; netd=1438 still running.
+- No guest heartbeat yet; no session_active; no hl_ / binderfs guest mount seen before adb loss.
+- Poll 4 at 2026-12-29T10:23:10Z: adb shell rc=255 -> PAUSED immediately, no retry.
+- Read-only check at 2026-12-29T10:24:03Z: `adb devices` empty, `adb get-state` rc=1, no post-test snapshot or device dmesg/logcat retrievable.
+- No boot_id change or SELinux change was observed while adb was alive.
+
+Defaults: HL_WATCHDOG_EXCEPTION_APPROVED remains 0 in build.sh, config.env, config.env.example and device config.env.
+Prior evidence checksums verified OK before test; phone crashlogs verified unchanged before test. Post-test crashlog check not possible because adb is disconnected.
+No hl up retry was done. Watchdog helper owns approved recovery path; no manual host action taken.

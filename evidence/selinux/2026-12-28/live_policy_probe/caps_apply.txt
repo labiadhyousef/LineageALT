@@ -1,0 +1,3 @@
+NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["hl_launcher"], class: ["process"], perm: ["getcap", "setcap"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["hl_launcher"], class: ["capability"], perm: ["setpcap"] })
+CAPS_APPLY_RC=0

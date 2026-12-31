@@ -1,0 +1,5 @@
+=== ksud sepolicy check: new rule ===
+date_utc=2026-12-29T12:46:50Z
+rule=allow hl_launcher postinstall_mnt_dir dir { getattr mounton open read search }
+check_rc=0
+check_output=

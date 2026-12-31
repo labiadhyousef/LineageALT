@@ -1,0 +1,9 @@
+12-29 13:55:50.346  1127 19228 I keystore2: system/security/keystore2/watchdog/src/lib.rs:319 - Watchdog thread idle -> terminating. Have a great day.
+12-29 13:55:51.059  2371  2516 W Watchdog: watchdogKick kickCounter=[150]
+12-29 13:56:06.061  2371  2516 W Watchdog: watchdogKick kickCounter=[150]
+12-29 13:56:19.219 20465 20465 W loc_launcher: type=1400 audit(0.0:7280): avc:  denied  { read } for  name="u:object_r:exported_bluetooth_prop:s0" dev="tmpfs" ino=358 scontext=u:r:vendor_location:s0 tcontext=u:object_r:exported_bluetooth_prop:s0 tclass=file permissive=0
+12-29 13:56:20.515 20531 20531 W sh      : type=1400 audit(0.0:7281): avc:  denied  { ioctl } for  path="/data/local/tmp/honorlineage/guest_boot.log" dev="dm-26" ino=1481352 ioctlcmd=0x5401 scontext=u:r:hl_launcher:s0 tcontext=u:object_r:shell_data_file:s0 tclass=file permissive=0
+12-29 13:56:20.563 20555 20555 W readlink: type=1400 audit(0.0:7282): avc:  denied  { search } for  name="1" dev="proc" ino=9908 scontext=u:r:hl_launcher:s0 tcontext=u:r:init:s0 tclass=dir permissive=0
+12-29 13:56:20.667 20568 20568 W ls      : type=1400 audit(0.0:7283): avc:  denied  { ioctl } for  path="pipe:[291891]" dev="pipefs" ino=291891 ioctlcmd=0x5401 scontext=u:r:hl_launcher:s0 tcontext=u:r:hl_launcher:s0 tclass=fifo_file permissive=0
+12-29 13:56:20.667 20568 20568 W ls      : type=1400 audit(0.0:7284): avc:  denied  { ioctl } for  path="pipe:[291891]" dev="pipefs" ino=291891 ioctlcmd=0x5401 scontext=u:r:hl_launcher:s0 tcontext=u:r:hl_launcher:s0 tclass=fifo_file permissive=0
+12-29 13:56:20.671 20572 20572 W busybox : type=1400 audit(0.0:7285): avc:  denied  { mounton } for  path="/" dev="dm-14" ino=62 scontext=u:r:hl_launcher:s0 tcontext=u:object_r:rootfs:s0 tclass=dir permissive=0

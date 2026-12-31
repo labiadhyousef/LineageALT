@@ -1,0 +1,251 @@
+--------- beginning of main
+12-29 19:08:48.802 23378 23378 E PowerLogWrite: initialize fail, ret: -2, err: No such file or directory
+12-29 19:08:48.802 23378 23378 E PowerLogWrite: reinit log fail, ret: -2, err: No such file or directory, fd: -1
+12-29 19:08:48.802  1126  1131 I android.system.suspend-service: incSuspendCounter++ success,name:ApmOutput mUseSuspendCounter:1 mSuspendCounter:0: Success
+12-29 19:08:48.803 23378 23378 I power   : acquire wakelock: ApmOutput
+12-29 19:08:48.803  1126  1131 I android.system.suspend-service: decSuspendCounter-- success,name:ApmOutput mUseSuspendCounter:1 mSuspendCounter:1: Success
+12-29 19:08:48.803 23378 23411 I power   : release wakelock: ApmOutput
+12-29 19:08:48.803 23378 23378 I AppOpsManager: Waiting for app ops service
+12-29 19:08:49.443  2010  2483 W ServiceManager: Waited one second for vendor.qti.data.qmsservice.IQmsService (is service started? are binder threads started and available?)
+12-29 19:08:49.445   926   926 I vndservicemanager: Since 'vendor.qti.data.qmsservice.IQmsService' could not be found, trying to start it as a lazy AIDL service
+12-29 19:08:49.449   926 25328 W libc    : Unable to set property "ctl.interface_start" to "aidl/vendor.qti.data.qmsservice.IQmsService": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-29 19:08:49.450   926 25328 I vndservicemanager: Tried to start aidl service vendor.qti.data.qmsservice.IQmsService as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+12-29 19:08:49.684 23380 24017 W ServiceManagerCppClient: Waited one second for activity (is service started? Number of threads started in the threadpool: 7. Are binder threads started and available?)
+12-29 19:08:49.689   924 25329 W libc    : Unable to set property "ctl.interface_start" to "aidl/activity": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-29 19:08:50.446  2010  2483 W ServiceManager: Waited one second for vendor.qti.data.qmsservice.IQmsService (is service started? are binder threads started and available?)
+12-29 19:08:50.447   926   926 I vndservicemanager: Since 'vendor.qti.data.qmsservice.IQmsService' could not be found, trying to start it as a lazy AIDL service
+12-29 19:08:50.448   926 25354 W libc    : Unable to set property "ctl.interface_start" to "aidl/vendor.qti.data.qmsservice.IQmsService": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-29 19:08:50.449   926 25354 I vndservicemanager: Tried to start aidl service vendor.qti.data.qmsservice.IQmsService as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+12-29 19:08:50.560  1539  1607 E minksocket: MinkIPC_QRTR_Service: client with node 1 port 4869 went down
+12-29 19:08:50.562  1539  1607 E minksocket: MinkIPC_QRTR_Service: client with node 1 port 4864 went down
+12-29 19:08:50.574 25359 25359 D stnfc@1.2-service.st:  ST NFC HAL Service 1.2 is starting.
+12-29 19:08:50.574 25359 25359 D stnfc@1.2-service.st:  ST NFC HAL Service 1.2 is stopping.
+12-29 19:08:50.590  1703  1724 E PerMgrSrv: GPS registered for modem has died
+12-29 19:08:50.590  1703  1724 D PerMgrSrv: modem client GPS is not a voter
+12-29 19:08:50.590  1703  1724 D PerMgrSrv: modem state: is on-line, remove client GPS
+12-29 19:08:50.593  1539  1607 E minksocket: MinkIPC_QRTR_Service: client with node 1 port 4863 went down
+12-29 19:08:50.595  1539  1607 E minksocket: MinkIPC_QRTR_Service: client with node 1 port 4862 went down
+12-29 19:08:50.595  1539  1607 E minksocket: MinkIPC_QRTR_Service: client with node 1 port 4860 went down
+12-29 19:08:50.596  1539  1607 E minksocket: MinkIPC_QRTR_Service: client with node 1 port 485b went down
+12-29 19:08:50.687 23380 24017 W ServiceManagerCppClient: Waited one second for activity (is service started? Number of threads started in the threadpool: 7. Are binder threads started and available?)
+12-29 19:08:50.691   924 25383 W libc    : Unable to set property "ctl.interface_start" to "aidl/activity": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-29 19:08:51.204 25406 25406 I android.hardware.gnss-aidl-impl-qti: main, start Gnss HAL process
+12-29 19:08:51.212 25406 25406 D android.hardware.gnss-aidl-impl-qti: register IGnss AIDL service success
+12-29 19:08:51.235 25406 25410 W libprocessgroup: JoinCgroup: controller schedtune is not found
+12-29 19:08:51.263 25406 25406 E android.hardware.gnss-aidl-service-qti: cannot open file:/data/vendor/location/gps.prop
+12-29 19:08:51.270  1539  1607 E minksocket: MinkIPC_QRTR_Service: client with node 1 port 49b7 went down
+12-29 19:08:51.271  1539  1607 E minksocket: MinkIPC_QRTR_Service: client with node 1 port 49b8 went down
+12-29 19:08:51.272  1539  1607 E minksocket: MinkIPC_QRTR_Service: client with node 1 port 49b9 went down
+12-29 19:08:51.272  1539  1607 E minksocket: MinkIPC_QRTR_Service: client with node 1 port 49ba went down
+12-29 19:08:51.279 25406 25410 W LocSvc_misc_utils: logDlError:130] dlopen error: dlopen failed: library "libloc_net_iface.so" not found
+12-29 19:08:51.285 25406 25406 I HidlServiceManagement: Registered android.hardware.gnss@2.1::IGnss/default
+12-29 19:08:51.285 25406 25406 I HidlServiceManagement: Removing namespace from process name android.hardware.gnss-aidl-service-qti to gnss-aidl-service-qti.
+12-29 19:08:51.285 25406 25406 I LegacySupport: Registration complete for android.hardware.gnss@2.1::IGnss/default.
+12-29 19:08:51.288 25406 25410 W LocSvc_LocIpc: send:66] failed reason: Connection refused
+12-29 19:08:51.288 25406 25410 W LocSvc_LocIpc: send:66] failed reason: Connection refused
+12-29 19:08:51.289 25406 25410 W LocSvc_LocIpc: send:66] failed reason: Connection refused
+12-29 19:08:51.289 25406 25410 W LocSvc_LocIpc: send:66] failed reason: Connection refused
+12-29 19:08:51.289 25406 25410 W LocSvc_LocIpc: send:66] failed reason: Connection refused
+12-29 19:08:51.290 25406 25410 W LocSvc_LocIpc: send:66] failed reason: Connection refused
+12-29 19:08:51.290 25406 25410 W LocSvc_LocIpc: send:66] failed reason: Connection refused
+12-29 19:08:51.290 25406 25410 W LocSvc_LocIpc: send:66] failed reason: Connection refused
+12-29 19:08:51.290 25406 25410 W LocSvc_LocIpc: send:66] failed reason: Connection refused
+12-29 19:08:51.290 25406 25410 W LocSvc_LocIpc: send:66] failed reason: Connection refused
+12-29 19:08:51.290 25406 25410 W LocSvc_LocIpc: send:66] failed reason: Connection refused
+12-29 19:08:51.292 25406 25410 W LocSvc_LocIpc: send:66] failed reason: Connection refused
+12-29 19:08:51.292 25406 25410 W LocSvc_LocIpc: send:66] failed reason: Connection refused
+12-29 19:08:51.292 25406 25410 W LocSvc_LocIpc: send:66] failed reason: Connection refused
+12-29 19:08:51.292 25406 25410 W LocSvc_LocIpc: send:66] failed reason: Connection refused
+12-29 19:08:51.292 25406 25410 W LocSvc_LocIpc: send:66] failed reason: Connection refused
+12-29 19:08:51.292 25406 25410 W LocSvc_LocIpc: send:66] failed reason: Connection refused
+12-29 19:08:51.292 25406 25410 W LocSvc_LocIpc: send:66] failed reason: Connection refused
+12-29 19:08:51.293 25406 25410 W LocSvc_LocIpc: send:66] failed reason: Connection refused
+12-29 19:08:51.294 25406 25410 W LocSvc_LocIpc: send:66] failed reason: Connection refused
+12-29 19:08:51.294 25406 25410 W LocSvc_LocIpc: send:66] failed reason: Connection refused
+12-29 19:08:51.294 25406 25420 E IzatSvc_IzatManager: Exiting with error handleMsg line 628 "3"
+12-29 19:08:51.294 25406 25420 E IzatSvc_IzatManager: Exiting with error handleMsg line 628 "3"
+12-29 19:08:51.294 25406 25406 I android.hardware.gnss-aidl-impl-qti: start LocAidl service
+12-29 19:08:51.294 25406 25420 E IzatSvc_IzatManager: Exiting with error handleMsg line 628 "3"
+12-29 19:08:51.309 25406 25410 E IzatSvc_QNP: Exiting with error getInstance line 291 2
+12-29 19:08:51.310 25406 25410 W LocSvc_LocIpc: send:66] failed reason: Connection refused
+12-29 19:08:51.310 25406 25410 W LocSvc_LocIpc: send:66] failed reason: Connection refused
+12-29 19:08:51.310 25406 25410 W LocSvc_LocIpc: send:66] failed reason: Connection refused
+12-29 19:08:51.310 25406 25410 W LocSvc_LocIpc: send:66] failed reason: Connection refused
+12-29 19:08:51.310 25406 25410 W LocSvc_LocIpc: send:66] failed reason: Connection refused
+12-29 19:08:51.311 25406 25410 W LocSvc_LocIpc: send:66] failed reason: Connection refused
+12-29 19:08:51.311 25406 25410 W LocSvc_LocIpc: send:66] failed reason: Connection refused
+12-29 19:08:51.311 25406 25410 W LocSvc_LocIpc: send:66] failed reason: Connection refused
+12-29 19:08:51.311 25406 25410 W LocSvc_LocIpc: send:66] failed reason: Connection refused
+12-29 19:08:51.312 25406 25410 W LocSvc_LocIpc: send:66] failed reason: Connection refused
+12-29 19:08:51.312 25406 25410 W LocSvc_LocIpc: send:66] failed reason: Connection refused
+12-29 19:08:51.312 25406 25410 W LocSvc_LocIpc: send:66] failed reason: Connection refused
+12-29 19:08:51.312 25406 25410 W LocSvc_LocIpc: send:66] failed reason: Connection refused
+12-29 19:08:51.312 25406 25410 W LocSvc_LocIpc: send:66] failed reason: Connection refused
+12-29 19:08:51.312 25406 25410 W LocSvc_LocIpc: send:66] failed reason: Connection refused
+12-29 19:08:51.312 25406 25410 W LocSvc_LocIpc: send:66] failed reason: Connection refused
+12-29 19:08:51.312 25406 25410 W LocSvc_LocIpc: send:66] failed reason: Connection refused
+12-29 19:08:51.313 25406 25420 E IzatSvc_IzatManager: Exiting with error handleMsg line 628 "3"
+12-29 19:08:51.313 25406 25420 E IzatSvc_IzatManager: Exiting with error handleMsg line 628 "3"
+12-29 19:08:51.313 25406 25410 W LocSvc_LocIpc: send:66] failed reason: Connection refused
+12-29 19:08:51.313 25406 25420 E IzatSvc_IzatManager: Exiting with error handleMsg line 628 "3"
+12-29 19:08:51.313 25406 25420 E IzatSvc_IzatManager: Exiting with error handleMsg line 628 "3"
+12-29 19:08:51.366 25406 25414 W LocSvc_LocIpc: send:66] failed reason: Connection refused
+12-29 19:08:51.367 25406 25414 W LocSvc_LocIpc: send:66] failed reason: Connection refused
+12-29 19:08:51.448  2010  2483 W ServiceManager: Waited one second for vendor.qti.data.qmsservice.IQmsService (is service started? are binder threads started and available?)
+12-29 19:08:51.450   926   926 I vndservicemanager: Since 'vendor.qti.data.qmsservice.IQmsService' could not be found, trying to start it as a lazy AIDL service
+12-29 19:08:51.455   926 25422 W libc    : Unable to set property "ctl.interface_start" to "aidl/vendor.qti.data.qmsservice.IQmsService": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-29 19:08:51.455   926 25422 I vndservicemanager: Tried to start aidl service vendor.qti.data.qmsservice.IQmsService as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+12-29 19:08:51.642  1583  1583 I android.hardware.health@2.1-service: health capacity_level=FULL
+12-29 19:08:51.653  1583  1583 I android.hardware.health@2.1-service: health capacity_level=FULL
+12-29 19:08:51.689 23380 24017 W ServiceManagerCppClient: Waited one second for activity (is service started? Number of threads started in the threadpool: 7. Are binder threads started and available?)
+12-29 19:08:51.694   924 25425 W libc    : Unable to set property "ctl.interface_start" to "aidl/activity": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-29 19:08:51.744 25426 25426 W libc    : Access denied finding property "persist.bluetooth.btsnoopenable"
+12-29 19:08:51.744 25426 25426 E loc_launcher: cannot open file:/data/vendor/location/gps.prop
+12-29 19:08:51.738 25426 25426 W loc_launcher: type=1400 audit(0.0:25333): avc:  denied  { read } for  name="u:object_r:exported_bluetooth_prop:s0" dev="tmpfs" ino=358 scontext=u:r:vendor_location:s0 tcontext=u:object_r:exported_bluetooth_prop:s0 tclass=file permissive=0
+12-29 19:08:51.752  1539  1607 E minksocket: MinkIPC_QRTR_Service: client with node 1 port 492c went down
+12-29 19:08:51.752  1539  1607 E minksocket: MinkIPC_QRTR_Service: client with node 1 port 491d went down
+12-29 19:08:51.753  1539  1607 E minksocket: MinkIPC_QRTR_Service: client with node 1 port 486a went down
+12-29 19:08:52.007 25433 25433 W libc    : Unable to set property "ctl.stop" to "rendercomposer": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-29 19:08:52.009 25431 25431 I DE H displayengine@1.2-service: We're the service for display engine hal.
+12-29 19:08:52.031 25431 25431 D HiTraceC: entered HiTraceInit, Log Registered: 1
+12-29 19:08:52.033 25431 25431 I HidlServiceManagement: Registered vendor.honor.hardware.hwdisplay.displayengine@1.2::IDisplayEngineWrapper/default
+12-29 19:08:52.033 25431 25431 I HidlServiceManagement: Removing namespace from process name vendor.honor.hardware.hwdisplay.displayengine@1.2-service to displayengine@1.2-service.
+12-29 19:08:52.033 25431 25431 I LegacySupport: Registration complete for vendor.honor.hardware.hwdisplay.displayengine@1.2::IDisplayEngineWrapper/default.
+12-29 19:08:52.171 25432 25432 D HiTraceC: entered HiTraceInit, Log Registered: 1
+12-29 19:08:52.202 23388 23511 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 0
+12-29 19:08:52.239 25432 25432 D IRIS_LOG_HWC: IRIS_SERVICE_VER:I5Q847512.220920.15
+12-29 19:08:52.240   925   925 I hwservicemanager: getTransport: Cannot find entry vendor.honor.hardware.pixelworks_feature@1.0::IIrisFeature/default in either framework or device VINTF manifest.
+12-29 19:08:52.242 25432 25432 E IRIS_LOG_IO: Node file could not be opened. errno = 2, desc = No such file or directory
+12-29 19:08:52.242 25432 25432 D IRIS_LOG_HWC: Iris feature 0x0 from 0
+12-29 19:08:52.242 25432 25432 D IRIS_LOG_HWC: Iris version 0 0 0
+12-29 19:08:52.242 25432 25432 I qdqservice: Creating defaultServiceManager
+12-29 19:08:52.243 25432 25432 I qdqservice: Creating defaultServiceManager...done!
+12-29 19:08:52.243 25432 25432 I qdqservice: Adding display.qservice to defaultServiceManager
+12-29 19:08:52.243 25432 25432 I qdqservice: Adding display.qservice to defaultServiceManager...done!
+12-29 19:08:52.243 25432 25432 I qdqservice: Adding display.qservice succeeded
+12-29 19:08:52.247 25432 25438 W SDM     : QRTRClientService::EventHandler: unable to find le test server
+12-29 19:08:52.250 25432 25432 I LIBVMMEM: Using LibvmMem with DMABUFHEAPS 
+12-29 19:08:52.303 25432 25432 W SDM     : Load():39 hdrdynamic: dlopen failed: library "libhdrdynamic.so" not found
+12-29 19:08:52.303 25432 25432 W SDM     : Load():39 hdradaptivecustom: dlopen failed: library "libhdradaptivecustom.so" not found
+12-29 19:08:52.308 25432 25432 W SDM     : Load():39 hdrdynamic: dlopen failed: library "libhdrdynamic.so" not found
+12-29 19:08:52.309 25432 25432 W SDM     : Load():39 hdradaptivecustom: dlopen failed: library "libhdradaptivecustom.so" not found
+12-29 19:08:52.310 25406 25410 W QCDFW   : reportSessionActiveStatus:259] sessionActive 0
+12-29 19:08:52.317 25432 25432 D IRIS_LOG_HWC: IRIS_HAL_WRAPPER_VER:
+12-29 19:08:52.449 25432 25432 I DE H StcOemImpl: GetScPostBlendInterface: StcOemImpl created
+12-29 19:08:52.449 25432 25432 I DE H StcOemParseXml: EffectXmlParser: EffectXmlParser constructor
+12-29 19:08:52.449 25432 25432 I DE H StcOemImpl: StcOemImpl: StcOemImpl
+12-29 19:08:52.450 25432 25432 E DE H StcOemParseXml: getXmlParamtree: load xml(feature=QDCM) failed
+12-29 19:08:52.450 25432 25432 E DE H StcOemImpl: parseConfig: paraElement is nullptr
+12-29 19:08:52.450 25432 25432 E DE H StcOemImpl: Init: parse config.xml failed
+12-29 19:08:52.450 25432 25432 E DE H StcOemParseXml: getXmlParamtree: load xml(feature=DBVNIT) failed
+12-29 19:08:52.450 25432 25432 E DE H StcOemImpl: parseSilkyBrightnessConfig: paraElement is nullptr
+12-29 19:08:52.450 25432 25432 E DE H StcOemImpl: Init: parse pcc config.xml failed
+12-29 19:08:52.450 25432 25432 I DE H StcOemImpl: Init: Initializing OEMService
+12-29 19:08:52.450 25432 25432 I DE H OEMService: init: Creating defaultServiceManager
+12-29 19:08:52.451 25432 25432 I DE H OEMService: init: Creating defaultServiceManager...done!
+12-29 19:08:52.451 25432 25432 I DE H OEMService: init: Adding display.oemservice to defaultServiceManager
+12-29 19:08:52.451  2010  2483 W ServiceManager: Waited one second for vendor.qti.data.qmsservice.IQmsService (is service started? are binder threads started and available?)
+12-29 19:08:52.451 25432 25432 I DE H OEMService: init: Adding display.oemservice to defaultServiceManager...done!
+12-29 19:08:52.451   926   926 I vndservicemanager: Since 'vendor.qti.data.qmsservice.IQmsService' could not be found, trying to start it as a lazy AIDL service
+12-29 19:08:52.452 25432 25432 I DE H OEMService: init: Adding display.oemservice succeeded
+12-29 19:08:52.452 25432 25432 I DE H StcOemImpl: Init: Initializing OEMService...done!
+12-29 19:08:52.452 25432 25432 I DE H StcOemImpl: Init: Getting IQService
+12-29 19:08:52.452 25432 25432 I DE H StcOemImpl: Init: Getting IOEMService...done!
+12-29 19:08:52.452 25432 25432 I DE H StcOemImpl: Init: Acquired display.oemservice
+12-29 19:08:52.452 25432 25432 I DE H OEMService: connect: client connected
+12-29 19:08:52.452 25432 25432 I DE H StcOemImpl: Init: Getting IQService for screen refreshing
+12-29 19:08:52.452 25432 25432 I DE H StcOemImpl: Init: Getting IQService...done!
+12-29 19:08:52.452 25432 25432 I DE H StcOemImpl: SetPostBlendGamutConfig: PostBlend Gamut HW Config: num_of_grid_entires 17, grid_entries_width 12
+12-29 19:08:52.452 25432 25432 I DE H StcOemImpl: SetPostBlendInvGammaConfig: PostBlend InverseGamma HW Config: num_of_entries 257, entries_width 12
+12-29 19:08:52.452 25432 25432 I DE H StcOemImpl: SetPostBlendGammaConfig: PostBlend Gamma HW Config: num_of_entries 1024, entries_width 10
+12-29 19:08:52.453   926 25457 W libc    : Unable to set property "ctl.interface_start" to "aidl/vendor.qti.data.qmsservice.IQmsService": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-29 19:08:52.453   926 25457 I vndservicemanager: Tried to start aidl service vendor.qti.data.qmsservice.IQmsService as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+12-29 19:08:52.472 25432 25432 D IRIS_LOG_SOFT: SOFTIRIS_MAIN_VER:I5Q847512.220920.15
+12-29 19:08:52.472 25432 25432 D IRIS_LOG_COLR: Get PXLW interface by name
+12-29 19:08:52.474 25432 25432 W SDM     : QOSParserImpl::GetParam: Queried variable dsc_quad_prefill_lines Param69 does not exist
+12-29 19:08:52.474 25432 25432 W SDM     : QOSParserImpl::GetParam: Queried variable vdc_prefill_lines Param70 does not exist
+12-29 19:08:52.474 25432 25432 W SDM     : QOSParserImpl::GetParam: Queried variable vdc_quad_prefill_lines Param71 does not exist
+12-29 19:08:52.474 25432 25432 W SDM     : QOSParserImpl::GetParam: Queried variable clk_fudge_factor_quad Param72 does not exist
+12-29 19:08:52.474 25432 25432 W SDM     : QOSParserImpl::GetParam: Queried variable qseed_bubble Param73 does not exist
+12-29 19:08:52.474 25432 25432 W SDM     : QOSParserImpl::GetParam: Queried variable dsc_quad_prefill_lines Param69 does not exist
+12-29 19:08:52.474 25432 25432 W SDM     : QOSParserImpl::GetParam: Queried variable vdc_prefill_lines Param70 does not exist
+12-29 19:08:52.474 25432 25432 W SDM     : QOSParserImpl::GetParam: Queried variable vdc_quad_prefill_lines Param71 does not exist
+12-29 19:08:52.474 25432 25432 W SDM     : QOSParserImpl::GetParam: Queried variable clk_fudge_factor_quad Param72 does not exist
+12-29 19:08:52.474 25432 25432 W SDM     : QOSParserImpl::GetParam: Queried variable qseed_bubble Param73 does not exist
+12-29 19:08:52.474 25432 25432 W SDM     : QOSParserImpl::GetParam: Queried variable dsc_quad_prefill_lines Param69 does not exist
+12-29 19:08:52.474 25432 25432 W SDM     : QOSParserImpl::GetParam: Queried variable vdc_prefill_lines Param70 does not exist
+12-29 19:08:52.474 25432 25432 W SDM     : QOSParserImpl::GetParam: Queried variable vdc_quad_prefill_lines Param71 does not exist
+12-29 19:08:52.474 25432 25432 W SDM     : QOSParserImpl::GetParam: Queried variable clk_fudge_factor_quad Param72 does not exist
+12-29 19:08:52.474 25432 25432 W SDM     : QOSParserImpl::GetParam: Queried variable qseed_bubble Param73 does not exist
+12-29 19:08:52.478 25432 25432 W libprocessgroup: JoinCgroup: controller schedtune is not found
+12-29 19:08:52.480 25432 25432 W SDM     : ColorManager::ColorIntfGameEnhancementSupported: Invalid hdr_intf_
+12-29 19:08:52.507 25432 25432 W SDM     : HWCColorManager::CreateColorManager: Unable to load = libsdm-diag.so
+12-29 19:08:52.508 25432 25432 I HidlServiceManagement: Registered vendor.display.config@2.0::IDisplayConfig/default
+12-29 19:08:52.510 25432 25432 I HidlServiceManagement: Registered vendor.qti.hardware.display.composer@3.1::IQtiComposer/default
+12-29 19:08:52.510 25432 25432 I HidlServiceManagement: Removing namespace from process name vendor.qti.hardware.display.composer-service to composer-service.
+12-29 19:08:52.514 25432 25432 W libprocessgroup: Failed to open /dev/cpuctl/graphics/tasks: No such file or directory: No such file or directory
+12-29 19:08:52.514 25432 25432 W libprocessgroup: Failed to open /dev/cpuctl/graphics/tasks: No such file or directory: No such file or directory
+12-29 19:08:52.514 25432 25432 W libprocessgroup: Failed to open /dev/cpuctl/graphics/tasks: No such file or directory: No such file or directory
+12-29 19:08:52.515 25432 25432 W libprocessgroup: Failed to open /dev/cpuctl/graphics/tasks: No such file or directory: No such file or directory
+12-29 19:08:52.515 25432 25432 W libprocessgroup: Failed to open /dev/cpuctl/graphics/tasks: No such file or directory: No such file or directory
+12-29 19:08:52.515 25432 25432 W libprocessgroup: Failed to open /dev/cpuctl/graphics/tasks: No such file or directory: No such file or directory
+12-29 19:08:52.515 25432 25432 W libprocessgroup: Failed to open /dev/cpuctl/graphics/tasks: No such file or directory: No such file or directory
+12-29 19:08:52.515 25432 25432 W libprocessgroup: Failed to open /dev/cpuctl/graphics/tasks: No such file or directory: No such file or directory
+12-29 19:08:52.515 25432 25432 W libprocessgroup: Failed to open /dev/cpuctl/graphics/tasks: No such file or directory: No such file or directory
+12-29 19:08:52.551 25467 25467 I KernelSU Next: ksud::cli: command: Sepolicy { command: Apply { file: "/data/local/tmp/honorlineage/runtime/selinux_rules.txt" } }
+12-29 19:08:52.656 25467 25467 W KernelSU Next: ksud::sepolicy: apply sepolicy batch partially succeeded: 9234/9258
+12-29 19:08:52.691 23380 24017 W ServiceManagerCppClient: Waited one second for activity (is service started? Number of threads started in the threadpool: 7. Are binder threads started and available?)
+12-29 19:08:52.706   924 25472 W libc    : Unable to set property "ctl.interface_start" to "aidl/activity": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-29 19:08:53.203 23388 23511 D BufferPoolAccessor2.0: evictor expired: 4, evicted: 0
+12-29 19:08:53.206 25489 25489 W sh      : type=1400 audit(0.0:25334): avc:  denied  { ioctl } for  path="/data/local/tmp/honorlineage/guest_boot.log" dev="dm-26" ino=1519710 ioctlcmd=0x5401 scontext=u:r:hl_launcher:s0 tcontext=u:object_r:shell_data_file:s0 tclass=file permissive=0
+12-29 19:08:53.254 25508 25508 W readlink: type=1400 audit(0.0:25335): avc:  denied  { search } for  name="1" dev="proc" ino=9908 scontext=u:r:hl_launcher:s0 tcontext=u:r:init:s0 tclass=dir permissive=0
+12-29 19:08:53.394 25518 25518 W ls      : type=1400 audit(0.0:25336): avc:  denied  { ioctl } for  path="pipe:[1809480]" dev="pipefs" ino=1809480 ioctlcmd=0x5401 scontext=u:r:hl_launcher:s0 tcontext=u:r:hl_launcher:s0 tclass=fifo_file permissive=0
+12-29 19:08:53.394 25518 25518 W ls      : type=1400 audit(0.0:25337): avc:  denied  { ioctl } for  path="pipe:[1809480]" dev="pipefs" ino=1809480 ioctlcmd=0x5401 scontext=u:r:hl_launcher:s0 tcontext=u:r:hl_launcher:s0 tclass=fifo_file permissive=0
+12-29 19:08:53.430 25520 25520 W ls      : type=1400 audit(0.0:25338): avc:  denied  { ioctl } for  path="pipe:[1809481]" dev="pipefs" ino=1809481 ioctlcmd=0x5401 scontext=u:r:hl_launcher:s0 tcontext=u:r:hl_launcher:s0 tclass=fifo_file permissive=0
+12-29 19:08:53.430 25520 25520 W ls      : type=1400 audit(0.0:25339): avc:  denied  { ioctl } for  path="pipe:[1809481]" dev="pipefs" ino=1809481 ioctlcmd=0x5401 scontext=u:r:hl_launcher:s0 tcontext=u:r:hl_launcher:s0 tclass=fifo_file permissive=0
+12-29 19:08:53.452  2010  2483 W ServiceManager: Waited one second for vendor.qti.data.qmsservice.IQmsService (is service started? are binder threads started and available?)
+12-29 19:08:53.459   926   926 I SELinux : SELinux: Loaded vndservice context from:
+12-29 19:08:53.459   926   926 I SELinux : 		/vendor/etc/selinux/vndservice_contexts
+12-29 19:08:53.459   926   926 I vndservicemanager: Since 'vendor.qti.data.qmsservice.IQmsService' could not be found, trying to start it as a lazy AIDL service
+12-29 19:08:53.461   926 25524 W libc    : Unable to set property "ctl.interface_start" to "aidl/vendor.qti.data.qmsservice.IQmsService": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-29 19:08:53.462   926 25524 I vndservicemanager: Tried to start aidl service vendor.qti.data.qmsservice.IQmsService as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+12-29 19:08:53.552  2087  2087 E PowerLogWrite: write fail, ret: -1, err: Bad file descriptor, fd: -1, tag: 146, msg: (null)|30,29,28,24,22,15,13,9,2,1,0|23169,23645,25063,25000,24237,27208,23716,25000,26284,27063,28104
+12-29 19:08:53.552  2087  2087 E PowerLogWrite: retry write fail, ret: -1, err: Bad file descriptor, fd: -1, tag: 146, msg: (null)|30,29,28,24,22,15,13,9,2,1,0|23169,23645,25063,25000,24237,27208,23716,25000,26284,27063,28104
+12-29 19:08:53.553  2087  2087 E PowerLogWrite: initialize fail, ret: -2, err: No such file or directory
+12-29 19:08:53.553  2087  2087 E PowerLogWrite: reinit log fail, ret: -2, err: No such file or directory, fd: -1
+12-29 19:08:53.566 25529 25529 W ls      : type=1400 audit(0.0:25340): avc:  denied  { ioctl } for  path="pipe:[1803913]" dev="pipefs" ino=1803913 ioctlcmd=0x5401 scontext=u:r:hl_launcher:s0 tcontext=u:r:hl_launcher:s0 tclass=fifo_file permissive=0
+12-29 19:08:53.566 25529 25529 W ls      : type=1400 audit(0.0:25341): avc:  denied  { ioctl } for  path="pipe:[1803913]" dev="pipefs" ino=1803913 ioctlcmd=0x5401 scontext=u:r:hl_launcher:s0 tcontext=u:r:hl_launcher:s0 tclass=fifo_file permissive=0
+12-29 19:08:53.581   925   925 I hwservicemanager: Notifying android.hardware.nfc@1.2::INfc/default they have clients: 0
+12-29 19:08:53.582   925   925 I hwservicemanager: Notifying vendor.honor.hardware.isf@1.0::IISF/default they have clients: 0
+12-29 19:08:53.582   925   925 I hwservicemanager: Notifying vendor.honor.hardware.nfc@1.0::IHWNfc/default they have clients: 0
+12-29 19:08:53.582   925   925 I hwservicemanager: Notifying vendor.honor.hardware.nxpnfc@2.0::INxpNfc/default they have clients: 0
+12-29 19:08:53.583 31752 31785 I HidlLazyUtils: Process has 2 (of 3 available) client(s) in use after notification android.hardware.nfc@1.2::INfc/default has clients: 0
+12-29 19:08:53.584 31752 31785 I HidlLazyUtils: Process has 1 (of 3 available) client(s) in use after notification vendor.honor.hardware.nfc@1.0::IHWNfc/default has clients: 0
+12-29 19:08:53.585 30777 30777 I HidlLazyUtils: Process has 0 (of 1 available) client(s) in use after notification vendor.honor.hardware.isf@1.0::IISF/default has clients: 0
+12-29 19:08:53.586 30777 30777 I HidlLazyUtils: Trying to exit HAL. No clients in use for any service in process.
+12-29 19:08:53.586 31752 31785 I HidlLazyUtils: Process has 0 (of 3 available) client(s) in use after notification vendor.honor.hardware.nxpnfc@2.0::INxpNfc/default has clients: 0
+12-29 19:08:53.586 31752 31785 I HidlLazyUtils: Trying to exit HAL. No clients in use for any service in process.
+12-29 19:08:53.590   925   925 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-29 19:08:53.591   925   925 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-29 19:08:53.591   925   925 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-29 19:08:53.592 30777 30777 I HidlLazyUtils: Unregistered all clients and exiting
+12-29 19:08:53.592   925   925 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-29 19:08:53.594   925   925 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-29 19:08:53.594   925   925 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-29 19:08:53.594 31752 31785 I HidlLazyUtils: Unregistered all clients and exiting
+12-29 19:08:53.599 30777 30777 I isf_honor: IsfHal::~IsfHal[45] +
+12-29 19:08:53.602 30777 30777 I isf_honor: SensorHub::Uninit[72] +
+12-29 19:08:53.603 30777 30777 I isf_honor: WatchDog::Uninit[56] +
+12-29 19:08:53.603 30777 30777 I isf_honor: IsfHal::UninitModules[917] +
+12-29 19:08:53.603 30777 30777 I isf_honor: IsfHal::UninitModules[919] -
+12-29 19:08:53.604 30777 30777 I isf_honor: IsfHal::~IsfHal[51] -
+12-29 19:08:53.605 30777 30777 I isf_honor: SensorHub::~SensorHub[34] +
+12-29 19:08:53.605 30777 30777 I isf_honor: SensorHub::~SensorHub[41] -
+12-29 19:08:53.605 30777 30777 I isf_honor: ModuleBase::~ModuleBase[26] enter
+12-29 19:08:53.605 30777 30811 I isf_honor: SensorHub::ThreadProcess[104] quit thread Process
+12-29 19:08:53.606 30777 30777 I isf_honor: WatchDog::~WatchDog[31] +
+12-29 19:08:53.606 30777 30777 I isf_honor: WatchDog::~WatchDog[34] -
+12-29 19:08:53.606 30777 30777 I isf_honor: ModuleBase::~ModuleBase[26] enter
+12-29 19:08:53.622 25542 25542 W busybox : type=1400 audit(0.0:25342): avc:  denied  { mounton } for  path="/dev/socket" dev="tmpfs" ino=3 scontext=u:r:hl_launcher:s0 tcontext=u:object_r:socket_device:s0 tclass=dir permissive=0
+12-29 19:08:53.705 23380 24017 W ServiceManagerCppClient: Waited one second for activity (is service started? Number of threads started in the threadpool: 7. Are binder threads started and available?)
+12-29 19:08:53.708   924 25549 W libc    : Unable to set property "ctl.interface_start" to "aidl/activity": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)

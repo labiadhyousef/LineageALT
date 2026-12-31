@@ -1,0 +1,33 @@
+=== hl_up retry10 summary ===
+Result: NO-GO for guest boot. Retry10 passed the heartbeat check and stopped at post-pivot helper execution.
+
+What passed in retry10:
+- Symlink-aware /dev/binder, /dev/hwbinder, /dev/vndbinder bind checks.
+- Private /dev/socket tmpfs mount.
+- Pre-transition BinderFS mount, domain transition, pivot root, post-pivot /hl_binderfs checks.
+- New policy rule allow hl_launcher hl_heartbeat_exec file { getattr execute } worked:
+  inner.sh passed test -x /data/local/hlbin/hl_guest_heartbeat and started the heartbeat step.
+
+What failed:
+- Executing /data/local/hlbin/hl_guest_enter after pivot failed with "Permission denied"
+  (captured in data/servicemanager.log and data/guest_heartbeat.log).
+- inner.sh then reported "[inner] FATAL: servicemanager exited during startup" (rc=1).
+- Likely cause: hl_launcher hl_guest_enter_exec rule lacks execute_no_trans. Before pivot the
+  helper ran via ksu -> hl_launcher transition; after pivot it runs from hl_launcher itself,
+  a same-domain case that needs execute_no_trans (busybox/shell rules have it). Audit_lost
+  grew from 24531 to 26570, so the AVC is likely missing from logs.
+- Same mkdir/cpuctl Permission denied warnings as retry9. New AVC chmod setattr on tmpfs
+  root shows tmpfs dirs mounted by inner.sh lack write/add_name/setattr for hl_launcher.
+
+Auto-return:
+- failsafe captured crash_dmesg_20261229-194407.log and crash_logcat_tail_20261229-194407.log.
+- Auto-return in-place; Gate A passed; MagicOS system_server restored pid 24490 at 19:44:53 local.
+- No reboot, no adb drop, no clean_reboot. boot_id unchanged.
+
+Post state:
+- SELinux Enforcing; flash_locked=1; vbstate green; boot_completed=1; flag line 36 = 0.
+- No hl mounts/loops, no .hl.lock/session_active/watchdog_active.
+- Existing 14 crashlogs preserved; crash_count now 16. dmesg audit_lost 26570.
+
+Next: adding execute_no_trans to hl_launcher hl_guest_enter_exec needs a policy change,
+which was outside this GO. STOP for review.

@@ -1,0 +1,18 @@
+=== runtime/selinux_rules.txt fifo_file rules ===
+113:allow hl_launcher ksu fifo_file { write }
+170:allow hl_launcher ksu fifo_file { write }
+176:allow hl_sh ksu fifo_file { write }
+202:allow hl_launcher hl_launcher fifo_file { write }
+208:allow hl_sh hl_launcher fifo_file { write }
+
+=== all fifo_file rules with hl_launcher or hl_sh ===
+113:allow hl_launcher ksu fifo_file { write }
+170:allow hl_launcher ksu fifo_file { write }
+176:allow hl_sh ksu fifo_file { write }
+202:allow hl_launcher hl_launcher fifo_file { write }
+208:allow hl_sh hl_launcher fifo_file { write }
+
+=== hl_launcher self fifo_file ===
+202:allow hl_launcher hl_launcher fifo_file { write }
+=== hl_sh self fifo_file ===
+none

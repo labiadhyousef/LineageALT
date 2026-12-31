@@ -1,0 +1,6 @@
+-rwxr-xr-x 1 root root u:object_r:hl_guest_enter_exec:s0  895360 2026-12-29 10:05 /dev/hl_selinux_check/hl_guest_enter
+VERIFY_RC=0
+/system/bin/sh: can't fork - try again
+INNER_PROBE_RC=1
+/system/bin/sh: can't fork - try again
+SH_PROBE_RC=1

@@ -1,0 +1,31 @@
+=== Fix 1 BinderFS pre-transition probe (device, read-only wrapper plus isolated mount) ===
+device=[REDACTED_DEVICE_SERIAL]
+observed_utc=2026-12-29T16:03:30Z (post-cleanup state check)
+boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6
+selinux=Enforcing
+root=uid=0(root) gid=0(root) context=u:r:ksu:s0
+unshare=unshare -m rc 0
+outer_mnt_ns=mnt:[4026532452]
+inner_mnt_ns=mnt:[4026534497]
+outer_mnt_ns_after_exit=mnt:[4026532452]
+tmp_dir=/data/local/tmp/hl_binderfs_probe.pNI6OV
+
+mount_context_cmd=mount -t binder -o context=u:object_r:binderfs:s0 binder <tmp_dir>
+mount_context_rc=0
+mount_context_stderr=(empty)
+plain_fallback=not run because contextual mount succeeded
+
+ls_zd=u:object_r:binderfs:s0 /data/local/tmp/hl_binderfs_probe.pNI6OV
+binder_control_tmp=yes (character device)
+binder_control_dev=no (/dev/binder-control absent)
+
+umount_rc=0
+umount_stderr=(empty)
+rmdir_rc=0
+tmp_exists_after_cleanup=no
+leftover_probe_mount_entries=0
+
+avc_logcat_matches_hl_binderfs_probe_or_binderfs_or_ksu=none
+avc_dmesg_matches_hl_binderfs_probe_or_binderfs_or_ksu=none
+
+device_config_line36=HL_WATCHDOG_EXCEPTION_APPROVED=0

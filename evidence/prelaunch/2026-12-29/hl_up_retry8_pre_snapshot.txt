@@ -1,0 +1,77 @@
+=== hl_up retry8 pre-snapshot (2026-12-29) ===
+host_utc=2026-12-29T18:07:02Z
+List of devices attached
+[REDACTED_DEVICE_SERIAL]       device usb:1-1 product:ALT-NX1EEA model:ALT_NX1 device:HNALT-Q1 transport_id:6
+
+serial=[REDACTED_DEVICE_SERIAL]
+boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6
+selinux=Enforcing
+boot_completed=1
+flash_locked=1
+vbstate=green
+--- pids ---
+system_server=29416
+zygote64=29381
+--- runtime/config ---
+total 444
+-rwxr-xr-x 1 root root  22400 2026-12-28 11:24 hl
+-rwxr-xr-x 1 root root   8922 2026-12-28 10:39 hl_charge.sh
+-rwxr-xr-x 1 root root   4927 2026-12-27 09:52 hl_menu.sh
+-rw-r--r-- 1 root root     45 2026-12-28 21:52 hl_self_attr_write.txt
+-rw-r--r-- 1 root root    109 2026-12-28 21:51 hl_self_caps.txt
+-rw-r--r-- 1 root root    910 2026-12-28 21:53 hl_self_dyn.txt
+-rw-r--r-- 1 root root   1021 2026-12-28 21:55 hl_self_exec.txt
+-rw-r--r-- 1 root root   1154 2026-12-28 21:57 hl_self_lnk.txt
+-rw-r--r-- 1 root root   2268 2026-12-28 21:48 hl_self_proc_rules.txt
+-rw-r--r-- 1 root root     55 2026-12-28 21:49 hl_self_selinuxfs.txt
+-rwxr-xr-x 1 root root   1119 2026-12-28 21:13 hl_wd_recover.sh
+-rwxr-xr-x 1 root root  28551 2026-12-29 17:28 inner.sh
+-rwxr-xr-x 1 root root 108581 2026-12-29 17:28 prepare.sh
+-rw-r--r-- 1 root root  18110 2026-12-29 14:37 return.sh
+-rw-r--r-- 1 root root 174982 2026-12-29 16:15 selinux_rules.txt
+-rw-r--r-- 1 root root  39406 2026-12-29 14:37 switch.sh
+65f01de76087a4e962e7ac3fb1058c5c849c3288a2b95d2f88d4095d9ec57b1f  /data/local/tmp/honorlineage/runtime/hl
+c609adc4287c2acc1270684b23e3bea03536df7318b4f648355489b7a6d45ff6  /data/local/tmp/honorlineage/runtime/hl_charge.sh
+8cfa679858b67efbbb2ce660873b033b21e3372b827eb88eadbd21063cc6f8d6  /data/local/tmp/honorlineage/runtime/hl_menu.sh
+48a0c75de88e9ef2e4ab992de87489fa821a1426085769db386498bd8c45d822  /data/local/tmp/honorlineage/runtime/hl_self_attr_write.txt
+df42a8933cb12d8cb139051c51a08d1ed0ac4d0ee60520f70f708a5d14b260f0  /data/local/tmp/honorlineage/runtime/hl_self_caps.txt
+441ff71495c3ecbad03c90a4f0bf104bef0d96fe17c0d8bbf2d66fe6cd1d85b3  /data/local/tmp/honorlineage/runtime/hl_self_dyn.txt
+57aac190cf55a8e7fea20643d1a6a568aff3dfb33a28b485da975aaf125de9e1  /data/local/tmp/honorlineage/runtime/hl_self_exec.txt
+22ab4acf2b535638a640886c887323cffa9a09584b4961d2a43659232b015c97  /data/local/tmp/honorlineage/runtime/hl_self_lnk.txt
+811397d570353d6c4ad03bc6bd6cedbcbf75b2588baea6f4d62b87b29ac44c9c  /data/local/tmp/honorlineage/runtime/hl_self_proc_rules.txt
+88fb0d3487d0738f7a5b959d940dcea2f072ffdf48e6df760e7e724b67ea8f54  /data/local/tmp/honorlineage/runtime/hl_self_selinuxfs.txt
+fe54c03c4a396611f24725bed1cf7a0e26f06c0d50076508bfff332e5db24d6b  /data/local/tmp/honorlineage/runtime/hl_wd_recover.sh
+426d0208ba5e9f0b4a5d22d0a5a3350f652985e69b75fe8afc9b2afa342344f5  /data/local/tmp/honorlineage/runtime/inner.sh
+a962b9b87f5ea17f486d3b6fda90c970626f61b184f813a438cdddfc5ca60afb  /data/local/tmp/honorlineage/runtime/prepare.sh
+e9d06a26b6b766a94d3226cf26f66e05117f8eab3a823bc4bc54520fb1cd81b8  /data/local/tmp/honorlineage/runtime/return.sh
+f21216e87c6b2de028d3d232eaa5c8c7ad36b3bf28d6101882d9089d5d2ab5ff  /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+28889537af2c0f2d72018f455cf967c0d2d912cea6bc28a7452c1d218ae027ab  /data/local/tmp/honorlineage/runtime/switch.sh
+36:HL_WATCHDOG_EXCEPTION_APPROVED=0
+--- hl state files ---
+total 4
+-rw-rw-rw- 1 root root 2 2026-12-29 18:23 bypass_charging
+ls: /data/local/tmp/honorlineage/.hl.lock: No such file or directory
+ls: /data/local/tmp/honorlineage/session_active: No such file or directory
+ls: /data/local/tmp/honorlineage/watchdog_active: No such file or directory
+--- crashlogs ---
+-rw-rw-rw- 1 root root  9046 2026-12-29 13:56 /data/local/tmp/honorlineage/crash_dmesg.log
+-rw-rw-rw- 1 root root  9416 2026-12-29 14:24 /data/local/tmp/honorlineage/crash_dmesg_20261229-142421.log
+-rw-rw-rw- 1 root root  9485 2026-12-29 14:59 /data/local/tmp/honorlineage/crash_dmesg_20261229-145914.log
+-rw-rw-rw- 1 root root  9612 2026-12-29 16:31 /data/local/tmp/honorlineage/crash_dmesg_20261229-163124.log
+-rw-rw-rw- 1 root root  9420 2026-12-29 18:23 /data/local/tmp/honorlineage/crash_dmesg_20261229-182312.log
+-rw-rw-rw- 1 root root 30170 2026-12-29 13:56 /data/local/tmp/honorlineage/crash_logcat_tail.log
+-rw-rw-rw- 1 root root 30965 2026-12-29 14:24 /data/local/tmp/honorlineage/crash_logcat_tail_20261229-142421.log
+-rw-rw-rw- 1 root root 30704 2026-12-29 14:59 /data/local/tmp/honorlineage/crash_logcat_tail_20261229-145914.log
+-rw-rw-rw- 1 root root 30682 2026-12-29 16:31 /data/local/tmp/honorlineage/crash_logcat_tail_20261229-163124.log
+-rw-rw-rw- 1 root root 30758 2026-12-29 18:23 /data/local/tmp/honorlineage/crash_logcat_tail_20261229-182312.log
+crash_count=10
+--- mounts/loops ---
+--- audit_lost ---
+audit_lost_unavailable
+--- audit_lost baseline (dmesg) ---
+[20146.508897] audit: audit_lost=20430 audit_rate_limit=5 audit_backlog_limit=64
+--- PC config hashes ---
+51675c6d5c48b3a4903578bddb7d9a83555015ae2c2b5b0dd2459c1b27163726  config.env
+51675c6d5c48b3a4903578bddb7d9a83555015ae2c2b5b0dd2459c1b27163726  config.env.example
+config.env:36:HL_WATCHDOG_EXCEPTION_APPROVED=0
+config.env.example:36:HL_WATCHDOG_EXCEPTION_APPROVED=0

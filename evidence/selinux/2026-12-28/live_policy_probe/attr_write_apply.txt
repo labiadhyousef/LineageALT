@@ -1,0 +1,2 @@
+NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["hl_launcher"], class: ["file"], perm: ["write"] })
+ATTR_WRITE_APPLY_RC=0

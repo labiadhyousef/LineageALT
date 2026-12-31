@@ -1,0 +1,14 @@
+=== hl_up retry8 runtime timeline (UTC) ===
+18:08:03Z  pre-snapshot captured (boot_id 0f2dcc01-c757-4cde-88c3-3ea89c748dd6, Enforcing, flag=0)
+18:07:32Z  pushed runtime/inner.sh 913d94c9... (mode 755, device hash matched)
+18:08:13Z  launched: adb -s [REDACTED_DEVICE_SERIAL] shell 'HL_WATCHDOG_EXCEPTION_APPROVED=1 /system/bin/sh /data/local/tmp/honorlineage/runtime/hl up' (rc 0)
+18:08:41Z  prepare.sh complete
+18:08:46Z  host framework stopped
+18:08:52Z  policy applied; transition verified; guest container launched; inner mounted BinderFS + pivoted
+18:08:53Z  inner FATAL at /dev/socket tmpfs mount (mounton denied); rc=1
+18:08:53Z  failsafe captured new crash logs
+18:08:56Z  failsafe auto-return started
+18:08:57Z  return.sh started
+18:09:05Z  return Gate A passed
+18:09:39Z  MagicOS 10 system_server restored in-place pid=26279
+18:10:56Z  post-state quick captured: boot_id unchanged, Enforcing, boot_completed=1, flash_locked=1, vbstate green, flag=0, crash_count=12

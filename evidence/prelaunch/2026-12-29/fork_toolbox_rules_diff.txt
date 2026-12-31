@@ -1,0 +1,22 @@
+--- /tmp/rules.before3.txt	2026-12-29 10:37:08.813649425 +0100
++++ LineageALT/runtime/selinux_rules.txt	2026-12-29 10:38:19.855587501 +0100
+@@ -1516,6 +1516,11 @@
+ allow hl_heartbeat hl_sh fd { use }
+ allow hl_heartbeat hl_heartbeat process { signal getsched getpgid setpgid share getattr }
+ allow hl_heartbeat hl_heartbeat fd { use }
++allow hl_launcher hl_launcher process { fork }
++allow hl_sh hl_sh process { fork }
++
++allow hl_launcher toolbox_exec file { getattr open read execute map execute_no_trans }
++allow hl_sh toolbox_exec file { getattr open read execute map execute_no_trans }
+ 
+ allow hl_launcher system_file file { read open getattr map execute }
+ allow hl_launcher system_lib_file file { read open getattr map execute }
+@@ -2697,6 +2702,7 @@
+ 
+ 
+ 
++
+ 
+ 
+ 

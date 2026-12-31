@@ -1,0 +1,14 @@
+=== hl_up retry9 runtime timeline (UTC) ===
+18:20:31Z  pre-snapshot captured (boot_id 0f2dcc01..., Enforcing, flag=0, crash_count=12, audit_lost=22421)
+18:20:50Z  pushed runtime/selinux_rules.txt 81f0a7a5... (device hash matched; inner/prepare/switch unchanged)
+18:21:04Z  launched: adb -s [REDACTED_DEVICE_SERIAL] shell 'HL_WATCHDOG_EXCEPTION_APPROVED=1 /system/bin/sh /data/local/tmp/honorlineage/runtime/hl up' (rc 0)
+18:21:40Z  prepare.sh complete
+18:21:45Z  host framework stopped
+18:21:51Z  policy applied; transition verified; guest launched; inner mounted BinderFS + pivoted
+18:21:52Z  inner passed binder and /dev/socket checks; printed mkdir permission warnings
+18:21:53Z  inner FATAL hl_guest_heartbeat missing (rc=1)
+18:21:53Z  failsafe captured new crash logs
+18:21:56Z  failsafe auto-return started; return.sh started
+18:22:04Z  return Gate A passed
+18:22:38Z  MagicOS 10 system_server restored in-place pid=8361
+18:26:54Z  post-state quick captured: boot_id unchanged, Enforcing, boot_completed=1, flash_locked=1, vbstate green, flag=0, crash_count=14

@@ -1,0 +1,105 @@
+=== PC-only retry19 preflight fix and audit checks (2026-12-30T13:39:25Z) ===
+scope: PC only. No device command, no push, no hl up, no reboot.
+No config change. No crash_* access. HANDOFF.md excluded from manifest.
+No git commit.
+
+Item 1 - stale guest heartbeat rotation (changed):
+- runtime/switch.sh now defines
+  WD_HEARTBEAT_FILE="$STAGE/data/local/tmp/honorlineage/guest_heartbeat".
+- prepare_watchdog_state now rotates an existing stale guest heartbeat with
+  rotate_to_prev (non-destructive .prev_* rename, collision-checked).
+- The early return when watchdog_active/watchdog.pid/watchdog_boot_id are
+  all absent was removed. A stale heartbeat with no watchdog markers now
+  rotates (the retry18 failure case).
+- Stale watchdog_failure rotation (with HL_WD_RESET_FAILURE=1) and stale
+  watchdog_active/watchdog.pid/watchdog_boot_id rotation stay unchanged.
+- Heartbeat rotation runs only after stale watchdog marker checks pass.
+  Symlink or non-regular heartbeat paths fail closed and are preserved.
+- hl_wd launch now uses --heartbeat-file "$WD_HEARTBEAT_FILE".
+- No deletion of crash_* logs or prior .prev_* files is added.
+
+Item 2 - review only, behavior unchanged in this round:
+- 45 s timeout: runtime/hl_wd_recover.sh still defaults
+  HL_WD_RETURN_TIMEOUT to 45 s, caps it at 50 s, runs
+  timeout -k 5 "$RETURN_TIMEOUT" /system/bin/sh runtime/return.sh, and
+  falls back to sync + reboot only after failure/timeout. native/hl_wd.c
+  still has the 60000 ms outer recovery timeout. No timeout or recovery
+  control-flow value was changed.
+- Retry18 marker handling as-is: switch.sh preflight blocks when
+  watchdog_failure exists without HL_WD_RESET_FAILURE=1. With =1,
+  prepare_watchdog_state rotates watchdog_failure. Existing
+  watchdog_active/watchdog.pid/watchdog_boot_id rotate only when the
+  owner pid is numeric and dead/stale. A leftover watchdog_boot_id with
+  no watchdog.pid (retry18 post-reboot state) still fails closed with
+  "watchdog owner is uncertain; preserving state"; the heartbeat is not
+  rotated in that failure path.
+- return.sh wd_lease_stop removes only watchdog.pid and watchdog_active;
+  it leaves watchdog_boot_id, watchdog_failure, .prev_* files, and
+  crash_* logs unchanged.
+
+Flagged separately, NOT changed in this patch:
+- The 45 s in-place return timeout is tight for real recovery. Retry18
+  recovery started at 14:04:24, return.sh started at 14:04:32 after
+  waiting for the switch lock, Gate A passed at 14:04:40, and the 45 s
+  timeout killed return at 14:05:10 before stock framework restore
+  finished. A fix needs separate approval.
+- Retry19 preflight still needs explicit handling for retry18's leftover
+  watchdog_boot_id (no watchdog.pid) and watchdog_failure markers unless
+  a separate approved code change relaxes that fail-closed gate.
+
+Changed source/test files and SHA-256:
+a7bab4b8735cf96ed5dc177c8c0fb3544eed1164a1dba1bce0e06a9ccee26be5  runtime/switch.sh
+1a56f8124245682c3cffad7720f153ec9f506a4c9ba2018b96b5e146ff4546c4  runtime/return.sh (unchanged)
+fe54c03c4a396611f24725bed1cf7a0e26f06c0d50076508bfff332e5db24d6b  runtime/hl_wd_recover.sh (unchanged)
+da3a503aa58a8e8fab4c5c0d3e71f7fb53d02fb69d7ded4bb837f73264743b24  patcher/tests/test_watchdog_lease.py
+48782bed606c31a2ef8e1a54d613144e8f18b9695029be342223eb5085c73e22  patcher/tests/test_guest_selinux.py
+75a799d900172c1497151eeac24c114ea351b57dcebe50c96ad1de20229d3776  local_sha256.txt
+51675c6d5c48b3a4903578bddb7d9a83555015ae2c2b5b0dd2459c1b27163726  config.env
+51675c6d5c48b3a4903578bddb7d9a83555015ae2c2b5b0dd2459c1b27163726  config.env.example
+
+Config guardrail:
+config.env:36:HL_WATCHDOG_EXCEPTION_APPROVED=0
+config.env.example:36:HL_WATCHDOG_EXCEPTION_APPROVED=0
+config.env and config.env.example hashes are unchanged.
+
+Regression tests added in patcher/tests/test_watchdog_lease.py:
+- test_prepare_watchdog_state_rotates_stale_heartbeat_without_markers
+- test_prepare_watchdog_state_rotates_heartbeat_with_stale_markers
+- test_prepare_watchdog_state_blocks_failure_without_reset
+- test_prepare_watchdog_state_refuses_boot_marker_without_pid
+- test_prepare_watchdog_state_preserves_heartbeat_when_watchdog_live
+- test_prepare_watchdog_state_rejects_symlink_heartbeat
+- test_recover_script_default_timeout_is_strictly_under_60s
+  (now asserts exact current values: default 45 s, cap 50 s, -k 5)
+- test_recover_script_skips_reboot_when_return_succeeds
+- test_return_wd_lease_stop_removes_only_active_and_pid
+- test_switch_integration_requires_feed_command_and_lease
+  (now asserts WD_HEARTBEAT_FILE and heartbeat rotation before wd start)
+
+Existing test updated in patcher/tests/test_guest_selinux.py:
+- test_guest_heartbeat_paths_match_across_switch_and_inner now checks the
+  WD_HEARTBEAT_FILE definition and launch argument.
+
+Check results:
+- sh -n runtime/switch.sh: OK
+- sha256sum -c local_sha256.txt:
+  runtime/switch.sh: OK
+  runtime/selinux_rules.txt: OK
+  config.env: OK
+  config.env.example: OK
+  runtime/hl: OK
+  runtime/prepare.sh: OK
+  runtime/inner.sh: OK
+  runtime/return.sh: OK
+  rc=0
+- python3 -m unittest discover -s patcher/tests -v:
+  Ran 91 tests in 11.859s
+  OK
+  rc=0
+
+Manifest notes:
+- Existing manifest had 344 lines; prefix SHA-256 of lines 1-344 before
+  append was 5e354c893e05ae039887e774b92b4e4ab88661e261e81fc493192da89fd8b963.
+- This evidence file is appended as manifest line 345; HANDOFF.md is not in
+  any manifest.
+- Device files are not updated. No device command was run.

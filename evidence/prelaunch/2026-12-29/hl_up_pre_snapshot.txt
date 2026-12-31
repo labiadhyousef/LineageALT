@@ -1,0 +1,83 @@
+=== date ===
+2026-12-29T10:20:12Z
+=== id ===
+uid=0(root) gid=0(root) groups=0(root),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r),1078(ext_data_rw),1079(ext_obb_rw),3001(net_bt_admin),3002(net_bt),3003(inet),3006(net_bw_stats),3009(readproc),3011(uhid),3012(readtracefs) context=u:r:ksu:s0
+=== boot_id ===
+e0ddbf0e-0742-4044-8fe9-e3a588609526
+=== getenforce ===
+Enforcing
+=== pids ===
+zygote64=1439
+zygote=1440
+system_server=2422
+netd=1438
+surfaceflinger=1704
+=== mounts matching hl_ or binderfs ===
+167 42 0:31 / /dev/binderfs rw,relatime shared:36 - binder binder rw,max=1048576,stats=global
+=== losetup ===
+/dev/block/loop41: [65050]:784567 (), offset 8192, sizelimit 274432
+/dev/block/loop40: [65038]:79035505 (), offset 4096, sizelimit 84344832
+/dev/block/loop39: [65038]:79032192 (), offset 4096, sizelimit 40460288
+/dev/block/loop38: [65038]:79034240 (), offset 4096, sizelimit 11628544
+/dev/block/loop37: [65050]:790284 (), offset 8192, sizelimit 14307328
+/dev/block/loop36: [65038]:79031612 (), offset 4096, sizelimit 28086272
+/dev/block/loop35: [65050]:787497 (), offset 8192, sizelimit 11370496
+/dev/block/loop34: [65050]:763746 (), offset 8192, sizelimit 30760960
+/dev/block/loop33: [65038]:79041087 (), offset 8192, sizelimit 2273280
+/dev/block/loop32: [65050]:755361 (), offset 8192, sizelimit 905216
+/dev/block/loop31: [65050]:882426 (), offset 8192, sizelimit 31723520
+/dev/block/loop30: [65050]:897265 (), offset 8192, sizelimit 1196032
+/dev/block/loop29: [65039]:2693703 (), offset 4096, sizelimit 274432
+/dev/block/loop28: [65050]:864489 (), offset 8192, sizelimit 5308416
+/dev/block/loop27: [65050]:896444 (), offset 8192, sizelimit 28729344
+/dev/block/loop26: [65050]:595448 (), offset 8192, sizelimit 856064
+/dev/block/loop25: [65050]:865116 (), offset 8192, sizelimit 8011776
+/dev/block/loop24: [65050]:889752 (), offset 8192, sizelimit 33660928
+/dev/block/loop23: [65050]:775569 (), offset 8192, sizelimit 23269376
+/dev/block/loop22: [65038]:79038976 (), offset 8192, sizelimit 7901184
+/dev/block/loop21: [65038]:79034446 (), offset 14644, sizelimit 43520000
+/dev/block/loop20: [65050]:781508 (), offset 8192, sizelimit 5718016
+/dev/block/loop19: [65050]:779071 (), offset 8192, sizelimit 8278016
+/dev/block/loop18: [65050]:883867 (), offset 8192, sizelimit 21417984
+/dev/block/loop17: [65050]:666775 (), offset 8192, sizelimit 7376896
+/dev/block/loop16: [65050]:881275 (), offset 8192, sizelimit 3461120
+/dev/block/loop3: [65038]:79034240 (), offset 4096, sizelimit 11628544
+/dev/block/loop7: [65038]:79035472 (), offset 4096, sizelimit 274432
+/dev/block/loop6: [65038]:79034422 (), offset 4096, sizelimit 1286144
+/dev/block/loop8: [65039]:119 (), offset 4096, sizelimit 274432
+/dev/block/loop5: [65038]:79032046 (), offset 4096, sizelimit 655360
+/dev/block/loop11: [65050]:884080 (), offset 8192, sizelimit 4440064
+/dev/block/loop1: [65038]:79037661 (), offset 8192, sizelimit 856064
+/dev/block/loop0: [65038]:79034446 (), offset 14644, sizelimit 43520000
+/dev/block/loop14: [65038]:79041280 (), offset 4096, sizelimit 4796416
+/dev/block/loop4: [65050]:880375 (), offset 8192, sizelimit 44544000
+/dev/block/loop10: [65038]:79032814 (), offset 4096, sizelimit 42168320
+/dev/block/loop13: [72]:43340800 (), offset 4096, sizelimit 17055744
+/dev/block/loop12: [65050]:888803 (), offset 8192, sizelimit 17174528
+/dev/block/loop9: [65050]:781978 (), offset 8192, sizelimit 6684672
+/dev/block/loop2: [65038]:79032192 (), offset 4096, sizelimit 40460288
+/dev/block/loop15: [65038]:79035480 (), offset 4096, sizelimit 1339392
+=== hl processes ===
+none
+=== watchdog markers ===
+=== host_backup ===
+total 10
+drwxr-xr-x  2 root root 3452 2026-12-28 12:03 .
+drwxr-xr-x 12 root root 3452 2026-12-28 18:30 ..
+-rw-rw-rw-  1 root root   10 2026-12-28 18:30 orig_selinux
+=== rules sha ===
+ca8c0db778362789e3f26726eab4ad9c649ec97e04df00526bfa3edd07c3fdee  /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+=== runtime script hashes ===
+65f01de76087a4e962e7ac3fb1058c5c849c3288a2b95d2f88d4095d9ec57b1f  /data/local/tmp/honorlineage/runtime/hl
+86e3e47f186aee16f3afc0f4f76c84a92efeb1512f67acb669dab5a6cbd1b753  /data/local/tmp/honorlineage/runtime/switch.sh
+1f9f0ec3a1b6b2e7cde5b867e3fcb34ba19df8820683e790c3fc69981161a9bc  /data/local/tmp/honorlineage/runtime/prepare.sh
+99a2a701f0b220234c0f43a1799a14d662bcbb27f3d9474e5e8317916f788796  /data/local/tmp/honorlineage/runtime/inner.sh
+aac02053efcfe7cd16ea09772f920591745c8c12b6fd6f1d825ae6777a31c3c6  /data/local/tmp/honorlineage/runtime/return.sh
+fe54c03c4a396611f24725bed1cf7a0e26f06c0d50076508bfff332e5db24d6b  /data/local/tmp/honorlineage/runtime/hl_wd_recover.sh
+c609adc4287c2acc1270684b23e3bea03536df7318b4f648355489b7a6d45ff6  /data/local/tmp/honorlineage/runtime/hl_charge.sh
+8cfa679858b67efbbb2ce660873b033b21e3372b827eb88eadbd21063cc6f8d6  /data/local/tmp/honorlineage/runtime/hl_menu.sh
+=== config flag ===
+36:HL_WATCHDOG_EXCEPTION_APPROVED=0
+=== out hl_wd / hl_rt_kick ===
+-rwxr-xr-x 1 root root u:object_r:shell_data_file:s0  888576 2026-12-28 12:29 /data/local/tmp/honorlineage/out/hl_rt_kick
+-rwxr-xr-x 1 root root u:object_r:shell_data_file:s0  894784 2026-12-28 21:31 /data/local/tmp/honorlineage/out/hl_wd

@@ -1,0 +1,2 @@
+u:object_r:hl_guest_enter_exec:s0 /dev/hl_selinux_check/hl_guest_enter
+LABEL_RC=0

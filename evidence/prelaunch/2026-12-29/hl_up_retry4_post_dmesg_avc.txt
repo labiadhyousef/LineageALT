@@ -1,0 +1,21 @@
+337:[32m[ 3537.510736] [33maudit[0m: audit_lost=9884 audit_rate_limit=5 audit_backlog_limit=64
+652:[32m[ 3538.867215] [33maudit[0m: audit_lost=9893 audit_rate_limit=5 audit_backlog_limit=64
+722:[32m[ 3539.940232] [33maudit[0m: audit_lost=9902 audit_rate_limit=5 audit_backlog_limit=64
+762:[32m[ 3540.950193] [33maudit[0m: audit_lost=9916 audit_rate_limit=5 audit_backlog_limit=64
+780:[32m[ 3542.133187] [33maudit[0m: audit_lost=9927 audit_rate_limit=5 audit_backlog_limit=64
+807:[32m[ 3543.145203] [33maudit[0m: audit_lost=9930 audit_rate_limit=5 audit_backlog_limit=64
+834:[32m[ 3544.181497] [33maudit[0m: audit_lost=9935 audit_rate_limit=5 audit_backlog_limit=64
+871:[32m[ 3545.756928] [33maudit[0m: audit_lost=9938 audit_rate_limit=5 audit_backlog_limit=64
+914:[32m[ 3546.761796] [33maudit[0m: audit_lost=9946 audit_rate_limit=5 audit_backlog_limit=64
+1209:[32m[ 3549.875891] [33mSELinux[31m: avc:  denied  { find } for pid=10410 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+1214:[32m[ 3550.175109] [33mSELinux[31m: avc:  denied  { find } for pid=10410 uid=1000 name=vendor.honor.hardware.iawareperf.IUniPerfAidlInterface/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+1224:[32m[ 3550.445025] [33maudit[0m: audit_lost=9947 audit_rate_limit=5 audit_backlog_limit=64
+1234:[32m[ 3550.496526] [33mSELinux[31m: avc:  denied  { find } for pid=10410 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+1585:[32m[ 3562.082801] [33maudit[0m: audit_lost=9951 audit_rate_limit=5 audit_backlog_limit=64
+1670:[32m[ 3567.614181] [33maudit[0m: audit_lost=9953 audit_rate_limit=5 audit_backlog_limit=64
+1840:[32m[ 3576.184687] [33mSELinux[31m: avc:  denied  { find } for pid=10410 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+2068:[32m[ 3579.219289] [33mSELinux[31m: avc:  denied  { find } for pid=10410 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+2315:[32m[ 3597.413538] [33mSELinux[31m: avc:  denied  { find } for pid=10410 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+2349:[32m[ 3601.058606] [33maudit[0m: audit_lost=10384 audit_rate_limit=5 audit_backlog_limit=64
+2427:[32m[ 3604.366549] [33maudit[0m: audit_lost=10394 audit_rate_limit=5 audit_backlog_limit=64
+2483:[32m[ 3608.295515] [33maudit[0m: audit_lost=10399 audit_rate_limit=5 audit_backlog_limit=64

@@ -1,0 +1,20 @@
+--- /tmp/prepare.before5.sh	2026-12-29 12:05:35.905501737 +0100
++++ LineageALT/runtime/prepare.sh	2026-12-29 12:06:21.486723936 +0100
+@@ -1596,7 +1596,7 @@
+ cp -f "$BB" "$GDATA/local/hlbin/busybox" || die "copy busybox to $GDATA/local/hlbin/busybox failed"
+ chmod 0700 "$GDATA/local/hlbin/busybox"
+ chown 0:0 "$GDATA/local/hlbin/busybox" 2>/dev/null || true
+-chcon u:object_r:system_file:s0 "$GDATA/local/hlbin/busybox" 2>/dev/null || true
++chcon u:object_r:toolbox_exec:s0 "$GDATA/local/hlbin/busybox" 2>/dev/null || true
+ 
+ if [ -f "$RT/hl_charge.sh" ]; then
+   cp -f "$RT/hl_charge.sh" "$GDATA/local/hlbin/hl_charge" || die "copy hl_charge to $GDATA/local/hlbin/hl_charge failed"
+@@ -1949,7 +1949,7 @@
+ chcon u:object_r:install_data_file:s0 "$GDATA/misc/installd" 2>/dev/null || true
+ chcon u:object_r:vold_data_file:s0 "$GDATA/misc/vold" 2>/dev/null || true
+ [ -f "$GDATA/local/hlbin/susfs_ctl" ] && chcon u:object_r:system_file:s0 "$GDATA/local/hlbin/susfs_ctl" 2>/dev/null || true
+-chcon u:object_r:system_file:s0 "$GDATA/local/hlbin/busybox" 2>/dev/null || true
++chcon u:object_r:toolbox_exec:s0 "$GDATA/local/hlbin/busybox" 2>/dev/null || true
+ [ -f "$GDATA/local/hlbin/hl_charge" ] && chcon u:object_r:system_file:s0 "$GDATA/local/hlbin/hl_charge" 2>/dev/null || true
+ chown 2000:2000 "$GDATA/local/tmp" 2>/dev/null || true
+ chmod 0771 "$GDATA/local/tmp" 2>/dev/null || true

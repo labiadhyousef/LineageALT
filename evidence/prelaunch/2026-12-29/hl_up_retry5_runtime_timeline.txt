@@ -1,0 +1,34 @@
+=== hl_up retry5 runtime timeline (device local time) ===
+--- key switch/failsafe/return lines ---
+[14:58:33] [switch] SELinux policy preflight passed (strict parse)
+[14:58:33] [switch] Running prepare.sh...
+[prepare] PREBAKED mode: verified prebuilt images in /data/prebuild
+[prepare] Verifying SHA-256 manifest...
+[prepare] Mounted system.raw on /data/local/tmp/honorlineage/rootfs via /dev/block/loop42 (ro)
+[prepare] Mounted guest apex.raw (ext4 ro) on /data/local/tmp/honorlineage/rootfs/apex via /dev/block/loop43
+[prepare] Bound host /product/apex -> /data/local/tmp/honorlineage/rootfs/system/product/apex (ro)
+[prepare] Bound host NetworkStackGoogle -> /data/local/tmp/honorlineage/rootfs/system/priv-app/NetworkStack (ro)
+[prepare] Bound host CaptivePortalLoginGoogle -> /data/local/tmp/honorlineage/rootfs/system/app/CaptivePortalLogin (ro)
+[prepare] PREBAKED: using prebaked system_ext apex; skipping host /system_ext/apex bind (ro bind rprivate EINVAL)
+[prepare] Mounted prebuilt system_ext.raw (ext4 ro) on /data/local/tmp/honorlineage/rootfs/system/system_ext via /dev/block/loop44
+[prepare] prepare.sh completed cleanly.
+[14:59:02] [switch] prepare.sh complete: staging rootfs mounted and verified
+[14:59:07] [switch] Stopping host framework (guest_audio=0 guest_camera=0 guest_media=0)...
+[14:59:11] [switch] Snapshotting quiescent host credential state...
+[14:59:14] [switch] Synced memory-only ro.build.version.sdk_full=35.0
+[14:59:14] [switch] Launching guest LineageOS 23.2 container (inner.sh, HL_FORCE_JIT_ZYGOTE=1)...
+[14:59:14] [switch] Applied SELinux policy rules from /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+[14:59:14] [switch] Verified hl_guest_enter transition (hl_launcher enforcing)
+[14:59:14] [switch] Guest container launched. Logs: /data/local/tmp/honorlineage/guest_boot.log
+[14:59:14] [failsafe] inner.sh exited (rc=1)
+[14:59:15] [failsafe] New crash captures: /data/local/tmp/honorlineage/crash_dmesg_20261229-145914.log /data/local/tmp/honorlineage/crash_logcat_tail_20261229-145914.log
+[14:59:18] [failsafe] Auto-returning to MagicOS 10 in-place...
+[14:59:18] [return] Starting return to MagicOS 10 (inplace=1, guest_only=0)...
+[14:59:19] [return] Killed 0 guest process(es) in pass 1
+[14:59:22] [return] Killed 0 guest process(es) in pass 2
+[14:59:26] [return] Restored normal charging & stock speed defaults (hl_charge.sh)
+[14:59:26] [return] In-place Gate A passed. Restarting MagicOS 10 framework...
+[15:00:00] [return] MagicOS 10 system_server restored in-place (pid=28602).
+--- guest_boot.log ---
+[inner] Pivoting root to /data/local/tmp/honorlineage/rootfs...
+[inner] FATAL: private BinderFS mount failed; refusing guest boot

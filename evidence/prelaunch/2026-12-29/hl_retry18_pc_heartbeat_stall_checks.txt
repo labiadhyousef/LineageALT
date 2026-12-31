@@ -1,0 +1,79 @@
+=== PC-only retry18 preflight fix checks (2026-12-30T12:53:50Z) ===
+scope: PC only. No device command, no push, no hl up, no reboot.
+No config change. No crash_* access. HANDOFF.md excluded from manifest.
+
+Root cause 1 - guest heartbeat path mismatch:
+- Guest writer path: /data/local/tmp/honorlineage/guest_heartbeat
+- Host staging equivalent (guest /data is $STAGE/data):
+  $STAGE/data/local/tmp/honorlineage/guest_heartbeat
+- switch.sh had watched $STAGE/guest_heartbeat, so hl_wd always saw
+  hb_age_ms=-1 and recovered after the 120 s start deadline.
+- Fix: runtime/switch.sh now passes
+  --heartbeat-file "$STAGE/data/local/tmp/honorlineage/guest_heartbeat".
+- No doubled guest path: inner.sh still passes
+  --heartbeat-file /data/local/tmp/honorlineage/guest_heartbeat.
+
+Root cause 2 - shell blocked in rt_sigsuspend after servicemanager start:
+- kill -0 requires SELinux process:signull, not process:signal, when the
+  sender lacks CAP_KILL. The guest policy generator granted signal but not
+  signull, so kill -0 "$SM_PID" failed while servicemanager was alive.
+- inner.sh then entered the new wait "$SM_PID" fallback block. wait blocked
+  on the live servicemanager, so the shell sat in rt_sigsuspend and never
+  launched hwservicemanager.
+- Fix 1: scripts/gen_guest_selinux.py now grants signull with the existing
+  cross-domain process permissions:
+  allow <src> <dst> process { signal signull getsched getpgid setpgid share getattr }
+  Regenerated runtime/selinux_rules.txt (2658 lines, 400 signull process rules).
+- Fix 2: runtime/inner.sh adds wait_dead_child() which checks
+  /proc/<pid>/status State and only calls wait for a gone/zombie child. A live
+  pid returns 125 so servicemanager/hwservicemanager startup checks fail fast
+  with a clear FATAL line instead of blocking forever.
+
+Changed source/runtime files and SHA-256:
+47951505f1df19f3852c216a56f066868c46cd950ca5ddc5b8f7d454a4483af4  runtime/switch.sh
+d0132925373c7102e97402a3afb8fc35b8b6e45c5e6a89a8501739a4f8942996  runtime/selinux_rules.txt
+887afd0e7be3514ec9fa79e46bd5a9a9764a0e47a7b0a8b67f168881aad6fa30  runtime/inner.sh
+6c8641ce248ec55c072dd8fdfa4e002498117be2d175b2f7e20c3610b4dbdb0b  scripts/gen_guest_selinux.py
+3c07a35a12d6c5ed07312384b8d8dde07af51d31c1944d6493ab39ab81073963  patcher/tests/test_guest_selinux.py
+3dc8154a2988a5b5724d94c45a84069ee6862b3d957ceae748a74375ffdcfee7  local_sha256.txt
+51675c6d5c48b3a4903578bddb7d9a83555015ae2c2b5b0dd2459c1b27163726  config.env
+51675c6d5c48b3a4903578bddb7d9a83555015ae2c2b5b0dd2459c1b27163726  config.env.example
+
+Config guardrail:
+config.env:36:HL_WATCHDOG_EXCEPTION_APPROVED=0
+config.env.example:36:HL_WATCHDOG_EXCEPTION_APPROVED=0
+config.env and config.env.example hashes are unchanged.
+
+Regression tests added in patcher/tests/test_guest_selinux.py:
+- test_process_rules_allow_signull_for_liveness_checks
+- test_guest_heartbeat_paths_match_across_switch_and_inner
+- test_startup_liveness_failure_never_waits_on_live_daemon
+
+Check results:
+- python3 scripts/gen_guest_selinux.py --append:
+  Updated [REDACTED_HOME_PATH]/honor_lineageos/LineageALT/runtime/selinux_rules.txt with 2658 guest lines
+- python3 scripts/gen_guest_selinux.py --check:
+  OK: 2658 lines, 20 domains, all enforced (host policy checked)
+- sha256sum -c local_sha256.txt:
+  runtime/switch.sh: OK
+  runtime/selinux_rules.txt: OK
+  config.env: OK
+  config.env.example: OK
+  runtime/hl: OK
+  runtime/prepare.sh: OK
+  runtime/inner.sh: OK
+  runtime/return.sh: OK
+  rc=0
+- python3 -m unittest discover -s patcher/tests -v:
+  Ran 83 tests in 12.717s
+  OK
+  rc=0
+
+Manifest notes:
+- Lines 1-342 prefix SHA-256 remains
+  d4ae0297a4095f775722039017de8a59c67f14830ecc401d1fc2db487cc427e0.
+- Line 343 remains hl_retry17_pc_servicemanager_policy_checks.txt hash
+  3f397f5fe116154da4ced7d6bb68ea78eb2a3edab017eadca131eb1260efd5dc.
+- This evidence file is appended as manifest line 344; HANDOFF.md is not in
+  any manifest.
+- Device files in retry17 remain old; no device update was made.

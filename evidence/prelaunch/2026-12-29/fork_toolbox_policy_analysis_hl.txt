@@ -1,0 +1,10 @@
+cap_hl: [['chown', 'dac_override', 'fowner', 'setpcap', 'sys_admin', 'sys_nice']]
+cap_zygote: [['chown', 'dac_override', 'dac_read_search', 'fowner', 'setgid', 'setuid']]
+setcur_eq_dyn: True
+fork_hl: [('hl_launcher', 'hl_launcher', ['dyntransition', 'fork', 'getattr', 'getcap', 'getpgid', 'getsched', 'setcap', 'setcurrent', 'setpgid', 'share', 'signal', 'transition']), ('hl_sh', 'hl_sh', ['fork', 'getattr', 'getpgid', 'getsched', 'setpgid', 'share', 'signal'])]
+toolbox_hl: [('hl_sh', ['execute', 'execute_no_trans', 'getattr', 'map', 'open', 'read']), ('hl_launcher', ['execute', 'execute_no_trans', 'getattr', 'map', 'open', 'read'])]
+system_file_exec_notrans_hl: []
+binder_nonhl: []
+sm_other: []
+vold_service: [('vold', 'vold_service', 'service_manager', ['add', 'find']), ('system_server', 'vold_service', 'service_manager', ['find']), ('update_verifier', 'vold_service', 'service_manager', ['find']), ('vdc', 'vold_service', 'service_manager', ['find']), ('gsid', 'vold_service', 'service_manager', ['find']), ('apexd', 'vold_service', 'service_manager', ['find'])]
+hl_to_host: []

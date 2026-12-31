@@ -1,0 +1,7 @@
+date=2026-12-29T10:48:13Z
+--- hl_launcher staged ksu_file busybox version
+/system/bin/sh: /data/local/tmp/honorlineage/data/adb/ksu/bin/busybox: inaccessible or not found
+LAUNCHER_KSUFILE_BB_RC=127
+--- hl_sh staged ksu_file busybox version
+/system/bin/sh: /data/local/tmp/honorlineage/data/adb/ksu/bin/busybox: inaccessible or not found
+SH_KSUFILE_BB_RC=127

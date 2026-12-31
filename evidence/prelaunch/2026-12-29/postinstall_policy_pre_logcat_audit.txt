@@ -1,0 +1,26 @@
+=== pre-apply logcat audit snapshot ===
+date_utc=2026-12-29T12:45:59Z
+--- logcat AVC denied count ---
+6
+--- all logcat AVC denied lines ---
+12-29 13:43:45.599 14266 14266 W com.facebook.appmanager: type=1400 audit(0.0:7232): avc:  denied  { read } for  comm=5369676E616C2043617463686572 name="com.facebook.appmanager" dev="dm-26" ino=3057 scontext=u:r:untrusted_app:s0:c177,c256,c512,c768 tcontext=u:object_r:user_profile_data_file:s0 tclass=dir permissive=0
+12-29 13:43:45.771  1127  1127 W binder:1127_9: type=1400 audit(0.0:7233): avc:  denied  { getattr } for  path="/proc/13943/cmdline" dev="proc" ino=227849 scontext=u:r:keystore:s0 tcontext=u:r:untrusted_app:s0:c10,c257,c512,c768 tclass=file permissive=0
+12-29 13:43:45.779  1127  1127 W binder:1127_9: type=1400 audit(0.0:7234): avc:  denied  { getattr } for  path="/proc/13943/cmdline" dev="proc" ino=227849 scontext=u:r:keystore:s0 tcontext=u:r:untrusted_app:s0:c10,c257,c512,c768 tclass=file permissive=0
+12-29 13:43:45.783  1127  1127 W binder:1127_9: type=1400 audit(0.0:7235): avc:  denied  { getattr } for  path="/proc/13943/cmdline" dev="proc" ino=227849 scontext=u:r:keystore:s0 tcontext=u:r:untrusted_app:s0:c10,c257,c512,c768 tclass=file permissive=0
+12-29 13:43:45.799  1127  1127 W binder:1127_9: type=1400 audit(0.0:7236): avc:  denied  { getattr } for  path="/proc/13943/cmdline" dev="proc" ino=227849 scontext=u:r:keystore:s0 tcontext=u:r:untrusted_app:s0:c10,c257,c512,c768 tclass=file permissive=0
+12-29 13:43:45.807  1127  1127 W binder:1127_9: type=1400 audit(0.0:7237): avc:  denied  { getattr } for  path="/proc/13943/cmdline" dev="proc" ino=227849 scontext=u:r:keystore:s0 tcontext=u:r:untrusted_app:s0:c10,c257,c512,c768 tclass=file permissive=0
+--- all logcat audit_lost lines ---
+--- audit-related /proc and /sys paths (read-only listing) ---
+total 0
+-r--r--r-- 1 root root 0 1970-01-01 01:00 cache_stats
+-rw-r--r-- 1 root root 0 1970-01-01 01:00 cache_threshold
+-r--r--r-- 1 root root 0 1970-01-01 01:00 hash_stats
+lookups hits misses allocations reclaims frees
+2184729 2153114 31615 33187 30283 73708
+2486937 2448314 38623 39938 38581 66333
+1773461 1748843 24618 25678 24368 27199
+2707770 2674177 33593 35058 33663 36287
+1468028 1436803 31225 32289 31073 66420
+1633748 1597308 36440 37864 37293 68322
+5000379 4880119 120260 124192 119132 35557
+4740004 4654840 85164 89662 82871 43533

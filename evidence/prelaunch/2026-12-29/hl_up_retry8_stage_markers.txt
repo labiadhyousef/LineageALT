@@ -1,0 +1,19 @@
+=== hl_up retry8 stage markers ===
+Read from switch.log new lines + hl_switch.log + guest_boot.log + return.log.
+Launch command UTC: 2026-12-29T18:08:13Z (19:08:13 CET local).
+
+19:08:13 local  SELinux policy preflight passed (strict parse); prepare.sh started
+19:08:41 local  prepare.sh complete: staging rootfs mounted and verified (loops 42/43/44)
+19:08:46 local  Stopping host framework (guest_audio=0 guest_camera=0 guest_media=0)
+19:08:50 local  Snapshotting quiescent host credential state
+19:08:52 local  Launching guest LineageOS 23.2 container (inner.sh, HL_FORCE_JIT_ZYGOTE=1)
+19:08:52 local  Applied SELinux policy rules; verified hl_guest_enter transition (hl_launcher enforcing)
+19:08:52 local  Guest container launched
+19:08:52 local  inner: Mounting private BinderFS before domain transition...
+19:08:52 local  inner: Pivoting root to /data/local/tmp/honorlineage/rootfs...
+19:08:53 local  inner: FATAL: private /dev/socket tmpfs mount failed; refusing guest boot (rc=1)
+19:08:53 local  failsafe captured crash_dmesg_20261229-190853.log / crash_logcat_tail_20261229-190853.log
+19:08:56 local  failsafe: Auto-returning to MagicOS 10 in-place
+19:08:57 local  return started
+19:09:05 local  return Gate A passed; restarting MagicOS 10 framework
+19:09:39 local  MagicOS 10 system_server restored in-place (pid=26279)

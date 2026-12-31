@@ -1,0 +1,200 @@
+=== return.log ===
+[11:23:12] [return] Starting return to MagicOS 10 (inplace=1, guest_only=0)...
+[11:23:13] [return] Killed 0 guest process(es) in pass 1
+[11:23:15] [return] Killed 0 guest process(es) in pass 2
+[11:23:18] [return] Restored normal charging & stock speed defaults (hl_charge.sh)
+[11:23:18] [return] In-place Gate A passed. Restarting MagicOS 10 framework...
+[11:23:25] [return] MagicOS 10 system_server restored in-place (pid=16279).
+=== watchdog_status ===
+state=STOPPED reason=signal hb_age_ms=missing lease=yes feed_interval_ms=5000 start_deadline_ms=120000
+=== watchdog.log ===
+[hl_wd 11574414] start lease=/data/local/tmp/honorlineage/host_backup/watchdog_active heartbeat=/data/local/tmp/honorlineage/data/local/tmp/honorlineage/guest_heartbeat feed_cmd=/data/local/tmp/honorlineage/out/hl_rt_kick dry_run=0
+[hl_wd 11574436] feed ok
+[hl_wd 11574436] alive hb_age_ms=-1 lease=yes last_feed=11574415
+[hl_wd 11579441] feed ok
+[hl_wd 11579441] alive hb_age_ms=-1 lease=yes last_feed=11579420
+[hl_wd 11584484] feed ok
+[hl_wd 11584484] alive hb_age_ms=-1 lease=yes last_feed=11584463
+[hl_wd 11585987] stop signal; exiting cleanly (no recovery)
+=== crash_dmesg.log tail ===
+[11582.126273] KernelSU: class memfd_file does not exist
+[11582.126274] KernelSU: sepol: cmd #118 failed, cmd=1 subcmd=1.
+[11582.126276] KernelSU: class memfd_file does not exist
+[11582.126277] KernelSU: sepol: cmd #119 failed, cmd=1 subcmd=1.
+[11582.126278] KernelSU: class memfd_file does not exist
+[11582.126279] KernelSU: sepol: cmd #120 failed, cmd=1 subcmd=1.
+[11582.126281] KernelSU: class memfd_file does not exist
+[11582.126282] KernelSU: sepol: cmd #121 failed, cmd=1 subcmd=1.
+[11582.126284] KernelSU: class memfd_file does not exist
+[11582.126285] KernelSU: sepol: cmd #123 failed, cmd=1 subcmd=1.
+[11582.126287] KernelSU: class memfd_file does not exist
+[11582.126288] KernelSU: sepol: cmd #124 failed, cmd=1 subcmd=1.
+[11582.126289] KernelSU: class memfd_file does not exist
+[11582.126290] KernelSU: sepol: cmd #125 failed, cmd=1 subcmd=1.
+[11582.126291] KernelSU: class memfd_file does not exist
+[11582.126293] KernelSU: sepol: cmd #126 failed, cmd=1 subcmd=1.
+[11582.126294] KernelSU: class memfd_file does not exist
+[11582.126295] KernelSU: sepol: cmd #127 failed, cmd=1 subcmd=1.
+[11582.126297] KernelSU: target type magisk does not exist
+[11582.126298] KernelSU: sepol: cmd #128 failed, cmd=1 subcmd=1.
+[11582.126299] KernelSU: target type magisk does not exist
+[11582.126300] KernelSU: sepol: cmd #129 failed, cmd=1 subcmd=1.
+[11582.126301] KernelSU: target type magisk does not exist
+[11582.126302] KernelSU: sepol: cmd #130 failed, cmd=1 subcmd=1.
+[11582.126303] KernelSU: target type magisk does not exist
+[11582.126305] KernelSU: sepol: cmd #131 failed, cmd=1 subcmd=1.
+[11582.126306] KernelSU: target type magisk does not exist
+[11582.126307] KernelSU: sepol: cmd #132 failed, cmd=1 subcmd=1.
+[11582.126312] KernelSU: class memfd_file does not exist
+[11582.126313] KernelSU: sepol: cmd #139 failed, cmd=1 subcmd=1.
+[11582.126314] KernelSU: class memfd_file does not exist
+[11582.126315] KernelSU: sepol: cmd #140 failed, cmd=1 subcmd=1.
+[11582.126317] KernelSU: class memfd_file does not exist
+[11582.126318] KernelSU: sepol: cmd #141 failed, cmd=1 subcmd=1.
+[11582.126319] KernelSU: class memfd_file does not exist
+[11582.126320] KernelSU: sepol: cmd #142 failed, cmd=1 subcmd=1.
+[11582.126321] KernelSU: class memfd_file does not exist
+[11582.126322] KernelSU: sepol: cmd #143 failed, cmd=1 subcmd=1.
+[11582.126340] KernelSU: Type hl_launcher already exists
+[11582.126387] KernelSU: Type hl_zygote already exists
+[11582.126402] KernelSU: Type hl_sys_srv_start already exists
+[11582.126411] KernelSU: Type hl_sys_srv already exists
+[11582.126418] KernelSU: Type hl_isolated_app already exists
+[11582.126425] KernelSU: Type hl_app already exists
+[11582.126431] KernelSU: Type hl_servicemanager already exists
+[11582.126438] KernelSU: Type hl_hwservicemanager already exists
+[11582.126445] KernelSU: Type hl_vold already exists
+[11582.126452] KernelSU: Type hl_installd already exists
+[11582.126458] KernelSU: Type hl_surfaceflinger already exists
+[11582.126465] KernelSU: Type hl_bootanim already exists
+[11582.126471] KernelSU: Type hl_wificond already exists
+[11582.126477] KernelSU: Type hl_idmap2d already exists
+[11582.126483] KernelSU: Type hl_artd already exists
+[11582.126489] KernelSU: Type hl_audioserver already exists
+[11582.126496] KernelSU: Type hl_cameraserver already exists
+[11582.126503] KernelSU: Type hl_mediaserver already exists
+[11582.126509] KernelSU: Type hl_sh already exists
+[11582.126516] KernelSU: Type hl_heartbeat already exists
+[11582.126522] KernelSU: Type hl_system_service already exists
+[11582.126529] KernelSU: Type hl_system_hwservice already exists
+[11582.126536] KernelSU: Type hl_guest_enter_exec already exists
+[11582.126548] KernelSU: Type hl_heartbeat_exec already exists
+[11582.150992] KernelSU: ksu fd released
+[11582.338682] cpuload_freeze: cpuset lowload
+[11582.433627] init 24: Untracked pid 15151 exited with status 0
+[11582.433664] init 24: Untracked pid 15151 did not have an associated service entry and will not be reaped
+[11582.615351] init 24: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 1016 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[11582.632574] SELinux: Multiple same specifications for vendor.qti.gnss.ILocAidlGnss/default.
+[11582.637277] SELinux: SELinux: Loaded service context from:
+[11582.637464] SELinux: 		/system/etc/selinux/plat_service_contexts
+[11582.637545] SELinux: 		/system_ext/etc/selinux/system_ext_service_contexts
+[11582.637614] SELinux: 		/product/etc/selinux/product_service_contexts
+[11582.637682] SELinux: 		/vendor/etc/selinux/vendor_service_contexts
+[11582.637844] servicemanager: Caller(pid=2049,uid=1047,sid=u:r:cameraserver:s0) Since 'activity' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[11582.639166] init 24: Control message: Could not find 'aidl/activity' for ctl.interface_start from pid: 999 (/system/bin/servicemanager)
+[11582.639682] servicemanager: Caller(pid=2049,uid=1047,sid=u:r:cameraserver:s0) Tried to start aidl service activity as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+[11582.647113] gh-watchdog hypervisor:qcom,gh-watchdog: Pet watchdog when [2026:12:29 10:23:09]
+[11582.647273] (virq:irq_count)- GICv3:IPI(1):20770769 GICv3:arch_timer(11):9126555 GICv3:ufshcd(141):4262183 GICv3:IPI(2):3244323 GICv3:IPI(6):3131616 ipcc:glink-native-adsp(285):1122339 GICv3:ipcc_0(137):1117463 GICv3:apps_rsc(132):688436 GICv3:msm-vidc(201):457912 GICv3:msm_drm(200):343353 
+[11582.647310] (cpu:irq_count)- 0:7561074 1:7462382 2:9220164 3:7808344 4:3211596 5:3175569 6:3656007 7:3463137 
+[11582.647328] (ipi:irq_count)- 0:20770769 1:3244323 2:0 3:0 4:0 5:3131616 6:0 
+=== crash_logcat_tail.log tail ===
+12-29 11:23:08.246  1016 15645 I vndservicemanager: Tried to start aidl service vendor.qti.data.qmsservice.IQmsService as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+12-29 11:23:08.260  2049  2279 W ServiceManagerCppClient: Waited one second for activity (is service started? Number of threads started in the threadpool: 7. Are binder threads started and available?)
+12-29 11:23:08.260 15641 15641 D HiTraceC: entered HiTraceInit, Log Registered: 1
+12-29 11:23:08.262   999 15646 W libc    : Unable to set property "ctl.interface_start" to "aidl/activity": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-29 11:23:08.264 15641 15641 I HidlServiceManagement: Registered vendor.honor.hardware.hwdisplay.displayengine@1.2::IDisplayEngineWrapper/default
+12-29 11:23:08.264 15641 15641 I HidlServiceManagement: Removing namespace from process name vendor.honor.hardware.hwdisplay.displayengine@1.2-service to displayengine@1.2-service.
+12-29 11:23:08.264 15641 15641 I LegacySupport: Registration complete for vendor.honor.hardware.hwdisplay.displayengine@1.2::IDisplayEngineWrapper/default.
+12-29 11:23:08.272  2158  2970 D BufferPoolAccessor2.0: evictor expired: 2, evicted: 0
+12-29 11:23:08.399 15642 15642 D HiTraceC: entered HiTraceInit, Log Registered: 1
+12-29 11:23:08.463 15642 15642 D IRIS_LOG_HWC: IRIS_SERVICE_VER:I5Q847512.220920.15
+12-29 11:23:08.464  1012  1012 I hwservicemanager: getTransport: Cannot find entry vendor.honor.hardware.pixelworks_feature@1.0::IIrisFeature/default in either framework or device VINTF manifest.
+12-29 11:23:08.466 15642 15642 E IRIS_LOG_IO: Node file could not be opened. errno = 2, desc = No such file or directory
+12-29 11:23:08.466 15642 15642 D IRIS_LOG_HWC: Iris feature 0x0 from 0
+12-29 11:23:08.466 15642 15642 D IRIS_LOG_HWC: Iris version 0 0 0
+12-29 11:23:08.466 15642 15642 I qdqservice: Creating defaultServiceManager
+12-29 11:23:08.467 15642 15642 I qdqservice: Creating defaultServiceManager...done!
+12-29 11:23:08.467 15642 15642 I qdqservice: Adding display.qservice to defaultServiceManager
+12-29 11:23:08.468 15642 15642 I qdqservice: Adding display.qservice to defaultServiceManager...done!
+12-29 11:23:08.468 15642 15642 I qdqservice: Adding display.qservice succeeded
+12-29 11:23:08.471 15642 15652 W SDM     : QRTRClientService::EventHandler: unable to find le test server
+12-29 11:23:08.474 15642 15642 I LIBVMMEM: Using LibvmMem with DMABUFHEAPS 
+12-29 11:23:08.476 15619 15623 W QCDFW   : reportSessionActiveStatus:259] sessionActive 0
+12-29 11:23:08.524 15642 15642 W SDM     : Load():39 hdrdynamic: dlopen failed: library "libhdrdynamic.so" not found
+12-29 11:23:08.524 15642 15642 W SDM     : Load():39 hdradaptivecustom: dlopen failed: library "libhdradaptivecustom.so" not found
+12-29 11:23:08.529 15642 15642 W SDM     : Load():39 hdrdynamic: dlopen failed: library "libhdrdynamic.so" not found
+12-29 11:23:08.530 15642 15642 W SDM     : Load():39 hdradaptivecustom: dlopen failed: library "libhdradaptivecustom.so" not found
+12-29 11:23:08.538 15642 15642 D IRIS_LOG_HWC: IRIS_HAL_WRAPPER_VER:
+12-29 11:23:08.671 15642 15642 I DE H StcOemImpl: GetScPostBlendInterface: StcOemImpl created
+12-29 11:23:08.671 15642 15642 I DE H StcOemParseXml: EffectXmlParser: EffectXmlParser constructor
+12-29 11:23:08.671 15642 15642 I DE H StcOemImpl: StcOemImpl: StcOemImpl
+12-29 11:23:08.673 15642 15642 E DE H StcOemParseXml: getXmlParamtree: load xml(feature=QDCM) failed
+12-29 11:23:08.673 15642 15642 E DE H StcOemImpl: parseConfig: paraElement is nullptr
+12-29 11:23:08.673 15642 15642 E DE H StcOemImpl: Init: parse config.xml failed
+12-29 11:23:08.673 15642 15642 E DE H StcOemParseXml: getXmlParamtree: load xml(feature=DBVNIT) failed
+12-29 11:23:08.673 15642 15642 E DE H StcOemImpl: parseSilkyBrightnessConfig: paraElement is nullptr
+12-29 11:23:08.673 15642 15642 E DE H StcOemImpl: Init: parse pcc config.xml failed
+12-29 11:23:08.673 15642 15642 I DE H StcOemImpl: Init: Initializing OEMService
+12-29 11:23:08.673 15642 15642 I DE H OEMService: init: Creating defaultServiceManager
+12-29 11:23:08.673 15642 15642 I DE H OEMService: init: Creating defaultServiceManager...done!
+12-29 11:23:08.673 15642 15642 I DE H OEMService: init: Adding display.oemservice to defaultServiceManager
+12-29 11:23:08.674 15642 15642 I DE H OEMService: init: Adding display.oemservice to defaultServiceManager...done!
+12-29 11:23:08.674 15642 15642 I DE H OEMService: init: Adding display.oemservice succeeded
+12-29 11:23:08.674 15642 15642 I DE H StcOemImpl: Init: Initializing OEMService...done!
+12-29 11:23:08.674 15642 15642 I DE H StcOemImpl: Init: Getting IQService
+12-29 11:23:08.674 15642 15642 I DE H StcOemImpl: Init: Getting IOEMService...done!
+12-29 11:23:08.674 15642 15642 I DE H StcOemImpl: Init: Acquired display.oemservice
+12-29 11:23:08.674 15642 15642 I DE H OEMService: connect: client connected
+12-29 11:23:08.674 15642 15642 I DE H StcOemImpl: Init: Getting IQService for screen refreshing
+12-29 11:23:08.674 15642 15642 I DE H StcOemImpl: Init: Getting IQService...done!
+12-29 11:23:08.674 15642 15642 I DE H StcOemImpl: SetPostBlendGamutConfig: PostBlend Gamut HW Config: num_of_grid_entires 17, grid_entries_width 12
+12-29 11:23:08.674 15642 15642 I DE H StcOemImpl: SetPostBlendInvGammaConfig: PostBlend InverseGamma HW Config: num_of_entries 257, entries_width 12
+12-29 11:23:08.674 15642 15642 I DE H StcOemImpl: SetPostBlendGammaConfig: PostBlend Gamma HW Config: num_of_entries 1024, entries_width 10
+12-29 11:23:08.692 15642 15642 D IRIS_LOG_SOFT: SOFTIRIS_MAIN_VER:I5Q847512.220920.15
+12-29 11:23:08.693 15642 15642 D IRIS_LOG_COLR: Get PXLW interface by name
+12-29 11:23:08.694 15642 15642 W SDM     : QOSParserImpl::GetParam: Queried variable dsc_quad_prefill_lines Param69 does not exist
+12-29 11:23:08.694 15642 15642 W SDM     : QOSParserImpl::GetParam: Queried variable vdc_prefill_lines Param70 does not exist
+12-29 11:23:08.694 15642 15642 W SDM     : QOSParserImpl::GetParam: Queried variable vdc_quad_prefill_lines Param71 does not exist
+12-29 11:23:08.694 15642 15642 W SDM     : QOSParserImpl::GetParam: Queried variable clk_fudge_factor_quad Param72 does not exist
+12-29 11:23:08.694 15642 15642 W SDM     : QOSParserImpl::GetParam: Queried variable qseed_bubble Param73 does not exist
+12-29 11:23:08.694 15642 15642 W SDM     : QOSParserImpl::GetParam: Queried variable dsc_quad_prefill_lines Param69 does not exist
+12-29 11:23:08.694 15642 15642 W SDM     : QOSParserImpl::GetParam: Queried variable vdc_prefill_lines Param70 does not exist
+12-29 11:23:08.694 15642 15642 W SDM     : QOSParserImpl::GetParam: Queried variable vdc_quad_prefill_lines Param71 does not exist
+12-29 11:23:08.694 15642 15642 W SDM     : QOSParserImpl::GetParam: Queried variable clk_fudge_factor_quad Param72 does not exist
+12-29 11:23:08.694 15642 15642 W SDM     : QOSParserImpl::GetParam: Queried variable qseed_bubble Param73 does not exist
+12-29 11:23:08.694 15642 15642 W SDM     : QOSParserImpl::GetParam: Queried variable dsc_quad_prefill_lines Param69 does not exist
+12-29 11:23:08.694 15642 15642 W SDM     : QOSParserImpl::GetParam: Queried variable vdc_prefill_lines Param70 does not exist
+12-29 11:23:08.694 15642 15642 W SDM     : QOSParserImpl::GetParam: Queried variable vdc_quad_prefill_lines Param71 does not exist
+12-29 11:23:08.694 15642 15642 W SDM     : QOSParserImpl::GetParam: Queried variable clk_fudge_factor_quad Param72 does not exist
+12-29 11:23:08.694 15642 15642 W SDM     : QOSParserImpl::GetParam: Queried variable qseed_bubble Param73 does not exist
+12-29 11:23:08.698 15642 15642 W libprocessgroup: JoinCgroup: controller schedtune is not found
+12-29 11:23:08.700 15642 15642 W SDM     : ColorManager::ColorIntfGameEnhancementSupported: Invalid hdr_intf_
+12-29 11:23:08.706 15669 15669 I KernelSU Next: ksud::cli: command: Sepolicy { command: Apply { file: "/data/local/tmp/honorlineage/runtime/selinux_rules.txt" } }
+12-29 11:23:08.728 15642 15642 W SDM     : HWCColorManager::CreateColorManager: Unable to load = libsdm-diag.so
+12-29 11:23:08.729 15642 15642 I HidlServiceManagement: Registered vendor.display.config@2.0::IDisplayConfig/default
+12-29 11:23:08.730 15642 15642 I HidlServiceManagement: Registered vendor.qti.hardware.display.composer@3.1::IQtiComposer/default
+12-29 11:23:08.731 15642 15642 I HidlServiceManagement: Removing namespace from process name vendor.qti.hardware.display.composer-service to composer-service.
+12-29 11:23:08.735 15642 15642 W libprocessgroup: Failed to open /dev/cpuctl/graphics/tasks: No such file or directory: No such file or directory
+12-29 11:23:08.736 15642 15642 W libprocessgroup: Failed to open /dev/cpuctl/graphics/tasks: No such file or directory: No such file or directory
+12-29 11:23:08.736 15642 15642 W libprocessgroup: Failed to open /dev/cpuctl/graphics/tasks: No such file or directory: No such file or directory
+12-29 11:23:08.736 15642 15642 W libprocessgroup: Failed to open /dev/cpuctl/graphics/tasks: No such file or directory: No such file or directory
+12-29 11:23:08.736 15642 15642 W libprocessgroup: Failed to open /dev/cpuctl/graphics/tasks: No such file or directory: No such file or directory
+12-29 11:23:08.737 15642 15642 W libprocessgroup: Failed to open /dev/cpuctl/graphics/tasks: No such file or directory: No such file or directory
+12-29 11:23:08.737 15642 15642 W libprocessgroup: Failed to open /dev/cpuctl/graphics/tasks: No such file or directory: No such file or directory
+12-29 11:23:08.737 15642 15642 W libprocessgroup: Failed to open /dev/cpuctl/graphics/tasks: No such file or directory: No such file or directory
+12-29 11:23:08.737 15642 15642 W libprocessgroup: Failed to open /dev/cpuctl/graphics/tasks: No such file or directory: No such file or directory
+12-29 11:23:08.784 15669 15669 W KernelSU Next: ksud::sepolicy: apply sepolicy batch partially succeeded: 9203/9227
+12-29 11:23:08.875 15680 15680 W hl_guest_enter: type=1400 audit(0.0:17700): avc:  denied  { append } for  path="/data/local/tmp/honorlineage/switch.log" dev="dm-26" ino=1496019 scontext=u:r:hl_launcher:s0 tcontext=u:object_r:shell_data_file:s0 tclass=file permissive=0
+12-29 11:23:08.875 15680 15680 W hl_guest_enter: type=1400 audit(0.0:17701): avc:  denied  { append } for  path="/data/local/tmp/honorlineage/switch.log" dev="dm-26" ino=1496019 scontext=u:r:hl_launcher:s0 tcontext=u:object_r:shell_data_file:s0 tclass=file permissive=0
+12-29 11:23:09.219 15693 15693 W sh      : type=1400 audit(0.0:17702): avc:  denied  { ioctl } for  path="/data/local/tmp/honorlineage/guest_boot.log" dev="dm-26" ino=1469373 ioctlcmd=0x5401 scontext=u:r:hl_launcher:s0 tcontext=u:object_r:shell_data_file:s0 tclass=file permissive=0
+12-29 11:23:09.219 15693 15693 W sh      : type=1400 audit(0.0:17703): avc:  denied  { search } for  name="adb" dev="dm-26" ino=385 scontext=u:r:hl_launcher:s0 tcontext=u:object_r:adb_data_file:s0 tclass=dir permissive=0
+12-29 11:23:09.244 12739 13052 W ServiceManager: Waited one second for vendor.qti.data.qmsservice.IQmsService (is service started? are binder threads started and available?)
+12-29 11:23:09.250  1016  1016 I SELinux : SELinux: Loaded vndservice context from:
+12-29 11:23:09.250  1016  1016 I SELinux : 		/vendor/etc/selinux/vndservice_contexts
+12-29 11:23:09.250  1016  1016 I vndservicemanager: Since 'vendor.qti.data.qmsservice.IQmsService' could not be found, trying to start it as a lazy AIDL service
+12-29 11:23:09.252  1016 15710 W libc    : Unable to set property "ctl.interface_start" to "aidl/vendor.qti.data.qmsservice.IQmsService": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+12-29 11:23:09.252  1016 15710 I vndservicemanager: Tried to start aidl service vendor.qti.data.qmsservice.IQmsService as a lazy service, but was unable to. Usually this happens when a service is not installed, but if the service is intended to be used as a lazy service, then it may be configured incorrectly.
+12-29 11:23:09.261  2049  2279 W ServiceManagerCppClient: Waited one second for activity (is service started? Number of threads started in the threadpool: 7. Are binder threads started and available?)
+12-29 11:23:09.263 15712 15712 W readlink: type=1400 audit(0.0:17704): avc:  denied  { search } for  name="1" dev="proc" ino=9606 scontext=u:r:hl_launcher:s0 tcontext=u:r:init:s0 tclass=dir permissive=0
+12-29 11:23:09.273  2158  2970 D BufferPoolAccessor2.0: evictor expired: 11, evicted: 0
+12-29 11:23:09.276   999 15716 W libc    : Unable to set property "ctl.interface_start" to "aidl/activity": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)

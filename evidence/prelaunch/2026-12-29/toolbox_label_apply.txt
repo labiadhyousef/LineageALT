@@ -1,0 +1,11 @@
+CHCON_RC=0
+=== label after ===
+-rwx------ 1 root root u:object_r:toolbox_exec:s0  1710600 2026-12-28 18:30 /data/local/tmp/honorlineage/data/local/hlbin/busybox
+=== hashes device ===
+444d2a3fee6937fd20622ffe0ad6286127bd09141e217ac8fe79e0cbcbb97254  /data/local/tmp/honorlineage/runtime/prepare.sh
+a6bf5f3ec29f271eedad0fddb288487ab5d609e64cc759ef24c1f8332bfb76ef  /data/local/tmp/honorlineage/runtime/inner.sh
+=== state ===
+getenforce=Enforcing
+boot_id=42c99267-22dd-4069-8739-63f5d9a2b498
+flag=0
+36:HL_WATCHDOG_EXCEPTION_APPROVED=0

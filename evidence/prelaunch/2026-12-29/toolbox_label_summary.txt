@@ -1,0 +1,21 @@
+Staged BusyBox label narrow fix: GO for confined-domain BusyBox probe
+
+Changes:
+- prepare.sh lines 1599 and 1952 now chcon staged BusyBox to u:object_r:toolbox_exec:s0
+  instead of system_file. Diff contains only these two line changes.
+- prepare.sh synced to /data/local/tmp/honorlineage/runtime/prepare.sh;
+  local/device SHA-256 444d2a3fee6937fd20622ffe0ad6286127bd09141e217ac8fe79e0cbcbb97254.
+- Staged /data/local/tmp/honorlineage/data/local/hlbin/busybox relabeled
+  u:object_r:toolbox_exec:s0 (CHCON_RC=0).
+- runtime/inner.sh unchanged SHA-256 a6bf5f3ec29f271eedad0fddb288487ab5d609e64cc759ef24c1f8332bfb76ef,
+  local and device match.
+- No sepolicy edits; no hl up retry; defaults still HL_WATCHDOG_EXCEPTION_APPROVED=0.
+
+Durable-path probe in both hl_launcher and hl_sh:
+- hl_launcher: true RC=0, mount --help RC=0, pivot_root --help RC=0
+- hl_sh: true RC=0, mount --help RC=0, pivot_root --help RC=0
+- New AVCs: only inherited ksu unix_stream_socket ioctl denials (same benign class
+  as prior probes); no execute_no_trans, fifo_file, fork, or toolbox_exec denial.
+- No new dmesg audit_lost or rate-limit lines.
+- SELinux Enforcing; same boot ID 42c99267-22dd-4069-8739-63f5d9a2b498.
+- Crashlogs unchanged; prior evidence checksums verified before this slice.

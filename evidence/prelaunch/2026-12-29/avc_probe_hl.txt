@@ -1,0 +1,2 @@
+12-29 10:18:57.599 32495 32495 W hl_guest_enter: type=1400 audit(0.0:16494): avc:  denied  { setcurrent } for  scontext=u:r:hl_launcher:s0 tcontext=u:r:hl_launcher:s0 tclass=process permissive=0
+12-29 10:18:57.603 32496 32496 W hl_guest_enter: type=1400 audit(0.0:16495): avc:  denied  { setcurrent } for  scontext=u:r:hl_launcher:s0 tcontext=u:r:hl_launcher:s0 tclass=process permissive=0

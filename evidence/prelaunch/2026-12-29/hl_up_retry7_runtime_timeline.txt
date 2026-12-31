@@ -1,0 +1,19 @@
+=== hl_up retry7 runtime timeline ===
+Times below are device local (UTC+8) unless marked Z.
+
+- 2026-12-29T17:22:31Z (18:22:31 local): one bounded launch command returned rc 0.
+  command: adb -s [REDACTED_DEVICE_SERIAL] shell 'HL_WATCHDOG_EXCEPTION_APPROVED=1 /system/bin/sh /data/local/tmp/honorlineage/runtime/hl up'
+- 18:22:31 local: switch preflight passed; prepare.sh started.
+- 18:23:00 local: prepare.sh complete; staging rootfs mounted and verified.
+- 18:23:05 local: watchdog lease active (pid 28276); stopping host framework.
+- 18:23:11 local: snapshot, sdk_full sync, guest launch, SELinux policy applied, hl_guest_enter transition verified.
+- 18:23:12 local: guest container launched; inner.sh mounted private BinderFS before domain transition, pivoted root, then failed:
+  [inner] FATAL: private BinderFS bind for /dev/binder not mounted; refusing guest boot
+  inner.sh exited rc=1.
+- 18:23:12 local: failsafe captured crash_dmesg_20261229-182312.log and crash_logcat_tail_20261229-182312.log.
+- 18:23:15 local: failsafe auto-returning to MagicOS 10 in-place.
+- 18:23:16 local: return.sh started; 18:23:24 Gate A passed; 18:23:56 MagicOS system_server restored in-place (pid=29416).
+- 17:22:33Z: local monitor started, but it falsely stopped on FAILSAFE because it counted 17 historical [failsafe] lines in the cumulative switch.log; it did not cause test actions.
+- 17:23:22Z onward: passive read-only wait saw return.log change, then host system_server restore; RETURN_RESTORED=yes at wait=26.
+- 18:28:02 local: quick post-state copy: boot_id unchanged, SELinux Enforcing, boot_completed=1, no hl mounts/loops/locks, flag line 36 remains 0.
+- No reboot, no adb drop, no clean_reboot, and no retry.

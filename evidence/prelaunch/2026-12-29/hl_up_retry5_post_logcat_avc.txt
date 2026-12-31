@@ -1,0 +1,24 @@
+=== post logcat AVC lines (current buffer) ===
+date_utc=2026-12-29T14:01:26Z
+total_logcat_lines=14962
+avc_count=20
+--- all avc lines ---
+W/com.qti.phone( 5252): type=1400 audit(0.0:15999): avc:  denied  { write } for  name="hwlog_jank" dev="tmpfs" ino=1502 scontext=u:r:vendor_qtelephony:s0:c152,c256,c522,c768 tcontext=u:object_r:jank_device:s0 tclass=chr_file permissive=0
+W/lowpool[2](32361): type=1400 audit(0.0:16000): avc:  denied  { read } for  name="block" dev="sysfs" ino=40400 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:sysfs_block:s0 tclass=dir permissive=0
+W/android.rkpdapp( 5447): type=1400 audit(0.0:16003): avc:  denied  { write } for  name="hwlog_jank" dev="tmpfs" ino=1502 scontext=u:r:rkpdapp:s0:c163,c256,c522,c768 tcontext=u:object_r:jank_device:s0 tclass=chr_file permissive=0
+W/re-initialized>( 5481): type=1400 audit(0.0:16004): avc:  denied  { write } for  name="hwlog_jank" dev="tmpfs" ino=1502 scontext=u:r:shell:s0 tcontext=u:object_r:jank_device:s0 tclass=chr_file permissive=0
+W/re-initialized>( 5481): type=1400 audit(0.0:16005): avc:  denied  { write } for  name="hwlog_jank" dev="tmpfs" ino=1502 scontext=u:r:shell:s0 tcontext=u:object_r:jank_device:s0 tclass=chr_file permissive=0
+W/binder:1200_1( 1200): type=1400 audit(0.0:16006): avc:  denied  { read } for  name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=573 scontext=u:r:gmscore_app:s0:c522,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0
+W/m.android.shell( 5481): type=1400 audit(0.0:16008): avc:  denied  { write } for  name="hwlog_jank" dev="tmpfs" ino=1502 scontext=u:r:shell:s0 tcontext=u:object_r:jank_device:s0 tclass=chr_file permissive=0
+W/lowpool[3]( 1200): type=1400 audit(0.0:16009): avc:  denied  { read } for  name="u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=679 scontext=u:r:gmscore_app:s0:c522,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0
+W/binder:32361_4(32361): type=1400 audit(0.0:16010): avc:  denied  { read } for  name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=573 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0
+W/binder:32361_4(32361): type=1400 audit(0.0:16011): avc:  denied  { read } for  name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=206 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0
+W/binder:32361_4(32361): type=1400 audit(0.0:16012): avc:  denied  { read } for  name="block" dev="sysfs" ino=40400 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:sysfs_block:s0 tclass=dir permissive=0
+W/getprop ( 5674): type=1400 audit(0.0:16013): avc:  denied  { map } for  path="/dev/__properties__/u:object_r:honor_perf_persist_public_read_prop:s0" dev="tmpfs" ino=410 scontext=u:r:priv_app:s0:c522,c768 tcontext=u:object_r:honor_perf_persist_public_read_prop:s0 tclass=file permissive=0
+W/getprop ( 5674): type=1400 audit(0.0:16014): avc:  denied  { open } for  path="/dev/__properties__/u:object_r:ims_debug_prop:s0" dev="tmpfs" ino=433 scontext=u:r:priv_app:s0:c522,c768 tcontext=u:object_r:ims_debug_prop:s0 tclass=file permissive=0
+W/getprop ( 5674): type=1400 audit(0.0:16015): avc:  denied  { open } for  path="/dev/__properties__/u:object_r:logcat_prop:s0" dev="tmpfs" ino=463 scontext=u:r:priv_app:s0:c522,c768 tcontext=u:object_r:logcat_prop:s0 tclass=file permissive=0
+W/mount   ( 5678): type=1400 audit(0.0:16016): avc:  denied  { search } for  name="vendor" dev="tmpfs" ino=2 scontext=u:r:priv_app:s0:c522,c768 tcontext=u:object_r:mnt_vendor_file:s0 tclass=dir permissive=0
+W/mount   ( 5678): type=1400 audit(0.0:16017): avc:  denied  { search } for  name="vendor" dev="tmpfs" ino=2 scontext=u:r:priv_app:s0:c522,c768 tcontext=u:object_r:mnt_vendor_file:s0 tclass=dir permissive=0
+W/lmkd    (  900): type=1400 audit(0.0:16451): avc:  denied  { read } for  name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=675 scontext=u:r:lmkd:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
+W/lmkd    (  900): type=1400 audit(0.0:16452): avc:  denied  { read } for  name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=675 scontext=u:r:lmkd:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
+W/lowpool[3]( 1200): type=1400 audit(0.0:16453): avc:  denied  { read } for  name="block" dev="sysfs" ino=40400 scontext=u:r:gmscore_app:s0:c522,c768 tcontext=u:object_r:sysfs_block:s0 tclass=dir permissive=0

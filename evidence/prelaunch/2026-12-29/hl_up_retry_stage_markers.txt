@@ -1,0 +1,162 @@
+poll_start=2026-12-29T11:16:14Z
+--- poll 1 2026-12-29T11:16:14Z rc=0 ---
+boot=42c99267-22dd-4069-8739-63f5d9a2b498 se=Enforcing zygote64=1431 zygote=1432 system_server=2384 netd=1430 surfaceflinger=1723 hlinstld=none hl_wd=none hl_guest_enter=none hl_heartbeat=none hl_zygote=none hl_launcher=none 
+lock=42c99267-22dd-4069-8739-63f5d9a2b498,,24900
+markers=
+
+mounts=
+167 42 0:31 / /dev/binderfs rw,relatime shared:36 - binder binder rw,max=1048576,stats=global
+switch_log=
+[12:16:12] [switch] SELinux policy preflight passed (strict parse)
+[12:16:12] [switch] Running prepare.sh...
+guest_boot=
+none
+recent_avc=
+--- poll 2 2026-12-29T11:16:19Z rc=0 ---
+boot=42c99267-22dd-4069-8739-63f5d9a2b498 se=Enforcing zygote64=none zygote=none system_server=none netd=1430 surfaceflinger=none hlinstld=none hl_wd=25132 hl_guest_enter=none hl_heartbeat=none hl_zygote=none hl_launcher=none 
+lock=42c99267-22dd-4069-8739-63f5d9a2b498,,24900
+markers=
+/data/local/tmp/honorlineage/host_backup/watchdog_active /data/local/tmp/honorlineage/host_backup/watchdog.pid 
+mounts=
+167 42 0:31 / /dev/binderfs rw,relatime shared:36 - binder binder rw,max=1048576,stats=global
+switch_log=
+[12:16:12] [switch] SELinux policy preflight passed (strict parse)
+[12:16:12] [switch] Running prepare.sh...
+[switch] watchdog lease active (pid 25132)
+[12:16:17] [switch] Stopping host framework (guest_audio=0 guest_camera=0 guest_media=0)...
+guest_boot=
+none
+recent_avc=
+--- poll 3 2026-12-29T11:16:23Z rc=0 ---
+boot=42c99267-22dd-4069-8739-63f5d9a2b498 se=Enforcing zygote64=none zygote=none system_server=none netd=1430 surfaceflinger=none hlinstld=none hl_wd=25132 hl_guest_enter=none hl_heartbeat=none hl_zygote=none hl_launcher=none 
+lock=42c99267-22dd-4069-8739-63f5d9a2b498,,24900
+markers=
+/data/local/tmp/honorlineage/host_backup/watchdog_active /data/local/tmp/honorlineage/host_backup/watchdog.pid /data/local/tmp/honorlineage/host_backup/session_active 
+mounts=
+167 42 0:31 / /dev/binderfs rw,relatime shared:36 - binder binder rw,max=1048576,stats=global
+switch_log=
+[12:16:12] [switch] Running prepare.sh...
+[switch] watchdog lease active (pid 25132)
+[12:16:17] [switch] Stopping host framework (guest_audio=0 guest_camera=0 guest_media=0)...
+[12:16:20] [switch] Snapshotting quiescent host credential state...
+[12:16:22] [switch] Launching guest LineageOS 23.2 container (inner.sh, HL_FORCE_JIT_ZYGOTE=1)...
+[12:16:23] [switch] Applied SELinux policy rules from /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+guest_boot=
+none
+recent_avc=
+12-29 12:16:23.208 25427 25427 W hl_guest_enter: type=1400 audit(0.0:6887): avc:  denied  { append } for  path="/data/local/tmp/honorlineage/switch.log" dev="dm-26" ino=1496019 scontext=u:r:hl_launcher:s0 tcontext=u:object_r:shell_data_file:s0 tclass=file permissive=0
+12-29 12:16:23.208 25427 25427 W hl_guest_enter: type=1400 audit(0.0:6888): avc:  denied  { append } for  path="/data/local/tmp/honorlineage/switch.log" dev="dm-26" ino=1496019 scontext=u:r:hl_launcher:s0 tcontext=u:object_r:shell_data_file:s0 tclass=file permissive=0
+--- poll 4 2026-12-29T11:16:27Z rc=0 ---
+boot=42c99267-22dd-4069-8739-63f5d9a2b498 se=Enforcing zygote64=none zygote=none system_server=none netd=1430 surfaceflinger=none hlinstld=none hl_wd=25132 hl_guest_enter=none hl_heartbeat=none hl_zygote=none hl_launcher=none 
+lock=42c99267-22dd-4069-8739-63f5d9a2b498,,25571
+markers=
+/data/local/tmp/honorlineage/host_backup/session_active 
+mounts=
+167 42 0:31 / /dev/binderfs rw,relatime shared:36 - binder binder rw,max=1048576,stats=global
+switch_log=
+[12:16:17] [switch] Stopping host framework (guest_audio=0 guest_camera=0 guest_media=0)...
+[12:16:20] [switch] Snapshotting quiescent host credential state...
+[12:16:22] [switch] Launching guest LineageOS 23.2 container (inner.sh, HL_FORCE_JIT_ZYGOTE=1)...
+[12:16:23] [switch] Applied SELinux policy rules from /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+[12:16:23] [switch] Verified hl_guest_enter transition (hl_launcher enforcing)
+[12:16:23] [switch] Guest container launched. Logs: /data/local/tmp/honorlineage/guest_boot.log
+guest_boot=
+[inner] Pivoting root to /data/local/tmp/honorlineage/rootfs...
+mount: /: Permission denied
+pivot_root: No such file or directory
+mount: mounting . on . failed: Permission denied
+pivot_root: No such file or directory
+[inner] FATAL: pivot_root failed
+recent_avc=
+--- poll 5 2026-12-29T11:16:31Z rc=0 ---
+boot=42c99267-22dd-4069-8739-63f5d9a2b498 se=Enforcing zygote64=none zygote=none system_server=none netd=1430 surfaceflinger=none hlinstld=none hl_wd=none hl_guest_enter=none hl_heartbeat=none hl_zygote=none hl_launcher=none 
+lock=42c99267-22dd-4069-8739-63f5d9a2b498,,25571
+markers=
+
+mounts=
+167 42 0:31 / /dev/binderfs rw,relatime shared:36 - binder binder rw,max=1048576,stats=global
+switch_log=
+[12:16:17] [switch] Stopping host framework (guest_audio=0 guest_camera=0 guest_media=0)...
+[12:16:20] [switch] Snapshotting quiescent host credential state...
+[12:16:22] [switch] Launching guest LineageOS 23.2 container (inner.sh, HL_FORCE_JIT_ZYGOTE=1)...
+[12:16:23] [switch] Applied SELinux policy rules from /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+[12:16:23] [switch] Verified hl_guest_enter transition (hl_launcher enforcing)
+[12:16:23] [switch] Guest container launched. Logs: /data/local/tmp/honorlineage/guest_boot.log
+guest_boot=
+[inner] Pivoting root to /data/local/tmp/honorlineage/rootfs...
+mount: /: Permission denied
+pivot_root: No such file or directory
+mount: mounting . on . failed: Permission denied
+pivot_root: No such file or directory
+[inner] FATAL: pivot_root failed
+recent_avc=
+--- poll 6 2026-12-29T11:16:35Z rc=0 ---
+boot=42c99267-22dd-4069-8739-63f5d9a2b498 se=Enforcing zygote64=none zygote=none system_server=none netd=1430 surfaceflinger=25804 hlinstld=none hl_wd=none hl_guest_enter=none hl_heartbeat=none hl_zygote=none hl_launcher=none 
+lock=42c99267-22dd-4069-8739-63f5d9a2b498,,25571
+markers=
+
+mounts=
+167 42 0:31 / /dev/binderfs rw,relatime shared:36 - binder binder rw,max=1048576,stats=global
+switch_log=
+[12:16:17] [switch] Stopping host framework (guest_audio=0 guest_camera=0 guest_media=0)...
+[12:16:20] [switch] Snapshotting quiescent host credential state...
+[12:16:22] [switch] Launching guest LineageOS 23.2 container (inner.sh, HL_FORCE_JIT_ZYGOTE=1)...
+[12:16:23] [switch] Applied SELinux policy rules from /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+[12:16:23] [switch] Verified hl_guest_enter transition (hl_launcher enforcing)
+[12:16:23] [switch] Guest container launched. Logs: /data/local/tmp/honorlineage/guest_boot.log
+guest_boot=
+[inner] Pivoting root to /data/local/tmp/honorlineage/rootfs...
+mount: /: Permission denied
+pivot_root: No such file or directory
+mount: mounting . on . failed: Permission denied
+pivot_root: No such file or directory
+[inner] FATAL: pivot_root failed
+recent_avc=
+--- poll 7 2026-12-29T11:16:39Z rc=0 ---
+boot=42c99267-22dd-4069-8739-63f5d9a2b498 se=Enforcing zygote64=26148 zygote=none system_server=26171 netd=1430 surfaceflinger=25804 hlinstld=none hl_wd=none hl_guest_enter=none hl_heartbeat=none hl_zygote=none hl_launcher=none 
+lock=42c99267-22dd-4069-8739-63f5d9a2b498,,25571
+markers=
+
+mounts=
+167 42 0:31 / /dev/binderfs rw,relatime shared:36 - binder binder rw,max=1048576,stats=global
+switch_log=
+[12:16:17] [switch] Stopping host framework (guest_audio=0 guest_camera=0 guest_media=0)...
+[12:16:20] [switch] Snapshotting quiescent host credential state...
+[12:16:22] [switch] Launching guest LineageOS 23.2 container (inner.sh, HL_FORCE_JIT_ZYGOTE=1)...
+[12:16:23] [switch] Applied SELinux policy rules from /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+[12:16:23] [switch] Verified hl_guest_enter transition (hl_launcher enforcing)
+[12:16:23] [switch] Guest container launched. Logs: /data/local/tmp/honorlineage/guest_boot.log
+guest_boot=
+[inner] Pivoting root to /data/local/tmp/honorlineage/rootfs...
+mount: /: Permission denied
+pivot_root: No such file or directory
+mount: mounting . on . failed: Permission denied
+pivot_root: No such file or directory
+[inner] FATAL: pivot_root failed
+recent_avc=
+--- poll 8 2026-12-29T11:16:43Z rc=0 ---
+boot=42c99267-22dd-4069-8739-63f5d9a2b498 se=Enforcing zygote64=26148 zygote=none system_server=26171 netd=1430 surfaceflinger=25804 hlinstld=none hl_wd=none hl_guest_enter=none hl_heartbeat=none hl_zygote=none hl_launcher=none 
+lock=42c99267-22dd-4069-8739-63f5d9a2b498,,25571
+markers=
+
+mounts=
+167 42 0:31 / /dev/binderfs rw,relatime shared:36 - binder binder rw,max=1048576,stats=global
+switch_log=
+[12:16:17] [switch] Stopping host framework (guest_audio=0 guest_camera=0 guest_media=0)...
+[12:16:20] [switch] Snapshotting quiescent host credential state...
+[12:16:22] [switch] Launching guest LineageOS 23.2 container (inner.sh, HL_FORCE_JIT_ZYGOTE=1)...
+[12:16:23] [switch] Applied SELinux policy rules from /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+[12:16:23] [switch] Verified hl_guest_enter transition (hl_launcher enforcing)
+[12:16:23] [switch] Guest container launched. Logs: /data/local/tmp/honorlineage/guest_boot.log
+guest_boot=
+[inner] Pivoting root to /data/local/tmp/honorlineage/rootfs...
+mount: /: Permission denied
+pivot_root: No such file or directory
+mount: mounting . on . failed: Permission denied
+pivot_root: No such file or directory
+[inner] FATAL: pivot_root failed
+recent_avc=
+--- poll 9 2026-12-29T11:16:47Z rc=1 ---
+adb: no devices/emulators found
+PAUSE: adb drop or command failure
+poll_end=2026-12-29T11:16:47Z

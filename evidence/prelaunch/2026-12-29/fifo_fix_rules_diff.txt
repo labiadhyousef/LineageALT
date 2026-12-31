@@ -1,0 +1,11 @@
+--- /tmp/rules.before4.txt	2026-12-29 11:02:00.610325001 +0100
++++ LineageALT/runtime/selinux_rules.txt	2026-12-29 11:06:30.668354843 +0100
+@@ -1519,6 +1519,8 @@
+ allow hl_launcher hl_launcher process { fork }
+ allow hl_sh hl_sh process { fork }
+ 
++allow hl_launcher hl_launcher fifo_file { read getattr }
++allow hl_sh hl_sh fifo_file { read write getattr }
+ allow hl_launcher toolbox_exec file { getattr open read execute map execute_no_trans }
+ allow hl_sh toolbox_exec file { getattr open read execute map execute_no_trans }
+ 

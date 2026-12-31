@@ -1,0 +1,10 @@
+check_utc=2026-12-29T10:24:03Z
+--- adb devices ---
+List of devices attached
+
+--- adb state ---
+error: no devices/emulators found
+ADB_STATE_RC=1
+--- adb shell snapshot ---
+adb: no devices/emulators found
+SNAP_RC=1

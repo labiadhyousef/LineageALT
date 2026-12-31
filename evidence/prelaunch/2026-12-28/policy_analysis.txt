@@ -1,0 +1,104 @@
+policy: LineageALT/evidence/prelaunch/2026-12-28/live_policy.bin (pre-reboot, item 6 rules applied)
+allow rules total: 148084
+
+== cap_hl (1) ==
+  ('hl_launcher', 'hl_launcher', 'capability', 'setpcap')
+
+== cap_tgt_hl (1) ==
+  ('hl_launcher', 'hl_launcher', 'capability', 'setpcap')
+
+== launcher_proc (20) ==
+  ('hl_launcher', 'hl_app', 'process', 'getattr,getpgid,getsched,setpgid,share,signal')
+  ('hl_launcher', 'hl_artd', 'process', 'dyntransition,getattr,getpgid,getsched,setcurrent,setpgid,share,signal')
+  ('hl_launcher', 'hl_audioserver', 'process', 'dyntransition,getattr,getpgid,getsched,setcurrent,setpgid,share,signal')
+  ('hl_launcher', 'hl_bootanim', 'process', 'dyntransition,getattr,getpgid,getsched,setcurrent,setpgid,share,signal')
+  ('hl_launcher', 'hl_cameraserver', 'process', 'dyntransition,getattr,getpgid,getsched,setcurrent,setpgid,share,signal')
+  ('hl_launcher', 'hl_heartbeat', 'process', 'dyntransition,getattr,getpgid,getsched,setcurrent,setpgid,share,signal')
+  ('hl_launcher', 'hl_hwservicemanager', 'process', 'dyntransition,getattr,getpgid,getsched,setcurrent,setpgid,share,signal')
+  ('hl_launcher', 'hl_idmap2d', 'process', 'dyntransition,getattr,getpgid,getsched,setcurrent,setpgid,share,signal')
+  ('hl_launcher', 'hl_installd', 'process', 'dyntransition,getattr,getpgid,getsched,setcurrent,setpgid,share,signal')
+  ('hl_launcher', 'hl_isolated_app', 'process', 'getattr,getpgid,getsched,setpgid,share,signal')
+  ('hl_launcher', 'hl_launcher', 'process', 'dyntransition,getattr,getcap,getpgid,getsched,setcap,setcurrent,setpgid,share,signal,transition')
+  ('hl_launcher', 'hl_mediaserver', 'process', 'dyntransition,getattr,getpgid,getsched,setcurrent,setpgid,share,signal')
+  ('hl_launcher', 'hl_servicemanager', 'process', 'dyntransition,getattr,getpgid,getsched,setcurrent,setpgid,share,signal')
+  ('hl_launcher', 'hl_sh', 'process', 'dyntransition,getattr,getpgid,getsched,setcurrent,setpgid,share,signal')
+  ('hl_launcher', 'hl_surfaceflinger', 'process', 'dyntransition,getattr,getpgid,getsched,setcurrent,setpgid,share,signal')
+  ('hl_launcher', 'hl_sys_srv', 'process', 'getattr,getpgid,getsched,setpgid,share,signal')
+  ('hl_launcher', 'hl_sys_srv_start', 'process', 'getattr,getpgid,getsched,setpgid,share,signal')
+  ('hl_launcher', 'hl_vold', 'process', 'dyntransition,getattr,getpgid,getsched,setcurrent,setpgid,share,signal')
+  ('hl_launcher', 'hl_wificond', 'process', 'dyntransition,getattr,getpgid,getsched,setcurrent,setpgid,share,signal')
+  ('hl_launcher', 'hl_zygote', 'process', 'dyntransition,getattr,getpgid,getsched,setcurrent,setpgid,share,signal')
+
+== launcher_dyn (16) ==
+  ('hl_launcher', 'hl_artd', 'process', 'dyntransition')
+  ('hl_launcher', 'hl_audioserver', 'process', 'dyntransition')
+  ('hl_launcher', 'hl_bootanim', 'process', 'dyntransition')
+  ('hl_launcher', 'hl_cameraserver', 'process', 'dyntransition')
+  ('hl_launcher', 'hl_heartbeat', 'process', 'dyntransition')
+  ('hl_launcher', 'hl_hwservicemanager', 'process', 'dyntransition')
+  ('hl_launcher', 'hl_idmap2d', 'process', 'dyntransition')
+  ('hl_launcher', 'hl_installd', 'process', 'dyntransition')
+  ('hl_launcher', 'hl_launcher', 'process', 'dyntransition')
+  ('hl_launcher', 'hl_mediaserver', 'process', 'dyntransition')
+  ('hl_launcher', 'hl_servicemanager', 'process', 'dyntransition')
+  ('hl_launcher', 'hl_sh', 'process', 'dyntransition')
+  ('hl_launcher', 'hl_surfaceflinger', 'process', 'dyntransition')
+  ('hl_launcher', 'hl_vold', 'process', 'dyntransition')
+  ('hl_launcher', 'hl_wificond', 'process', 'dyntransition')
+  ('hl_launcher', 'hl_zygote', 'process', 'dyntransition')
+
+== zygote_dyn (4) ==
+  ('hl_zygote', 'hl_app', 'process', 'dyntransition')
+  ('hl_zygote', 'hl_isolated_app', 'process', 'dyntransition')
+  ('hl_zygote', 'hl_sys_srv', 'process', 'dyntransition')
+  ('hl_zygote', 'hl_sys_srv_start', 'process', 'dyntransition')
+
+== zygote_exec_file (1) ==
+  ('hl_zygote', 'zygote_exec', 'file', 'entrypoint,execute,execute_no_trans,getattr,map,open,read')
+
+== tt_hl (2) ==
+  type_transition hl_launcher hl_guest_enter_exec:process hl_launcher;
+  type_transition ksu hl_guest_enter_exec:process hl_launcher;
+
+== binder_nonhl (0) ==
+
+== sm_other (0) ==
+
+== vold_service (6) ==
+  ('apexd', 'vold_service', 'service_manager', 'find')
+  ('gsid', 'vold_service', 'service_manager', 'find')
+  ('system_server', 'vold_service', 'service_manager', 'find')
+  ('update_verifier', 'vold_service', 'service_manager', 'find')
+  ('vdc', 'vold_service', 'service_manager', 'find')
+  ('vold', 'vold_service', 'service_manager', 'add,find')
+
+== hl_to_host (0) ==
+
+== enter_exec (2) ==
+  ('hl_launcher', 'hl_guest_enter_exec', 'file', 'entrypoint,execute,execute_no_trans,getattr,map,open,read')
+  ('ksu', 'hl_guest_enter_exec', 'file', 'execute,getattr,map,open,read')
+
+== launcher_shell_exec (1) ==
+  ('hl_launcher', 'shell_exec', 'file', 'entrypoint,execute,execute_no_trans,getattr,map,open,read')
+
+== all dyntransition from hl_* (count=20) ==
+  hl_launcher -> hl_artd
+  hl_launcher -> hl_audioserver
+  hl_launcher -> hl_bootanim
+  hl_launcher -> hl_cameraserver
+  hl_launcher -> hl_heartbeat
+  hl_launcher -> hl_hwservicemanager
+  hl_launcher -> hl_idmap2d
+  hl_launcher -> hl_installd
+  hl_launcher -> hl_launcher
+  hl_launcher -> hl_mediaserver
+  hl_launcher -> hl_servicemanager
+  hl_launcher -> hl_sh
+  hl_launcher -> hl_surfaceflinger
+  hl_launcher -> hl_vold
+  hl_launcher -> hl_wificond
+  hl_launcher -> hl_zygote
+  hl_zygote -> hl_app
+  hl_zygote -> hl_isolated_app
+  hl_zygote -> hl_sys_srv
+  hl_zygote -> hl_sys_srv_start

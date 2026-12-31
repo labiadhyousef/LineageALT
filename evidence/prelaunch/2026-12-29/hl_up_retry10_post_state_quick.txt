@@ -1,0 +1,41 @@
+=== hl_up retry10 post-state quick (2026-12-29T18:55:48Z) ===
+boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6
+selinux=Enforcing
+boot_completed=1
+flash_locked=1
+vbstate=green
+pids=24490 24462
+--- flag ---
+36:HL_WATCHDOG_EXCEPTION_APPROVED=0
+--- locks/session/watchdog ---
+ls: /data/local/tmp/honorlineage/.hl.lock: No such file or directory
+ls: /data/local/tmp/honorlineage/session_active: No such file or directory
+ls: /data/local/tmp/honorlineage/watchdog_active: No such file or directory
+--- mounts/loops ---
+--- crashlogs ---
+-rw-rw-rw- 1 root root  9046 2026-12-29 13:56 /data/local/tmp/honorlineage/crash_dmesg.log
+-rw-rw-rw- 1 root root  9416 2026-12-29 14:24 /data/local/tmp/honorlineage/crash_dmesg_20261229-142421.log
+-rw-rw-rw- 1 root root  9485 2026-12-29 14:59 /data/local/tmp/honorlineage/crash_dmesg_20261229-145914.log
+-rw-rw-rw- 1 root root  9612 2026-12-29 16:31 /data/local/tmp/honorlineage/crash_dmesg_20261229-163124.log
+-rw-rw-rw- 1 root root  9420 2026-12-29 18:23 /data/local/tmp/honorlineage/crash_dmesg_20261229-182312.log
+-rw-rw-rw- 1 root root  9616 2026-12-29 19:08 /data/local/tmp/honorlineage/crash_dmesg_20261229-190853.log
+-rw-rw-rw- 1 root root  9971 2026-12-29 19:21 /data/local/tmp/honorlineage/crash_dmesg_20261229-192153.log
+-rw-rw-rw- 1 root root  9928 2026-12-29 19:44 /data/local/tmp/honorlineage/crash_dmesg_20261229-194407.log
+-rw-rw-rw- 1 root root 30170 2026-12-29 13:56 /data/local/tmp/honorlineage/crash_logcat_tail.log
+-rw-rw-rw- 1 root root 30965 2026-12-29 14:24 /data/local/tmp/honorlineage/crash_logcat_tail_20261229-142421.log
+-rw-rw-rw- 1 root root 30704 2026-12-29 14:59 /data/local/tmp/honorlineage/crash_logcat_tail_20261229-145914.log
+-rw-rw-rw- 1 root root 30682 2026-12-29 16:31 /data/local/tmp/honorlineage/crash_logcat_tail_20261229-163124.log
+-rw-rw-rw- 1 root root 30758 2026-12-29 18:23 /data/local/tmp/honorlineage/crash_logcat_tail_20261229-182312.log
+-rw-rw-rw- 1 root root 30561 2026-12-29 19:08 /data/local/tmp/honorlineage/crash_logcat_tail_20261229-190853.log
+-rw-rw-rw- 1 root root 30400 2026-12-29 19:21 /data/local/tmp/honorlineage/crash_logcat_tail_20261229-192153.log
+-rw-rw-rw- 1 root root 30069 2026-12-29 19:44 /data/local/tmp/honorlineage/crash_logcat_tail_20261229-194407.log
+crash_count=16
+--- audit_lost ---
+[23053.375963] audit: audit_lost=26570 audit_rate_limit=5 audit_backlog_limit=64
+--- staged helper labels/modes ---
+drwxrwx--x 26 system system u:object_r:shell_data_file:s0   3452 2026-12-29 19:44 /data/local/tmp/honorlineage/data
+drwxr-xr-x  4 root   root   u:object_r:shell_data_file:s0   3452 2026-12-28 15:51 /data/local/tmp/honorlineage/data/local
+drwx------  2 root   root   u:object_r:system_data_file:s0  3452 2026-12-28 15:51 /data/local/tmp/honorlineage/data/local/hlbin
+-rwx------ 1 root root u:object_r:toolbox_exec:s0         1710600 2026-12-29 19:43 /data/local/tmp/honorlineage/data/local/hlbin/busybox
+-rwx------ 1 root root u:object_r:hl_guest_enter_exec:s0   895360 2026-12-29 19:43 /data/local/tmp/honorlineage/data/local/hlbin/hl_guest_enter
+-rwx------ 1 root root u:object_r:hl_heartbeat_exec:s0     889664 2026-12-29 19:43 /data/local/tmp/honorlineage/data/local/hlbin/hl_guest_heartbeat

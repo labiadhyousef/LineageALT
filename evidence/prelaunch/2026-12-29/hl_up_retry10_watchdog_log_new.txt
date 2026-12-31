@@ -1,0 +1,8 @@
+[hl_wd 22423325] start lease=/data/local/tmp/honorlineage/host_backup/watchdog_active heartbeat=/data/local/tmp/honorlineage/data/local/tmp/honorlineage/guest_heartbeat feed_cmd=/data/local/tmp/honorlineage/out/hl_rt_kick dry_run=0
+[hl_wd 22423347] feed ok
+[hl_wd 22423347] alive hb_age_ms=-1 lease=yes last_feed=22423327
+[hl_wd 22428382] feed ok
+[hl_wd 22428382] alive hb_age_ms=-1 lease=yes last_feed=22428341
+[hl_wd 22433421] feed ok
+[hl_wd 22433421] alive hb_age_ms=-1 lease=yes last_feed=22433400
+[hl_wd 22436532] stop signal; exiting cleanly (no recovery)

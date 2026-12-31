@@ -1,0 +1,4 @@
+sh_domain=u:r:hl_sh:s0
+host_adb_data_read_rc=1
+/system/bin/sh: can't open /data/adb/ksud: Permission denied
+SH_RC=0

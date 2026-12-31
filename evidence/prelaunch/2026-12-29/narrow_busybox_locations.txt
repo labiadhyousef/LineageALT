@@ -1,0 +1,29 @@
+=== live policy contains hl_launcher? ===
+0
+=== toybox applets ===
+none
+=== toybox version ===
+[ acpi base64 basename blkdiscard blkid blockdev brctl cal cat chattr
+chcon chgrp chmod chown chroot chrt cksum clear cmp comm cp cpio cut
+=== ksu busybox ===
+BusyBox v1.36.1.1 topjohnwu (2024-10-06 01:38:43 PDT) multi-call binary.
+BusyBox is copyrighted by many authors between 1998-2015.
+mount
+pivot_root
+umount
+=== staged busybox perms/parents ===
+drwxr-xr-x 13 root   root   u:object_r:shell_data_file:s0      3452 2026-12-29 11:23 /data/local/tmp/honorlineage
+drwxrwx--x 26 system system u:object_r:shell_data_file:s0      3452 2026-12-29 11:23 /data/local/tmp/honorlineage/data
+drwxr-xr-x  4 root   root   u:object_r:shell_data_file:s0      3452 2026-12-28 15:51 /data/local/tmp/honorlineage/data/local
+drwx------  2 root   root   u:object_r:system_data_file:s0     3452 2026-12-28 15:51 /data/local/tmp/honorlineage/data/local/hlbin
+-rwx------  1 root   root   u:object_r:system_file:s0       1710600 2026-12-28 18:30 /data/local/tmp/honorlineage/data/local/hlbin/busybox
+BusyBox v1.36.1.1 topjohnwu (2024-10-06 01:38:43 PDT) multi-call binary.
+BusyBox is copyrighted by many authors between 1998-2015.
+mount
+pivot_root
+umount
+=== mount options /data /dev ===
+42 41 0:16 / /dev rw,nosuid,relatime shared:2 - tmpfs tmpfs rw,seclabel,size=1787364k,nr_inodes=446841,mode=755
+279 41 254:26 / /data rw,nosuid,nodev,noatime shared:66 - f2fs /dev/block/dm-26 rw,lazytime,seclabel,background_gc=on,discard,no_heap,user_xattr,inline_xattr,acl,inline_data,inline_dentry,flush_merge,extent_cache,mode=adaptive,active_logs=6,reserve_root=32768,resuid=0,resgid=1065,inlinecrypt,alloc_mode=default,checkpoint_merge,fsync_mode=nobarrier,compress_algorithm=lz4,compress_log_size=2,compress_mode=fs,compress_cache,memory=normal
+384 284 254:26 /data /data_mirror/data_ce/null/0 rw,nosuid,nodev,noatime shared:66 - f2fs /dev/block/dm-26 rw,lazytime,seclabel,background_gc=on,discard,no_heap,user_xattr,inline_xattr,acl,inline_data,inline_dentry,flush_merge,extent_cache,mode=adaptive,active_logs=6,reserve_root=32768,resuid=0,resgid=1065,inlinecrypt,alloc_mode=default,checkpoint_merge,fsync_mode=nobarrier,compress_algorithm=lz4,compress_log_size=2,compress_mode=fs,compress_cache,memory=normal
+383 279 254:26 /data /data/user/0 rw,nosuid,nodev,noatime shared:66 - f2fs /dev/block/dm-26 rw,lazytime,seclabel,background_gc=on,discard,no_heap,user_xattr,inline_xattr,acl,inline_data,inline_dentry,flush_merge,extent_cache,mode=adaptive,active_logs=6,reserve_root=32768,resuid=0,resgid=1065,inlinecrypt,alloc_mode=default,checkpoint_merge,fsync_mode=nobarrier,compress_algorithm=lz4,compress_log_size=2,compress_mode=fs,compress_cache,memory=normal

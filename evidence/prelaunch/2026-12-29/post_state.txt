@@ -1,0 +1,21 @@
+date=Tue Dec 29 10:17:20 CET 2026
+getenforce=Enforcing
+boot_id=e0ddbf0e-0742-4044-8fe9-e3a588609526
+uptime=18958.25 47588.20
+--- services
+zygote64: 1439
+zygote: 1440
+system_server: 2422
+netd: 1438
+surfaceflinger: 1704
+--- host_backup
+total 10
+drwxr-xr-x  2 root root 3452 2026-12-28 12:03 .
+drwxr-xr-x 12 root root 3452 2026-12-28 18:30 ..
+-rw-rw-rw-  1 root root   10 2026-12-28 18:30 orig_selinux
+--- stray procs
+none
+--- staged helper
+-rwxr-xr-x 1 root root u:object_r:hl_guest_enter_exec:s0  895360 2026-12-29 10:05 /dev/hl_selinux_check/hl_guest_enter
+--- rules sha
+fb97122d99a6f257ffbb0c0bd2d0d8231c8d25e5cf7336705598e7a22ebb9269  /data/local/tmp/honorlineage/runtime/selinux_rules.txt

@@ -1,0 +1,5 @@
+VERIFY_RC=0
+launcher_domain=u:r:hl_launcher:s0
+INNER_READ_RC=0
+sh_domain=u:r:hl_sh:s0
+SH_READ_RC=0

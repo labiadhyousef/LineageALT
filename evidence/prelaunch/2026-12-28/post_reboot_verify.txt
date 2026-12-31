@@ -1,0 +1,21 @@
+post-reboot verification 2026-12-29T08:43:01Z
+boot_id=e0ddbf0e-0742-4044-8fe9-e3a588609526
+Enforcing
+--- script hashes
+86e3e47f186aee16f3afc0f4f76c84a92efeb1512f67acb669dab5a6cbd1b753  /data/local/tmp/honorlineage/runtime/switch.sh
+1f9f0ec3a1b6b2e7cde5b867e3fcb34ba19df8820683e790c3fc69981161a9bc  /data/local/tmp/honorlineage/runtime/prepare.sh
+99a2a701f0b220234c0f43a1799a14d662bcbb27f3d9474e5e8317916f788796  /data/local/tmp/honorlineage/runtime/inner.sh
+fe54c03c4a396611f24725bed1cf7a0e26f06c0d50076508bfff332e5db24d6b  /data/local/tmp/honorlineage/runtime/hl_wd_recover.sh
+--- rules hash
+4d23c1d35ae083494549d527c02c8408f1ea66a9b65f9dc364898b09d215348b  /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+--- sepolicy check
+rc=0
+--- staging mounts/loops
+0
+0
+--- watchdog markers
+orig_selinux
+--- leftover helper
+ls: /dev/hl_selinux_check: No such file or directory
+--- stray procs
+none

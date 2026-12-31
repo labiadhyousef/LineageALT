@@ -1,0 +1,49 @@
+=== state ===
+date_local=2026-12-29T18:28:02
+boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6
+selinux=Enforcing
+boot_completed=1
+flash_locked=1
+vbstate=green
+pids=23383 29383 29416 
+flag=36:HL_WATCHDOG_EXCEPTION_APPROVED=0
+=== locks ===
+ls: /data/local/tmp/honorlineage/.hl.lock: No such file or directory
+ls: /data/local/tmp/honorlineage/host_backup/session_active: No such file or directory
+ls: /data/local/tmp/honorlineage/host_backup/watchdog_active: No such file or directory
+-rw-rw-rw- 1 root root 0 2026-12-29 18:23 /data/local/tmp/honorlineage/host_backup/planned_exit
+=== hl mounts ===
+=== hl loops ===
+=== binder symlinks/labels ===
+lrwxrwxrwx 1 root root 20 2026-12-29 13:26 /dev/binder -> /dev/binderfs/binder
+lrwxrwxrwx 1 root root 22 2026-12-29 13:26 /dev/hwbinder -> /dev/binderfs/hwbinder
+lrwxrwxrwx 1 root root 23 2026-12-29 13:26 /dev/vndbinder -> /dev/binderfs/vndbinder
+
+/dev/binderfs:
+total 0
+crw-rw-rw- 1 root root 234,   1 2026-12-29 13:26 binder
+crw------- 1 root root 234,   0 2026-12-29 13:26 binder-control
+drwxr-xr-x 3 root root        0 2026-12-29 13:26 binder_logs
+drwxr-xr-x 2 root root        0 2026-12-29 13:26 features
+crw-rw-rw- 1 root root 234,   2 2026-12-29 13:26 hwbinder
+crw-rw-rw- 1 root root 234,   3 2026-12-29 13:26 vndbinder
+ls: /hl_binderfs: No such file or directory
+u:object_r:binder_device:s0    /dev/binder
+u:object_r:binderfs:s0         /dev/binderfs
+u:object_r:binder_device:s0    /dev/binderfs/binder
+u:object_r:hwbinder_device:s0  /dev/binderfs/hwbinder
+u:object_r:vndbinder_device:s0 /dev/binderfs/vndbinder
+=== mountinfo dev/binder ===
+42 41 0:16 / /dev rw,nosuid,relatime shared:2 - tmpfs tmpfs rw,seclabel,size=1787364k,nr_inodes=446841,mode=755
+167 42 0:31 / /dev/binderfs rw,relatime shared:36 - binder binder rw,max=1048576,stats=global
+=== crash hashes ===
+0cebdc5767ab5dd6c097154ee7a174941454edd120f3b7db24da45d6e7b8ee63  /data/local/tmp/honorlineage/crash_logcat_tail_20261229-163124.log
+2a7ecbf8c039fc87137725fb162e1cb581bd8ba3b3577216f3c2d2448e8ab7cc  /data/local/tmp/honorlineage/crash_dmesg_20261229-182312.log
+3b3881ce9ad32017e72fbe1c3932cf58b316bb6dcd3bcd601231bdf435f5b72e  /data/local/tmp/honorlineage/crash_logcat_tail_20261229-182312.log
+4b373047a16c014c6856a183b6bf52e5981a6a02263b88114dd97e6acfcbaef2  /data/local/tmp/honorlineage/crash_dmesg_20261229-142421.log
+50b5411a8d1276ce5f6af414defd7fe5f64af9ebde7d4b9df26649ebd2afdaef  /data/local/tmp/honorlineage/crash_dmesg.log
+7bbba2752a5496247925b51d8845a159611a44dcc56a2359b9cc75899d440fed  /data/local/tmp/honorlineage/crash_dmesg_20261229-145914.log
+8bae28cd767bd1b82104e78e0f37ae7100792248689c6462347f9ab2b35e9ee1  /data/local/tmp/honorlineage/crash_logcat_tail_20261229-142421.log
+e14f4db56c7109ef7bcd8d3c4a4e5982325e35ba3bbda1ac48f95b736d363e50  /data/local/tmp/honorlineage/crash_logcat_tail_20261229-145914.log
+eba2283379cd4a78462641f49be8fc1aa80d5ed63ec270bd8bbec4775c9f5980  /data/local/tmp/honorlineage/crash_logcat_tail.log
+f444d9ab07317143ddba566da1f96c225eeadb6ed84d71a439983529aa6ddcd2  /data/local/tmp/honorlineage/crash_dmesg_20261229-163124.log

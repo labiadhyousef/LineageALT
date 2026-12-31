@@ -1,0 +1,25 @@
+=== retry3 host framework recovery check ===
+date_utc=2026-12-29T13:00:49Z
+boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6
+uptime_seconds=2066.85
+selinux=Enforcing
+vbstate=green
+flash_locked=1
+root_id=uid=0(root) gid=0(root) groups=0(root),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r),1078(ext_data_rw),1079(ext_obb_rw),3001(net_bt_admin),3002(net_bt),3003(inet),3006(net_bw_stats),3009(readproc),3011(uhid),3012(readtracefs) context=u:r:ksu:s0
+ksud=ksud 3.4.2 (uapi: 5)
+sys.boot_completed=1
+init.svc.zygote=running
+init.svc.zygote_secondary=running
+init.svc.surfaceflinger=running
+init.svc.netd=running
+zygote=23377 23370
+system_server=23566
+surfaceflinger=20989
+netd=23383
+--- framework restart evidence ---
+12-29 13:58:06.472 21301 21737 E AndroidRuntime: java.lang.RuntimeException: Failed to inform zygote of boot_completed
+12-29 13:58:06.472 21301 21737 E AndroidRuntime: Caused by: android.os.ZygoteStartFailedEx: Error connecting to zygote
+--- honorlineage leftovers ---
+ls: /data/local/tmp/honorlineage/.hl.lock: No such file or directory
+ls: /data/local/tmp/honorlineage/host_backup/watchdog_active: No such file or directory
+ls: /data/local/tmp/honorlineage/host_backup/session_active: No such file or directory

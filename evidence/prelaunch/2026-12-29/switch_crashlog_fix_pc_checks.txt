@@ -1,0 +1,34 @@
+=== switch.sh crashlog preservation patch PC checks ===
+date_utc=2026-12-29T13:19:11Z
+local_switch_sha=44f04f613a07f7f74c609d1676878929bc59dd272e3228b632bf81de09880d3b
+--- relevant lines 802-806 ---
+   802	cp -f "$RT/inner.sh" "$STAGE/data/inner.sh"
+   803	chmod 700 "$STAGE/data/inner.sh"
+   804	# Existing crash_dmesg.log/crash_logcat_tail.log are preserved; new captures use timestamped names.
+   805	rm -f "$BACKUP/planned_exit" "$STAGE/guest_logcat.log"* "$STAGE/adb_watchdog.log" 2>/dev/null || true
+   806	if [ "${HL_DEBUG_LOGCAT:-0}" = "1" ]; then
+--- relevant lines 829-842 ---
+   829	    fi
+   830	    echo "[$(date "+%H:%M:%S")] [failsafe] inner.sh exited (rc=$rc)" >> "'"$LOG"'"
+   831	    if [ -f "'"$BACKUP"'/session_active" ]; then
+   832	      _cap_ts=$(date "+%Y%m%d-%H%M%S")
+   833	      dmesg | tail -n 120 > "'"$STAGE"'/crash_dmesg_${_cap_ts}.log" 2>&1 || true
+   834	      logcat -d -t 250 > "'"$STAGE"'/crash_logcat_tail_${_cap_ts}.log" 2>&1 || true
+   835	      echo "[$(date "+%H:%M:%S")] [failsafe] New crash captures: $STAGE/crash_dmesg_${_cap_ts}.log $STAGE/crash_logcat_tail_${_cap_ts}.log" >> "'"$LOG"'"
+   836	      setprop sys.usb.config adb 2>/dev/null || true
+   837	      setprop ctl.start adbd 2>/dev/null || true
+   838	      sleep 3
+   839	      if [ -f "'"$BACKUP"'/session_active" ] && [ "'"$_auto_ret"'" = "1" ]; then
+   840	        echo "[$(date "+%H:%M:%S")] [failsafe] Auto-returning to MagicOS 10 in-place..." >> "'"$LOG"'"
+   841	        HL_RETURN_INPLACE=1 /system/bin/sh "'"$RT"'/return.sh" >> "'"$LOG"'" 2>&1
+   842	      fi
+--- sh -n runtime/switch.sh ---
+sh_n_rc=0
+inner_sh_n_rc=0
+--- extracted inner capture lines ---
+    10	    if [ -f "/tmp/backup/session_active" ]; then
+    11	      _cap_ts=$(date "+%Y%m%d-%H%M%S")
+    12	      dmesg | tail -n 120 > "/tmp/stage/crash_dmesg_${_cap_ts}.log" 2>&1 || true
+    13	      logcat -d -t 250 > "/tmp/stage/crash_logcat_tail_${_cap_ts}.log" 2>&1 || true
+    14	      echo "[$(date "+%H:%M:%S")] [failsafe] New crash captures: $STAGE/crash_dmesg_${_cap_ts}.log $STAGE/crash_logcat_tail_${_cap_ts}.log" >> "/tmp/log"
+    15	      setprop sys.usb.config adb 2>/dev/null || true

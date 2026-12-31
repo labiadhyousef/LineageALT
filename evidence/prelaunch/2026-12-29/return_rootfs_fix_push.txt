@@ -1,0 +1,22 @@
+=== device push: selinux_rules + return.sh ===
+date_utc=2026-12-29T13:10:05Z
+--- local hashes ---
+1588d1acc0f64d0725627741ac0702b83531f6bf9907033bb16e7b6f29da8d4b  runtime/selinux_rules.txt
+d9dc10079f78ced74263e00cb311c8577e6af98c955ab1263122a906ab90a7a9  runtime/return.sh
+--- device hashes before ---
+824433a246911ab313c43da13fcfa0f3e3825bf544cce57158ea682fc40da72a  /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+aac02053efcfe7cd16ea09772f920591745c8c12b6fd6f1d825ae6777a31c3c6  /data/local/tmp/honorlineage/runtime/return.sh
+--- adb push selinux_rules ---
+runtime/selinux_rules.txt: 1 file pushed, 0 skipped. 241.9 MB/s (174665 bytes in 0.001s)
+push_rules_rc=0
+--- adb push return.sh ---
+runtime/return.sh: 1 file pushed, 0 skipped. 123.6 MB/s (17762 bytes in 0.000s)
+push_return_rc=0
+--- device after ---
+1588d1acc0f64d0725627741ac0702b83531f6bf9907033bb16e7b6f29da8d4b  /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+d9dc10079f78ced74263e00cb311c8577e6af98c955ab1263122a906ab90a7a9  /data/local/tmp/honorlineage/runtime/return.sh
+-rw-r--r-- 1 root root  17762 2026-12-29 14:08 /data/local/tmp/honorlineage/runtime/return.sh
+-rw-r--r-- 1 root root 174665 2026-12-29 14:08 /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+1531:allow hl_launcher postinstall_mnt_dir dir { getattr mounton open read search }
+1537:allow hl_launcher rootfs dir { search getattr mounton }
+date_utc_after=2026-12-29T13:10:05Z

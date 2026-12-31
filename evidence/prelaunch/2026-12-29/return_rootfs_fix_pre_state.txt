@@ -1,0 +1,35 @@
+=== pre push/apply state ===
+date_utc=2026-12-29T13:09:42Z
+serial=[REDACTED_DEVICE_SERIAL]
+device
+boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6
+uptime=2599.95
+selinux=Enforcing
+vbstate=green
+flash_locked=1
+root_id=uid=0(root) gid=0(root) groups=0(root),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r),1078(ext_data_rw),1079(ext_obb_rw),3001(net_bt_admin),3002(net_bt),3003(inet),3006(net_bw_stats),3009(readproc),3011(uhid),3012(readtracefs) context=u:r:ksu:s0
+boot_completed=1
+zygote=running
+zygote_secondary=running
+surfaceflinger=running
+netd=running
+system_server_pid=23566
+netd_pid=23383
+--- device file hashes before ---
+824433a246911ab313c43da13fcfa0f3e3825bf544cce57158ea682fc40da72a  /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+aac02053efcfe7cd16ea09772f920591745c8c12b6fd6f1d825ae6777a31c3c6  /data/local/tmp/honorlineage/runtime/return.sh
+ac93479efa50a3cb1dd26a065e4403c23f1d06bec1da4e32aed1198251c6deb0  /data/local/tmp/honorlineage/runtime/switch.sh
+42880e4af4071a5715fb82936a5d14e258ef38dd6517e775dab1cb2d4fdb2d7c  /data/local/tmp/honorlineage/runtime/inner.sh
+51675c6d5c48b3a4903578bddb7d9a83555015ae2c2b5b0dd2459c1b27163726  /data/local/tmp/honorlineage/config.env
+--- config flag ---
+36:HL_WATCHDOG_EXCEPTION_APPROVED=0
+--- rule lines before ---
+1531:allow hl_launcher postinstall_mnt_dir dir { getattr mounton open read search }
+1537:allow hl_launcher rootfs dir { search getattr }
+--- hl mounts/loops/leases ---
+ls: /data/local/tmp/honorlineage/.hl.lock: No such file or directory
+ls: /data/local/tmp/honorlineage/host_backup/session_active: No such file or directory
+ls: /data/local/tmp/honorlineage/host_backup/watchdog_active: No such file or directory
+--- avc baseline counts ---
+dmesg_avc=3
+logcat_avc=19

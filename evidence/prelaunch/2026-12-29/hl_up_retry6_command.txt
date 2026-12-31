@@ -1,0 +1,14 @@
+=== hl_up retry6 command ===
+start_utc=2026-12-29T15:30:42Z
+baseline_boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6
+baseline_audit_lost=14564
+baseline_rate_limit_lines=1
+baseline_switch_log_lines=16454
+baseline_return_log_mtime=1798552800
+baseline_crash_count=6
+baseline_guest_boot_log_sha=7d7398a67fa6f8828522acc496faa048b516d835310c36de45da2875ba4c3c76
+command=adb -s [REDACTED_DEVICE_SERIAL] shell 'HL_WATCHDOG_EXCEPTION_APPROVED=1 /system/bin/sh /data/local/tmp/honorlineage/runtime/hl up'
+launch_device_epoch=1798558241
+hl: switching to LineageOS 22.2 in background (~25-35s). Log: /data/local/tmp/honorlineage/hl_switch.log
+launch_rc=0
+end_utc=2026-12-29T15:30:42Z

@@ -1,0 +1,20 @@
+Tue Dec 29 10:04:05 CET 2026
+getenforce=Enforcing
+boot_id=e0ddbf0e-0742-4044-8fe9-e3a588609526
+uptime=18163.59 41411.47
+--- host_backup
+total 10
+drwxr-xr-x  2 root root 3452 2026-12-28 12:03 .
+drwxr-xr-x 12 root root 3452 2026-12-28 18:30 ..
+-rw-rw-rw-  1 root root   10 2026-12-28 18:30 orig_selinux
+--- services
+zygote64: 1439
+zygote: 1440
+system_server: 2422
+netd: 1438
+surfaceflinger: 1704
+--- staged helper sha
+f71eb1a02781a98a7e5e37eacd419ae2d370cbbdf55c301d9eaf210a31ab69ff  /data/local/tmp/honorlineage/data/local/hlbin/hl_guest_enter
+f71eb1a02781a98a7e5e37eacd419ae2d370cbbdf55c301d9eaf210a31ab69ff  /data/local/tmp/honorlineage/out/hl_guest_enter
+--- boots
+1

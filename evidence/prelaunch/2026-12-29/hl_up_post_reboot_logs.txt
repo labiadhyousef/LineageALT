@@ -1,0 +1,364 @@
+capture_utc=2026-12-29T10:28:50Z
+=== stage listing ===
+total 2572391
+drwxr-xr-x 13 root   root         3452 2026-12-29 11:23 .
+drwxrwx--x  9 shell  shell        3452 2026-12-29 11:26 ..
+drwxrwxrwx  2 root   root         3452 2026-12-29 11:23 .hl.lock
+-rw-r--r--  1 root   root        19826 2026-12-28 18:30 apex-info-list.filtered.xml
+drwxr-xr-x  2 root   root         3452 2026-12-28 14:58 apex_mnt
+drwxr-xr-x  2 root   root         3452 2026-12-28 15:00 apex_unpacked
+-rw-r--r--  1 root   root         2682 2026-12-28 11:41 config.env
+-rw-rw-rw-  1 root   root         9667 2026-12-29 11:23 crash_dmesg.log
+-rw-rw-rw-  1 root   root        31000 2026-12-29 11:23 crash_logcat_tail.log
+drwxrwx--x 26 system system       3452 2026-12-29 11:23 data
+drwxrwxrwx  2 root   root         3452 2026-12-28 11:51 dryrun
+-rw-rw-rw-  1 root   root          429 2026-12-29 11:23 guest_boot.log
+drwxr-xr-x  2 root   root         3452 2026-12-28 11:03 guest_ksu_profiles
+drwxr-xr-x  3 system system       3452 2026-12-28 15:51 guest_metadata
+-rw-rw-rw-  1 root   root          694 2026-12-29 11:23 hl_switch.log
+drwxr-xr-x  3 root   root         3452 2026-12-29 11:23 host_backup
+-rw-r--r--  1 root   root      7438336 2026-12-28 15:00 nfcservices.apex
+drwxr-xr-x  2 root   root         3452 2026-12-28 21:32 out
+-rw-rw-rw-  1 root   root         1623 2026-12-28 18:30 prepare_only.log
+-rwxr-xr-x  1 root   root         1480 2026-12-28 18:30 prepare_only_inner.sh
+-rw-rw-rw-  1 root   root          431 2026-12-29 11:23 return.log
+drwxrwxrwx  7 root   root         3452 2026-12-28 14:58 rootfs
+drwxr-xr-x  2 root   root         3452 2026-12-29 11:08 runtime
+-rw-rw-rw-  1 root   root       408949 2026-12-29 11:23 switch.log
+-rw-r--r--  1 root   root   2623557632 2026-01-05 13:23 system.raw
+-rw-rw-rw-  1 root   root          562 2026-12-29 11:23 watchdog.log
+-rw-------  1 root   root          103 2026-12-29 11:23 watchdog_status
+=== guest_boot.log ===
+[inner] Pivoting root to /data/local/tmp/honorlineage/rootfs...
+/data/local/tmp/honorlineage/data/inner.sh[42]: busybox: inaccessible or not found
+/data/local/tmp/honorlineage/data/inner.sh[46]: busybox: inaccessible or not found
+/data/local/tmp/honorlineage/data/inner.sh[46]: busybox: inaccessible or not found
+/data/local/tmp/honorlineage/data/inner.sh[46]: busybox: inaccessible or not found
+[inner] FATAL: pivot_root failed
+=== hl_switch.log ===
+[11:22:55] [switch] SELinux policy preflight passed (strict parse)
+[11:22:56] [switch] Running prepare.sh...
+[switch] watchdog lease active (pid 15434)
+[11:23:02] [switch] Stopping host framework (guest_audio=0 guest_camera=0 guest_media=0)...
+[11:23:06] [switch] Snapshotting quiescent host credential state...
+[11:23:08] [switch] Launching guest LineageOS 23.2 container (inner.sh, HL_FORCE_JIT_ZYGOTE=1)...
+[11:23:08] [switch] Applied SELinux policy rules from /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+[11:23:08] [switch] Verified hl_guest_enter transition (hl_launcher enforcing)
+[11:23:09] [switch] Guest container launched. Logs: /data/local/tmp/honorlineage/guest_boot.log
+=== switch.log tail 120 ===
+NormalPerm(NormalPerm { op: "allow", source: ["hl_cameraserver"], target: ["vendor_default_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_cameraserver"], target: ["audio_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_cameraserver"], target: ["audio_config_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_cameraserver"], target: ["bluetooth_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_cameraserver"], target: ["radio_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_cameraserver"], target: ["nfc_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_cameraserver"], target: ["wifi_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_cameraserver"], target: ["apexd_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_cameraserver"], target: ["firstboot_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_cameraserver"], target: ["bootanim_config_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_cameraserver"], target: ["bootanim_system_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_cameraserver"], target: ["bootloader_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_cameraserver"], target: ["bootloader_boot_reason_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_cameraserver"], target: ["boot_status_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_cameraserver"], target: ["boottime_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_cameraserver"], target: ["boottime_public_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_cameraserver"], target: ["device_config_runtime_native_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_cameraserver"], target: ["device_config_reset_performed_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_cameraserver"], target: ["log_tag_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_cameraserver"], target: ["persist_debug_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_cameraserver"], target: ["surfaceflinger_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_cameraserver"], target: ["graphics_config_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_cameraserver"], target: ["hwservicemanager_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_cameraserver"], target: ["fingerprint_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_mediaserver"], target: ["exported_default_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_mediaserver"], target: ["exported_system_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_mediaserver"], target: ["exported3_system_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_mediaserver"], target: ["system_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_mediaserver"], target: ["vendor_default_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_mediaserver"], target: ["audio_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_mediaserver"], target: ["audio_config_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_mediaserver"], target: ["bluetooth_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_mediaserver"], target: ["radio_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_mediaserver"], target: ["nfc_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_mediaserver"], target: ["wifi_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_mediaserver"], target: ["apexd_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_mediaserver"], target: ["firstboot_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_mediaserver"], target: ["bootanim_config_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_mediaserver"], target: ["bootanim_system_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_mediaserver"], target: ["bootloader_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_mediaserver"], target: ["bootloader_boot_reason_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_mediaserver"], target: ["boot_status_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_mediaserver"], target: ["boottime_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_mediaserver"], target: ["boottime_public_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_mediaserver"], target: ["device_config_runtime_native_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_mediaserver"], target: ["device_config_reset_performed_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_mediaserver"], target: ["log_tag_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_mediaserver"], target: ["persist_debug_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_mediaserver"], target: ["surfaceflinger_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_mediaserver"], target: ["graphics_config_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_mediaserver"], target: ["hwservicemanager_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_mediaserver"], target: ["fingerprint_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["exported_default_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["exported_system_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["exported3_system_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["system_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["vendor_default_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["audio_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["audio_config_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["bluetooth_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["radio_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["nfc_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["wifi_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["apexd_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["firstboot_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["bootanim_config_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["bootanim_system_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["bootloader_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["bootloader_boot_reason_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["boot_status_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["boottime_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["boottime_public_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["device_config_runtime_native_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["device_config_reset_performed_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["log_tag_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["persist_debug_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["surfaceflinger_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["graphics_config_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["hwservicemanager_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["fingerprint_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["exported_default_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["exported_system_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["exported3_system_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["system_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["vendor_default_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["audio_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["audio_config_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["bluetooth_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["radio_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["nfc_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["wifi_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["apexd_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["firstboot_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["bootanim_config_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["bootanim_system_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["bootloader_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["bootloader_boot_reason_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["boot_status_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["boottime_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["boottime_public_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["device_config_runtime_native_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["device_config_reset_performed_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["log_tag_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["persist_debug_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["surfaceflinger_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["graphics_config_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["hwservicemanager_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["fingerprint_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+[11:23:08] [switch] Applied SELinux policy rules from /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+[11:23:08] [switch] Verified hl_guest_enter transition (hl_launcher enforcing)
+[11:23:09] [switch] Guest container launched. Logs: /data/local/tmp/honorlineage/guest_boot.log
+[11:23:09] [failsafe] inner.sh exited (rc=1)
+[11:23:12] [failsafe] Auto-returning to MagicOS 10 in-place...
+[11:23:12] [return] Starting return to MagicOS 10 (inplace=1, guest_only=0)...
+[11:23:13] [return] Killed 0 guest process(es) in pass 1
+[11:23:15] [return] Killed 0 guest process(es) in pass 2
+/data/local/tmp/honorlineage/runtime/return.sh[335]: can't create /data/local/tmp/honorlineage/state/bypass_charging: No such file or directory
+[11:23:18] [return] Restored normal charging & stock speed defaults (hl_charge.sh)
+[11:23:18] [return] In-place Gate A passed. Restarting MagicOS 10 framework...
+[11:23:25] [return] MagicOS 10 system_server restored in-place (pid=16279).
+=== switch.log filtered markers ===
+828:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["hl_idmap2d"], class: ["process"], perm: ["signal", "getsched", "getpgid", "setpgid", "share", "getattr"] })
+829:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["hl_idmap2d"], class: ["fd"], perm: ["use"] })
+830:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["hl_artd"], class: ["process"], perm: ["signal", "getsched", "getpgid", "setpgid", "share", "getattr"] })
+831:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["hl_artd"], class: ["fd"], perm: ["use"] })
+832:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["hl_audioserver"], class: ["process"], perm: ["signal", "getsched", "getpgid", "setpgid", "share", "getattr"] })
+833:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["hl_audioserver"], class: ["fd"], perm: ["use"] })
+834:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["hl_cameraserver"], class: ["process"], perm: ["signal", "getsched", "getpgid", "setpgid", "share", "getattr"] })
+835:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["hl_cameraserver"], class: ["fd"], perm: ["use"] })
+836:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["hl_mediaserver"], class: ["process"], perm: ["signal", "getsched", "getpgid", "setpgid", "share", "getattr"] })
+837:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["hl_mediaserver"], class: ["fd"], perm: ["use"] })
+838:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["hl_sh"], class: ["process"], perm: ["signal", "getsched", "getpgid", "setpgid", "share", "getattr"] })
+839:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["hl_sh"], class: ["fd"], perm: ["use"] })
+840:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["hl_heartbeat"], class: ["process"], perm: ["signal", "getsched", "getpgid", "setpgid", "share", "getattr"] })
+841:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["hl_heartbeat"], class: ["fd"], perm: ["use"] })
+842:NormalPerm(NormalPerm { op: "allow", source: ["hl_zygote"], target: ["hl_launcher"], class: ["process"], perm: ["signal", "getsched", "getpgid", "setpgid", "share", "getattr"] })
+843:NormalPerm(NormalPerm { op: "allow", source: ["hl_zygote"], target: ["hl_launcher"], class: ["fd"], perm: ["use"] })
+882:NormalPerm(NormalPerm { op: "allow", source: ["hl_sys_srv_start"], target: ["hl_launcher"], class: ["process"], perm: ["signal", "getsched", "getpgid", "setpgid", "share", "getattr"] })
+883:NormalPerm(NormalPerm { op: "allow", source: ["hl_sys_srv_start"], target: ["hl_launcher"], class: ["fd"], perm: ["use"] })
+922:NormalPerm(NormalPerm { op: "allow", source: ["hl_sys_srv"], target: ["hl_launcher"], class: ["process"], perm: ["signal", "getsched", "getpgid", "setpgid", "share", "getattr"] })
+923:NormalPerm(NormalPerm { op: "allow", source: ["hl_sys_srv"], target: ["hl_launcher"], class: ["fd"], perm: ["use"] })
+962:NormalPerm(NormalPerm { op: "allow", source: ["hl_isolated_app"], target: ["hl_launcher"], class: ["process"], perm: ["signal", "getsched", "getpgid", "setpgid", "share", "getattr"] })
+963:NormalPerm(NormalPerm { op: "allow", source: ["hl_isolated_app"], target: ["hl_launcher"], class: ["fd"], perm: ["use"] })
+1002:NormalPerm(NormalPerm { op: "allow", source: ["hl_app"], target: ["hl_launcher"], class: ["process"], perm: ["signal", "getsched", "getpgid", "setpgid", "share", "getattr"] })
+1003:NormalPerm(NormalPerm { op: "allow", source: ["hl_app"], target: ["hl_launcher"], class: ["fd"], perm: ["use"] })
+1042:NormalPerm(NormalPerm { op: "allow", source: ["hl_servicemanager"], target: ["hl_launcher"], class: ["process"], perm: ["signal", "getsched", "getpgid", "setpgid", "share", "getattr"] })
+1043:NormalPerm(NormalPerm { op: "allow", source: ["hl_servicemanager"], target: ["hl_launcher"], class: ["fd"], perm: ["use"] })
+1082:NormalPerm(NormalPerm { op: "allow", source: ["hl_hwservicemanager"], target: ["hl_launcher"], class: ["process"], perm: ["signal", "getsched", "getpgid", "setpgid", "share", "getattr"] })
+1083:NormalPerm(NormalPerm { op: "allow", source: ["hl_hwservicemanager"], target: ["hl_launcher"], class: ["fd"], perm: ["use"] })
+1122:NormalPerm(NormalPerm { op: "allow", source: ["hl_vold"], target: ["hl_launcher"], class: ["process"], perm: ["signal", "getsched", "getpgid", "setpgid", "share", "getattr"] })
+1123:NormalPerm(NormalPerm { op: "allow", source: ["hl_vold"], target: ["hl_launcher"], class: ["fd"], perm: ["use"] })
+1162:NormalPerm(NormalPerm { op: "allow", source: ["hl_installd"], target: ["hl_launcher"], class: ["process"], perm: ["signal", "getsched", "getpgid", "setpgid", "share", "getattr"] })
+1163:NormalPerm(NormalPerm { op: "allow", source: ["hl_installd"], target: ["hl_launcher"], class: ["fd"], perm: ["use"] })
+1202:NormalPerm(NormalPerm { op: "allow", source: ["hl_surfaceflinger"], target: ["hl_launcher"], class: ["process"], perm: ["signal", "getsched", "getpgid", "setpgid", "share", "getattr"] })
+1203:NormalPerm(NormalPerm { op: "allow", source: ["hl_surfaceflinger"], target: ["hl_launcher"], class: ["fd"], perm: ["use"] })
+1242:NormalPerm(NormalPerm { op: "allow", source: ["hl_bootanim"], target: ["hl_launcher"], class: ["process"], perm: ["signal", "getsched", "getpgid", "setpgid", "share", "getattr"] })
+1243:NormalPerm(NormalPerm { op: "allow", source: ["hl_bootanim"], target: ["hl_launcher"], class: ["fd"], perm: ["use"] })
+1282:NormalPerm(NormalPerm { op: "allow", source: ["hl_wificond"], target: ["hl_launcher"], class: ["process"], perm: ["signal", "getsched", "getpgid", "setpgid", "share", "getattr"] })
+1283:NormalPerm(NormalPerm { op: "allow", source: ["hl_wificond"], target: ["hl_launcher"], class: ["fd"], perm: ["use"] })
+1322:NormalPerm(NormalPerm { op: "allow", source: ["hl_idmap2d"], target: ["hl_launcher"], class: ["process"], perm: ["signal", "getsched", "getpgid", "setpgid", "share", "getattr"] })
+1323:NormalPerm(NormalPerm { op: "allow", source: ["hl_idmap2d"], target: ["hl_launcher"], class: ["fd"], perm: ["use"] })
+1362:NormalPerm(NormalPerm { op: "allow", source: ["hl_artd"], target: ["hl_launcher"], class: ["process"], perm: ["signal", "getsched", "getpgid", "setpgid", "share", "getattr"] })
+1363:NormalPerm(NormalPerm { op: "allow", source: ["hl_artd"], target: ["hl_launcher"], class: ["fd"], perm: ["use"] })
+1402:NormalPerm(NormalPerm { op: "allow", source: ["hl_audioserver"], target: ["hl_launcher"], class: ["process"], perm: ["signal", "getsched", "getpgid", "setpgid", "share", "getattr"] })
+1403:NormalPerm(NormalPerm { op: "allow", source: ["hl_audioserver"], target: ["hl_launcher"], class: ["fd"], perm: ["use"] })
+1442:NormalPerm(NormalPerm { op: "allow", source: ["hl_cameraserver"], target: ["hl_launcher"], class: ["process"], perm: ["signal", "getsched", "getpgid", "setpgid", "share", "getattr"] })
+1443:NormalPerm(NormalPerm { op: "allow", source: ["hl_cameraserver"], target: ["hl_launcher"], class: ["fd"], perm: ["use"] })
+1482:NormalPerm(NormalPerm { op: "allow", source: ["hl_mediaserver"], target: ["hl_launcher"], class: ["process"], perm: ["signal", "getsched", "getpgid", "setpgid", "share", "getattr"] })
+1483:NormalPerm(NormalPerm { op: "allow", source: ["hl_mediaserver"], target: ["hl_launcher"], class: ["fd"], perm: ["use"] })
+1522:NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["hl_launcher"], class: ["process"], perm: ["signal", "getsched", "getpgid", "setpgid", "share", "getattr"] })
+1523:NormalPerm(NormalPerm { op: "allow", source: ["hl_sh"], target: ["hl_launcher"], class: ["fd"], perm: ["use"] })
+1562:NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["hl_launcher"], class: ["process"], perm: ["signal", "getsched", "getpgid", "setpgid", "share", "getattr"] })
+1563:NormalPerm(NormalPerm { op: "allow", source: ["hl_heartbeat"], target: ["hl_launcher"], class: ["fd"], perm: ["use"] })
+1602:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["hl_launcher"], class: ["process"], perm: ["fork"] })
+1604:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["hl_launcher"], class: ["fifo_file"], perm: ["read", "getattr"] })
+1606:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["toolbox_exec"], class: ["file"], perm: ["getattr", "open", "read", "execute", "map", "execute_no_trans"] })
+1608:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["system_file"], class: ["file"], perm: ["read", "open", "getattr", "map", "execute"] })
+1609:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["system_lib_file"], class: ["file"], perm: ["read", "open", "getattr", "map", "execute"] })
+1610:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["vendor_file"], class: ["file"], perm: ["read", "open", "getattr", "map", "execute"] })
+1611:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["vendor_app_file"], class: ["file"], perm: ["read", "open", "getattr", "map", "execute"] })
+1612:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["rootfs"], class: ["dir"], perm: ["search", "getattr"] })
+1613:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["proc"], class: ["dir"], perm: ["search", "getattr"] })
+1614:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["tmpfs"], class: ["dir"], perm: ["search", "getattr"] })
+1615:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["hl_launcher"], class: ["dir"], perm: ["search", "getattr"] })
+1616:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["hl_launcher"], class: ["file"], perm: ["read", "open", "getattr"] })
+1617:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["hl_launcher"], class: ["lnk_file"], perm: ["read", "getattr"] })
+1618:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["proc"], class: ["file"], perm: ["read", "open", "getattr"] })
+1619:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["tmpfs"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+1620:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["socket_device"], class: ["dir"], perm: ["search", "getattr"] })
+1621:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["properties_device"], class: ["dir"], perm: ["search", "getattr"] })
+1622:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["properties_device"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+1906:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["system_data_file"], class: ["file"], perm: ["read", "write", "open", "getattr", "map", "create", "unlink", "rename"] })
+1907:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["system_data_file"], class: ["dir"], perm: ["search", "getattr", "write", "add_name", "remove_name"] })
+1908:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["shell_data_file"], class: ["file"], perm: ["read", "write", "open", "getattr", "map", "create", "unlink", "rename"] })
+1909:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["shell_data_file"], class: ["dir"], perm: ["search", "getattr", "write", "add_name", "remove_name"] })
+1984:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["binder_device"], class: ["chr_file"], perm: ["getattr", "open", "read", "write", "ioctl", "map"] })
+1985:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["hwbinder_device"], class: ["chr_file"], perm: ["getattr", "open", "read", "write", "ioctl", "map"] })
+1986:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["vndbinder_device"], class: ["chr_file"], perm: ["getattr", "open", "read", "write", "ioctl", "map"] })
+1987:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["null_device"], class: ["chr_file"], perm: ["getattr", "open", "read", "write", "ioctl", "map"] })
+1988:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["zero_device"], class: ["chr_file"], perm: ["getattr", "open", "read", "write", "ioctl", "map"] })
+1989:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["random_device"], class: ["chr_file"], perm: ["getattr", "open", "read", "write", "ioctl", "map"] })
+1990:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["ptmx_device"], class: ["chr_file"], perm: ["getattr", "open", "read", "write", "ioctl", "map"] })
+1991:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["tty_device"], class: ["chr_file"], perm: ["getattr", "open", "read", "write", "ioctl", "map"] })
+1992:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["console_device"], class: ["chr_file"], perm: ["getattr", "open", "read", "write", "ioctl", "map"] })
+1993:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["ashmem_device"], class: ["chr_file"], perm: ["getattr", "open", "read", "write", "ioctl", "map"] })
+1994:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["ashmem_libcutils_device"], class: ["chr_file"], perm: ["getattr", "open", "read", "write", "ioctl", "map"] })
+2218:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["exported_default_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+2219:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["exported_system_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+2220:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["exported3_system_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+2221:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["system_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+2222:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["vendor_default_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+2223:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["audio_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+2224:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["audio_config_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+2225:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["bluetooth_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+2226:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["radio_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+2227:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["nfc_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+2228:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["wifi_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+2229:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["apexd_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+2230:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["firstboot_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+2231:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["bootanim_config_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+2232:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["bootanim_system_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+2233:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["bootloader_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+2234:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["bootloader_boot_reason_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+2235:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["boot_status_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+2236:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["boottime_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+2237:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["boottime_public_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+2238:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["device_config_runtime_native_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+2239:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["device_config_reset_performed_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+2240:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["log_tag_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+2241:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["persist_debug_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+2242:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["surfaceflinger_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+2243:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["graphics_config_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+2244:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["hwservicemanager_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+2245:NormalPerm(NormalPerm { op: "allow", source: ["hl_launcher"], target: ["fingerprint_prop"], class: ["file"], perm: ["read", "open", "getattr", "map"] })
+2778:[11:23:08] [switch] Applied SELinux policy rules from /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+2779:[11:23:08] [switch] Verified hl_guest_enter transition (hl_launcher enforcing)
+2780:[11:23:09] [switch] Guest container launched. Logs: /data/local/tmp/honorlineage/guest_boot.log
+2781:[11:23:09] [failsafe] inner.sh exited (rc=1)
+2783:[11:23:12] [return] Starting return to MagicOS 10 (inplace=1, guest_only=0)...
+2784:[11:23:13] [return] Killed 0 guest process(es) in pass 1
+2785:[11:23:15] [return] Killed 0 guest process(es) in pass 2
+=== watchdog_status ===
+state=STOPPED reason=signal hb_age_ms=missing lease=yes feed_interval_ms=5000 start_deadline_ms=120000
+=== watchdog.log ===
+[hl_wd 11574414] start lease=/data/local/tmp/honorlineage/host_backup/watchdog_active heartbeat=/data/local/tmp/honorlineage/data/local/tmp/honorlineage/guest_heartbeat feed_cmd=/data/local/tmp/honorlineage/out/hl_rt_kick dry_run=0
+[hl_wd 11574436] feed ok
+[hl_wd 11574436] alive hb_age_ms=-1 lease=yes last_feed=11574415
+[hl_wd 11579441] feed ok
+[hl_wd 11579441] alive hb_age_ms=-1 lease=yes last_feed=11579420
+[hl_wd 11584484] feed ok
+[hl_wd 11584484] alive hb_age_ms=-1 lease=yes last_feed=11584463
+[hl_wd 11585987] stop signal; exiting cleanly (no recovery)
+=== hl_return.log tail ===
+none
+=== return.log tail ===
+[11:23:12] [return] Starting return to MagicOS 10 (inplace=1, guest_only=0)...
+[11:23:13] [return] Killed 0 guest process(es) in pass 1
+[11:23:15] [return] Killed 0 guest process(es) in pass 2
+[11:23:18] [return] Restored normal charging & stock speed defaults (hl_charge.sh)
+[11:23:18] [return] In-place Gate A passed. Restarting MagicOS 10 framework...
+[11:23:25] [return] MagicOS 10 system_server restored in-place (pid=16279).
+=== host_backup session markers ===
+total 121
+drwxr-xr-x  3 root root 3452 2026-12-29 11:23 .
+drwxr-xr-x 13 root root 3452 2026-12-29 11:23 ..
+-rw-rw-rw-  1 root root   37 2026-12-29 11:22 boot_id
+-rw-rw-rw-  1 root root    5 2026-12-29 11:22 host_vold.pid
+-rw-rw-rw-  1 root root    6 2026-12-29 11:22 orig_att_brand
+-rw-rw-rw-  1 root root    6 2026-12-29 11:22 orig_att_device
+-rw-rw-rw-  1 root root    6 2026-12-29 11:22 orig_att_manufacturer
+-rw-rw-rw-  1 root root    6 2026-12-29 11:22 orig_att_model
+-rw-rw-rw-  1 root root    6 2026-12-29 11:22 orig_att_name
+-rw-rw-rw-  1 root root    2 2026-12-29 11:22 orig_default_network
+-rw-rw-rw-  1 root root    6 2026-12-29 11:22 orig_dex2oat_flags
+-rw-rw-rw-  1 root root    6 2026-12-29 11:22 orig_log_agm
+-rw-rw-rw-  1 root root    6 2026-12-29 11:22 orig_log_als_ud
+-rw-rw-rw-  1 root root    2 2026-12-29 11:22 orig_log_apm
+-rw-rw-rw-  1 root root    6 2026-12-29 11:22 orig_log_clstc
+-rw-rw-rw-  1 root root    6 2026-12-29 11:22 orig_log_gsl
+-rw-rw-rw-  1 root root    6 2026-12-29 11:22 orig_log_pal
+-rw-rw-rw-  1 root root    6 2026-12-29 11:22 orig_log_sdm
+-rw-rw-rw-  1 root root    6 2026-12-29 11:22 orig_log_sensors_hal
+-rw-rw-rw-  1 root root    2 2026-12-29 11:22 orig_madvise_odex
+-rw-rw-rw-  1 root root    2 2026-12-29 11:22 orig_madvise_vdex
+-rw-rw-rw-  1 root root   10 2026-12-29 11:22 orig_selinux
+-rw-rw-rw-  1 root root    2 2026-12-29 11:22 orig_sf_disable_ccc
+-rw-rw-rw-  1 root root    6 2026-12-29 11:22 orig_sf_idle_timer
+-rw-rw-rw-  1 root root    4 2026-12-29 11:22 orig_sf_touch_timer
+-rw-rw-rw-  1 root root    6 2026-12-29 11:22 orig_sf_uclamp_min
+-rw-rw-rw-  1 root root    2 2026-12-29 11:22 orig_udfp_enable
+-rw-rw-rw-  1 root root    6 2026-12-29 11:22 orig_usap_pool
+-rw-rw-rw-  1 root root    4 2026-12-29 11:22 orig_vm_swappiness
+-rw-rw-rw-  1 root root    4 2026-12-29 11:22 orig_vm_vfs_cache_pressure
+-rw-rw-rw-  1 root root    0 2026-12-29 11:23 planned_exit
+drwxrwxrwx  3 root root 3452 2026-12-29 11:22 snap
+=== current crashlogs hashes ===
+== /data/local/tmp/crashlogs
+c996f0304e9920461c9fd0e9154fed7bfea80def0f4bfc9dcea4edbbd8e842b7  /data/local/tmp/crashlogs/dmesg.log
+68a75df932ba393a3a8ed7564ade7517450d06f7d10ad2b6b778d77d8cade2e7  /data/local/tmp/crashlogs/dmesg_snapshot.txt
+571c7e99db887d85997097f8a2db2ce162ed9a2b99f8cd1a3174054cff9622d5  /data/local/tmp/crashlogs/dryrun.out
+73e9495f51ad29afa1388742c95fe328a412c809e948fb9c538d0463b7b5102f  /data/local/tmp/crashlogs/logcat.log
+415bbd15681b42a4baa3bd11e1c3a98486a996a2c29b68fc48d1e0c0f39cb11f  /data/local/tmp/crashlogs/logcat_snapshot.txt
+31dd44196678fa2f1bcdce82f608bc99a47c634d3d274f3fa805798305948c57  /data/local/tmp/crashlogs/run2_logcat.log
+2e71e7d8d6f41258e3653cbe5da484dfe61a45ba10adb452cb558c1d0a817c7e  /data/local/tmp/crashlogs/run_logcat.log
+== /data/local/tmp/crashlogs_prev
+8c92d5d97c2f70fa3b5910bd811741d836b6aa8379279cf089b4cf28fa6affb4  /data/local/tmp/crashlogs_prev/dmesg.log
+68a75df932ba393a3a8ed7564ade7517450d06f7d10ad2b6b778d77d8cade2e7  /data/local/tmp/crashlogs_prev/dmesg_snapshot.txt
+2cf2cf01650472ee4a01d147834a258f8134b50f3a0f5cd26db5e2f9258a79a5  /data/local/tmp/crashlogs_prev/dryrun.out
+5525854346550b30ac4b4ea7ffdb3f1c40cd37183414379e62bbb1a4efd3fffe  /data/local/tmp/crashlogs_prev/logcat.log
+415bbd15681b42a4baa3bd11e1c3a98486a996a2c29b68fc48d1e0c0f39cb11f  /data/local/tmp/crashlogs_prev/logcat_snapshot.txt
+== /data/local/tmp/crashlogs_bootprev
+33e90a3f6d950cabd36c53547c47925780d37b381df29c493165fe83a2b77256  /data/local/tmp/crashlogs_bootprev/dmesg.log
+68a75df932ba393a3a8ed7564ade7517450d06f7d10ad2b6b778d77d8cade2e7  /data/local/tmp/crashlogs_bootprev/dmesg_snapshot.txt
+c743f481b93b39f872557d3f4e677904dfe63e2919d08adb9b6cd1c72cb98680  /data/local/tmp/crashlogs_bootprev/logcat.log
+415bbd15681b42a4baa3bd11e1c3a98486a996a2c29b68fc48d1e0c0f39cb11f  /data/local/tmp/crashlogs_bootprev/logcat_snapshot.txt
+SNAP2_RC=0

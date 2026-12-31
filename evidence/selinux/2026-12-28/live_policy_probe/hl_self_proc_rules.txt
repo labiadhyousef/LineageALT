@@ -1,0 +1,40 @@
+allow hl_launcher hl_launcher dir { search getattr }
+allow hl_launcher hl_launcher file { read open getattr }
+allow hl_zygote hl_zygote dir { search getattr }
+allow hl_zygote hl_zygote file { read open getattr }
+allow hl_sys_srv_start hl_sys_srv_start dir { search getattr }
+allow hl_sys_srv_start hl_sys_srv_start file { read open getattr }
+allow hl_sys_srv hl_sys_srv dir { search getattr }
+allow hl_sys_srv hl_sys_srv file { read open getattr }
+allow hl_isolated_app hl_isolated_app dir { search getattr }
+allow hl_isolated_app hl_isolated_app file { read open getattr }
+allow hl_app hl_app dir { search getattr }
+allow hl_app hl_app file { read open getattr }
+allow hl_servicemanager hl_servicemanager dir { search getattr }
+allow hl_servicemanager hl_servicemanager file { read open getattr }
+allow hl_hwservicemanager hl_hwservicemanager dir { search getattr }
+allow hl_hwservicemanager hl_hwservicemanager file { read open getattr }
+allow hl_vold hl_vold dir { search getattr }
+allow hl_vold hl_vold file { read open getattr }
+allow hl_installd hl_installd dir { search getattr }
+allow hl_installd hl_installd file { read open getattr }
+allow hl_surfaceflinger hl_surfaceflinger dir { search getattr }
+allow hl_surfaceflinger hl_surfaceflinger file { read open getattr }
+allow hl_bootanim hl_bootanim dir { search getattr }
+allow hl_bootanim hl_bootanim file { read open getattr }
+allow hl_wificond hl_wificond dir { search getattr }
+allow hl_wificond hl_wificond file { read open getattr }
+allow hl_idmap2d hl_idmap2d dir { search getattr }
+allow hl_idmap2d hl_idmap2d file { read open getattr }
+allow hl_artd hl_artd dir { search getattr }
+allow hl_artd hl_artd file { read open getattr }
+allow hl_audioserver hl_audioserver dir { search getattr }
+allow hl_audioserver hl_audioserver file { read open getattr }
+allow hl_cameraserver hl_cameraserver dir { search getattr }
+allow hl_cameraserver hl_cameraserver file { read open getattr }
+allow hl_mediaserver hl_mediaserver dir { search getattr }
+allow hl_mediaserver hl_mediaserver file { read open getattr }
+allow hl_sh hl_sh dir { search getattr }
+allow hl_sh hl_sh file { read open getattr }
+allow hl_heartbeat hl_heartbeat dir { search getattr }
+allow hl_heartbeat hl_heartbeat file { read open getattr }

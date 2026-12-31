@@ -1,0 +1,31 @@
+=== hl_up retry7 mountinfo and labels (captured post-return at 2026-12-29T18:28:02 local) ===
+source=hl_up_retry7_post_state_quick.txt (read-only adb shell before phone disconnect)
+
+/dev binder paths and labels:
+lrwxrwxrwx 1 root root 20 2026-12-29 13:26 /dev/binder -> /dev/binderfs/binder
+lrwxrwxrwx 1 root root 22 2026-12-29 13:26 /dev/hwbinder -> /dev/binderfs/hwbinder
+lrwxrwxrwx 1 root root 23 2026-12-29 13:26 /dev/vndbinder -> /dev/binderfs/vndbinder
+
+/dev/binderfs contents:
+crw-rw-rw- 1 root root 234,   1 2026-12-29 13:26 binder
+crw------- 1 root root 234,   0 2026-12-29 13:26 binder-control
+drwxr-xr-x 3 root root        0 2026-12-29 13:26 binder_logs
+drwxr-xr-x 2 root root        0 2026-12-29 13:26 features
+crw-rw-rw- 1 root root 234,   2 2026-12-29 13:26 hwbinder
+crw-rw-rw- 1 root root 234,   3 2026-12-29 13:26 vndbinder
+
+labels:
+u:object_r:binder_device:s0    /dev/binder
+u:object_r:binderfs:s0         /dev/binderfs
+u:object_r:binder_device:s0    /dev/binderfs/binder
+u:object_r:hwbinder_device:s0  /dev/binderfs/hwbinder
+u:object_r:vndbinder_device:s0 /dev/binderfs/vndbinder
+ls: /hl_binderfs: No such file or directory (host namespace after auto-return)
+
+host mountinfo (binder and /dev entries):
+42 41 0:16 / /dev rw,nosuid,relatime shared:2 - tmpfs tmpfs rw,seclabel,size=1787364k,nr_inodes=446841,mode=755
+167 42 0:31 / /dev/binderfs rw,relatime shared:36 - binder binder rw,max=1048576,stats=global
+
+No honorlineage mount and no honorlineage loop were present after auto-return.
+The guest inner.sh mount namespace exited with rc=1, so its /hl_binderfs mountinfo is no longer visible.
+The guest_boot.log lines show the pre-transition mount and post-pivot label/control/node checks passed before the /dev/binder visibility check failed.

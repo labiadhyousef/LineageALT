@@ -1,0 +1,53 @@
+Host SELinux mode: Enforcing
+PASS statement 1: type hl_probe domain
+PASS statement 2: type hl_probe_exec file_type
+PASS statement 3: typeattribute hl_probe_exec exec_type
+PASS statement 4: type_transition ksu hl_probe_exec process hl_probe
+PASS statement 5: allow ksu hl_probe process { transition }
+PASS statement 6: allow hl_probe ksu fd { use }
+PASS statement 7: allow ksu hl_probe_exec file { getattr open read execute map }
+PASS statement 8: allow hl_probe hl_probe_exec file { getattr open read execute map entrypoint }
+PASS statement 9: allow hl_probe binder_device chr_file { getattr open read write ioctl map }
+PASS statement 10: allow hl_probe servicemanager binder { call transfer }
+PASS statement 11: allow servicemanager hl_probe binder { transfer }
+PASS statement 12: enforce hl_probe
+Checked 12 statements; failures: 0.
+ksud sepolicy apply exit status: 0
+ksud sepolicy apply output:
+Type(Type { name: "hl_probe", attrs: ["domain"] })
+Type(Type { name: "hl_probe_exec", attrs: ["file_type"] })
+TypeAttr(TypeAttr { stype: ["hl_probe_exec"], sattr: ["exec_type"] })
+TypeTransition(TypeTransition { source: "ksu", target: "hl_probe_exec", class: "process", default_type: "hl_probe", object_name: None })
+NormalPerm(NormalPerm { op: "allow", source: ["ksu"], target: ["hl_probe"], class: ["process"], perm: ["transition"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_probe"], target: ["ksu"], class: ["fd"], perm: ["use"] })
+NormalPerm(NormalPerm { op: "allow", source: ["ksu"], target: ["hl_probe_exec"], class: ["file"], perm: ["getattr", "open", "read", "execute", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_probe"], target: ["hl_probe_exec"], class: ["file"], perm: ["getattr", "open", "read", "execute", "map", "entrypoint"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_probe"], target: ["binder_device"], class: ["chr_file"], perm: ["getattr", "open", "read", "write", "ioctl", "map"] })
+NormalPerm(NormalPerm { op: "allow", source: ["hl_probe"], target: ["servicemanager"], class: ["binder"], perm: ["call", "transfer"] })
+NormalPerm(NormalPerm { op: "allow", source: ["servicemanager"], target: ["hl_probe"], class: ["binder"], perm: ["transfer"] })
+TypeState(TypeState { op: "enforce", stype: ["hl_probe"] })
+ksud accepted the complete policy file; checking the live transition next.
+u:object_r:hl_probe_exec:s0 /dev/hl_probe_once/service
+Attempting one bounded vold lookup from the hl_probe-labeled executable.
+service check exit status: 124
+FAIL: no enforcing hl_probe -> vold_service find denial was captured
+Relevant probe AVCs (their scontext identifies the real domain):
+12-27 14:58:54.400 17796 17796 W service : type=1400 audit(0.0:6662): avc:  denied  { getsched } for  scontext=u:r:hl_probe:s0 tcontext=u:r:hl_probe:s0 tclass=process permissive=0
+12-27 14:58:54.404 17796 17796 W service : type=1400 audit(0.0:6663): avc:  denied  { create } for  scontext=u:r:hl_probe:s0 tcontext=u:r:hl_probe:s0 tclass=unix_dgram_socket permissive=0
+12-27 14:58:54.404 17796 17796 W service : type=1400 audit(0.0:6664): avc:  denied  { search } for  name="17796" dev="proc" ino=223549 scontext=u:r:hl_probe:s0 tcontext=u:r:hl_probe:s0 tclass=dir permissive=0
+12-27 14:58:54.404 17796 17796 W service : type=1400 audit(0.0:6665): avc:  denied  { search } for  name="17796" dev="proc" ino=223549 scontext=u:r:hl_probe:s0 tcontext=u:r:hl_probe:s0 tclass=dir permissive=0
+12-27 14:58:54.404 17796 17796 W service : type=1400 audit(0.0:6666): avc:  denied  { search } for  name="17796" dev="proc" ino=223549 scontext=u:r:hl_probe:s0 tcontext=u:r:hl_probe:s0 tclass=dir permissive=0
+12-27 14:58:54.408 17796 17796 W service : type=1400 audit(0.0:6667): avc:  denied  { search } for  name="17796" dev="proc" ino=223549 scontext=u:r:hl_probe:s0 tcontext=u:r:hl_probe:s0 tclass=dir permissive=0
+12-27 14:58:54.408 17796 17796 W service : type=1400 audit(0.0:6668): avc:  denied  { search } for  name="17796" dev="proc" ino=223549 scontext=u:r:hl_probe:s0 tcontext=u:r:hl_probe:s0 tclass=dir permissive=0
+12-27 14:58:54.408 17796 17796 W service : type=1400 audit(0.0:6669): avc:  denied  { read } for  name="bin" dev="dm-16" ino=29060 scontext=u:r:hl_probe:s0 tcontext=u:object_r:vendor_file:s0 tclass=dir permissive=0
+12-27 14:58:55.416 17796 17796 W service : type=1400 audit(0.0:6727): avc:  denied  { create } for  scontext=u:r:hl_probe:s0 tcontext=u:r:hl_probe:s0 tclass=unix_dgram_socket permissive=0
+12-27 14:58:55.416 17796 17796 W service : type=1400 audit(0.0:6728): avc:  denied  { read } for  name="u:object_r:servicemanager_prop:s0" dev="tmpfs" ino=548 scontext=u:r:hl_probe:s0 tcontext=u:object_r:servicemanager_prop:s0 tclass=file permissive=0
+12-27 14:58:55.416 17796 17796 W service : type=1400 audit(0.0:6729): avc:  denied  { create } for  scontext=u:r:hl_probe:s0 tcontext=u:r:hl_probe:s0 tclass=unix_dgram_socket permissive=0
+12-27 14:58:55.420 17796 17796 W service : type=1400 audit(0.0:6730): avc:  denied  { read } for  name="u:object_r:servicemanager_prop:s0" dev="tmpfs" ino=548 scontext=u:r:hl_probe:s0 tcontext=u:object_r:servicemanager_prop:s0 tclass=file permissive=0
+12-27 14:58:55.420 17796 17796 W service : type=1400 audit(0.0:6731): avc:  denied  { create } for  scontext=u:r:hl_probe:s0 tcontext=u:r:hl_probe:s0 tclass=unix_dgram_socket permissive=0
+12-27 14:58:56.424 17796 17796 W service : type=1400 audit(0.0:6732): avc:  denied  { create } for  scontext=u:r:hl_probe:s0 tcontext=u:r:hl_probe:s0 tclass=unix_dgram_socket permissive=0
+12-27 14:58:56.424 17796 17796 W service : type=1400 audit(0.0:6733): avc:  denied  { read } for  name="u:object_r:servicemanager_prop:s0" dev="tmpfs" ino=548 scontext=u:r:hl_probe:s0 tcontext=u:object_r:servicemanager_prop:s0 tclass=file permissive=0
+12-27 14:58:56.424 17796 17796 W service : type=1400 audit(0.0:6734): avc:  denied  { create } for  scontext=u:r:hl_probe:s0 tcontext=u:r:hl_probe:s0 tclass=unix_dgram_socket permissive=0
+12-27 14:58:56.424 17796 17796 W service : type=1400 audit(0.0:6735): avc:  denied  { read } for  name="u:object_r:servicemanager_prop:s0" dev="tmpfs" ino=548 scontext=u:r:hl_probe:s0 tcontext=u:object_r:servicemanager_prop:s0 tclass=file permissive=0
+12-27 14:58:56.424 17796 17796 W service : type=1400 audit(0.0:6736): avc:  denied  { create } for  scontext=u:r:hl_probe:s0 tcontext=u:r:hl_probe:s0 tclass=unix_dgram_socket permissive=0
+Temporary evidence directory: /dev/hl_probe_once

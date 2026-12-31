@@ -1,0 +1,2 @@
+/data/local/tmp/honorlineage/data/inner.sh[323]: /data/local/hlbin/hl_guest_enter: Permission denied
+/data/local/tmp/honorlineage/data/inner.sh[320]: /data/local/hlbin/hl_guest_enter: Permission denied

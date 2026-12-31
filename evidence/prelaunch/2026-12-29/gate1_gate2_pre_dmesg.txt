@@ -1,0 +1,200 @@
+[ 3125.759101] gh-watchdog hypervisor:qcom,gh-watchdog: Pet watchdog when [2026:12:29 12:10:07]
+[ 3125.759526] (virq:irq_count)- GICv3:IPI(1):7581369 GICv3:arch_timer(11):3425075 GICv3:ufshcd(141):1593000 GICv3:IPI(2):1275552 GICv3:IPI(6):1222836 ipcc:glink-native-adsp(287):432866 GICv3:ipcc_0(137):432695 GICv3:apps_rsc(132):216384 GICv3:msm-vidc(201):213100 GICv3:msm_drm(200):207651 
+[ 3125.759617] (cpu:irq_count)- 0:2850705 1:2829457 2:3112859 3:3499996 4:1004138 5:992779 6:1426501 7:1304772 
+[ 3125.759663] (ipi:irq_count)- 0:7581369 1:1275552 2:0 3:0 4:0 5:1222836 6:0 
+[ 3126.694810] init 7: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3126.769072] sysfs get chg type = 9
+[ 3126.769694] sysfs get chg type = 9
+[ 3127.138811] [cds_ol][0xe50e8612d][12:10:08.797351] adrastea: [2529:I:QDF] DHCP-O RX: SA:[REDACTED_MAC] DA:ff:ff:ff:ff:ff:ff
+[ 3127.139412] [hw_procnetstat] hook_datastat: iface:wlan0, unable to find socket, set as default_sk. Packet Information: ipv4, in, pf:2, protocol:17, sport:67, dport:68 ip: saddr is: [REDACTED_IP], daddr is: 255.255.255.255
+[ 3127.656195] sd 0:0:0:0: [sda] Synchronizing SCSI cache
+[ 3127.696044] init 7: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3128.697191] init 7: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3129.698249] init 7: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3130.112375] [drm:panel_mipi_error_check [msm_drm]] [LCD /I]: not support mipi error check
+[ 3130.128661] [drm:dsi_display_validate_status [msm_drm]] [msm-dsi-info]: read_val[0]:0x9c, expect_val[0]:0x9c
+[ 3130.700738] init 7: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3130.887772] [I/adsp_battery] bat_update,e=1 cap=10000 t=220 fc=5009 v=4419000 c=-282 rm=4942 h=1 cl=5 l=10000 soh=100
+[ 3130.897617] healthd: battery l=100 v=4419 t=22.0 h=2 st=2 c=282 fc=5180000 cc=483 chg=a
+[ 3130.904767] HealthLoop: boot time =3201, time = 201
+[ 3130.904809] HealthLoop: charge done status:1, interval_sleep = 399, charge done sleep!!!!!
+[ 3130.910432] healthd: battery l=100 v=4419 t=22.0 h=2 st=2 c=282 fc=5180000 cc=483 chg=a
+[ 3130.917508] HealthLoop: boot time =3201, time = 201
+[ 3130.917556] HealthLoop: charge done status:1, interval_sleep = 399, charge done sleep!!!!!
+[ 3131.568359] InitWatchdog: init_watchdog is kicked
+[ 3131.702416] init 7: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3131.785906] sysfs get chg type = 9
+[ 3131.786484] sysfs get chg type = 9
+[ 3132.704953] init 7: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3133.706273] init 7: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3134.163954] hangdetect userpet kicked from system_server
+[ 3134.658183] BATTERY_CHG: get_property_id: No property id for property 4 in psy bk_battery
+[ 3134.687576] healthd: battery l=100 v=4419 t=22.0 h=2 st=2 c=281 fc=5180000 cc=483 chg=a
+[ 3134.694030] HealthLoop: boot time =3205, time = 205
+[ 3134.694077] HealthLoop: charge done status:1, interval_sleep = 395, charge done sleep!!!!!
+[ 3134.707708] init 7: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3135.231005] gh-watchdog hypervisor:qcom,gh-watchdog: Pet watchdog when [2026:12:29 12:10:16]
+[ 3135.232682] [drm:panel_mipi_error_check [msm_drm]] [LCD /I]: not support mipi error check
+[ 3135.232697] (virq:irq_count)- GICv3:IPI(1):7601566 GICv3:arch_timer(11):3433302 GICv3:ufshcd(141):1593394 GICv3:IPI(2):1276144 GICv3:IPI(6):1223839 ipcc:glink-native-adsp(287):434123 GICv3:ipcc_0(137):433949 GICv3:apps_rsc(132):217473 GICv3:msm-vidc(201):213100 GICv3:msm_drm(200):208786 
+[ 3135.232810] (cpu:irq_count)- 0:2859725 1:2837927 2:3120447 3:3509995 4:1004186 5:992883 6:1426698 7:1304993 
+[ 3135.232857] (ipi:irq_count)- 0:7601567 1:1276144 2:0 3:0 4:0 5:1223839 6:0 
+[ 3135.241957] [drm:dsi_display_validate_status [msm_drm]] [msm-dsi-info]: read_val[0]:0x9c, expect_val[0]:0x9c
+[ 3135.709419] init 7: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3136.411982] KernelSU: handle_setresuid from 0 to 10235
+[ 3136.710861] init 7: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3136.807006] sysfs get chg type = 9
+[ 3136.807302] sysfs get chg type = 9
+[ 3136.837891] [HYPERHOLD]<hyperhold_manager_memcg_init>:new memcg in zram, id = 70.
+[ 3136.999707] init 7: processing action (sys.sysctl.extra_free_kbytes=*) from (/system/etc/init/hw/init.rc:1359)
+[ 3137.000268] init 7: starting service 'exec 91 (/system/bin/extra_free_kbytes.sh 65536)'...
+[ 3137.005419] init 7: ... started service 'exec 91 (/system/bin/extra_free_kbytes.sh 65536)' has pid 28358
+[ 3137.005503] init 7: SVC_EXEC service 'exec 91 (/system/bin/extra_free_kbytes.sh 65536)' pid 28358 (uid 0 gid 0+0 context default) started; waiting...
+[ 3137.005951] KernelSU: hook_manager: unmark 28358 exec /system/bin/extra_free_kbytes.sh
+[ 3137.027237] init 7: Service 'exec 91 (/system/bin/extra_free_kbytes.sh 65536)' (pid 28358) exited with status 0 waiting took 0.023000 seconds
+[ 3137.027585] init 22: Sending signal 9 to service 'exec 91 (/system/bin/extra_free_kbytes.sh 65536)' (pid 28358) process group...
+[ 3137.028018] libprocessgroup 22: Removed cgroup /sys/fs/cgroup/uid_0/pid_28358
+[ 3137.679864] show_fg_sensor_enable: show sensor_enable:1  buf:1
+[ 3137.680073] show_fg_sensor_enable: show sensor_enable:1  buf:1
+[ 3137.686885] [hw_procnetstat] hook_datastat: iface:wlan0, unable to find socket, set as default_sk. Packet Information: ipv6, in, pf:10, protocol:6, sport:443, dport:42880 ip: saddr is: 2001:4860:4840:0400:0000:0000:0000:0000, daddr is: 2c0f:4280:3000:2110:b107:cd25:49de:9b7
+[ 3137.690599] store_fg_req_data start input :1000
+[ 3137.693414] qcom_smp2p soc:qcom,smp2p-adsp: smp2p_sleepstate_debug: 2: smp2p_num:3 in_num:3
+[ 3137.693433] qcom_smp2p soc:qcom,smp2p-adsp: smp2p_sleepstate_debug: 2:	rdbg: status:0 val:0
+[ 3137.693443] qcom_smp2p soc:qcom,smp2p-adsp: smp2p_sleepstate_debug: 2:	sleepstate_see: status:fffffff2 val:12
+[ 3137.693452] qcom_smp2p soc:qcom,smp2p-adsp: smp2p_sleepstate_debug: 2:	slave-kernel: status:0 val:6
+[ 3137.711438] init 22: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3137.724528] [drm:dsi_display_set_mode [msm_drm]] [msm-dsi-info]: mdp_transfer_time=0, hactive=1080, vactive=2412, fps=90, real_fps=120, clk_rate=0
+[ 3137.788999] [AWARE_RTG_XXX] CMD_ID_SET_RTG_THREAD !!!
+[ 3137.789034] [RTG-XXXX]:-:__sched_set_group_id:-:task[2503][android.display]:-:GroupID[9]:-:Result[0]
+[ 3137.789063] [AWARE_RTG_XXX] CMD_ID_SET_RTG_THREAD !!!
+[ 3137.789078] [RTG-XXXX]:-:__sched_set_group_id:-:task[2504][android.anim]:-:GroupID[9]:-:Result[0]
+[ 3137.789114] [AWARE_RTG_XXX] CMD_ID_SET_RTG_THREAD !!!
+[ 3137.789193] [RTG-XXXX]:-:__sched_set_group_id:-:task[3000][sManagerService]:-:GroupID[9]:-:Result[0]
+[ 3137.789232] [AWARE_RTG_XXX] CMD_ID_SET_RTG_THREAD !!!
+[ 3137.789249] [RTG-XXXX]:-:__sched_set_group_id:-:task[3816][wmshell.main]:-:GroupID[9]:-:Result[0]
+[ 3137.789269] [AWARE_RTG_XXX] CMD_ID_SET_RTG_THREAD !!!
+[ 3137.789283] [RTG-XXXX]:-:__sched_set_group_id:-:task[3897][ll.splashscreen]:-:GroupID[9]:-:Result[0]
+[ 3137.789300] [AWARE_RTG_XXX] CMD_ID_SET_RTG_THREAD !!!
+[ 3137.789312] [RTG-XXXX]:-:__sched_set_group_id:-:task[3898][ll.splashworker]:-:GroupID[9]:-:Result[0]
+[ 3137.821283] [AWARE_RTG]: set_rtg_sched remove task:4735 from rtg Abandon !
+[ 3137.825001] [AWARE_RTG]: set_rtg_sched remove task:4735 from rtg Abandon !
+[ 3137.835941] [AWARE_RTG]: set_rtg_sched remove task:4735 from rtg Abandon !
+[ 3137.847143] [AWARE_RTG]: set_rtg_sched remove task:4735 from rtg Abandon !
+[ 3137.858215] [AWARE_RTG]: set_rtg_sched remove task:4735 from rtg Abandon !
+[ 3137.869413] [AWARE_RTG]: set_rtg_sched remove task:4735 from rtg Abandon !
+[ 3137.880343] [AWARE_RTG]: set_rtg_sched remove task:4709 from rtg Abandon !
+[ 3137.891377] [AWARE_RTG]: set_rtg_sched remove task:4709 from rtg Abandon !
+[ 3137.898423] SELinux: avc:  denied  { find } for pid=2021 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 3137.902738] [AWARE_RTG]: set_rtg_sched remove task:4709 from rtg Abandon !
+[ 3137.913749] [AWARE_RTG]: set_rtg_sched remove task:4735 from rtg Abandon !
+[ 3137.924980] [AWARE_RTG]: set_rtg_sched remove task:4735 from rtg Abandon !
+[ 3137.935775] [AWARE_RTG]: set_rtg_sched remove task:1784 from rtg Abandon !
+[ 3137.936162] [AWARE_RTG]: set_rtg_sched remove task:4735 from rtg Abandon !
+[ 3137.939311] [AWARE_RTG_XXX] CMD_ID_SET_RTG_THREAD !!!
+[ 3137.939372] [AWARE_RTG]: set_rtg_sched remove task:1784 from rtg Abandon !
+[ 3137.940651] [AWARE_RTG]: set_rtg_sched remove task:1784 from rtg Abandon !
+[ 3137.943226] [AWARE_RTG]: set_rtg_sched remove task:2412 from rtg Abandon !
+[ 3137.943430] [AWARE_RTG]: set_rtg_sched remove task:4709 from rtg Abandon !
+[ 3137.944038] [AWARE_RTG]: set_rtg_sched remove task:4735 from rtg Abandon !
+[ 3137.969768] [AWARE_RTG]: set_rtg_sched remove task:3409 from rtg Abandon !
+[ 3137.970378] [AWARE_RTG]: set_rtg_sched remove task:3409 from rtg Abandon !
+[ 3137.980944] [AWARE_RTG]: set_rtg_sched remove task:3409 from rtg Abandon !
+[ 3137.995946] [AWARE_RTG]: set_rtg_sched remove task:975 from rtg Abandon !
+[ 3138.099609] KernelSU: handle_setresuid from 0 to 10041
+[ 3138.310938] QSEECOM: __qseecom_unregister_listener_kthread_func: kthread to unregister listener is called 1
+[ 3138.334626] QSEECOM: __qseecom_unregister_listener_kthread_func: kthread to unregister listener is called 1
+[ 3138.338078] QSEECOM: __qseecom_unregister_listener_kthread_func: kthread to unregister listener is called 1
+[ 3138.341811] QSEECOM: __qseecom_unregister_listener_kthread_func: kthread to unregister listener is called 1
+[ 3138.430355] show_fg_sensor_enable: show sensor_enable:1  buf:1
+[ 3138.430487] show_fg_sensor_enable: show sensor_enable:1  buf:1
+[ 3138.441010] store_fg_req_data start input :1000
+[ 3138.442596] qcom_smp2p soc:qcom,smp2p-adsp: smp2p_sleepstate_debug: 2: smp2p_num:3 in_num:3
+[ 3138.442615] qcom_smp2p soc:qcom,smp2p-adsp: smp2p_sleepstate_debug: 2:	rdbg: status:0 val:0
+[ 3138.442624] qcom_smp2p soc:qcom,smp2p-adsp: smp2p_sleepstate_debug: 2:	sleepstate_see: status:ffffffff val:ffffffed
+[ 3138.442641] qcom_smp2p soc:qcom,smp2p-adsp: smp2p_sleepstate_debug: 2:	slave-kernel: status:0 val:6
+[ 3138.494832] cpuload_freeze: cpuset highload:bg_loag:75,fg_load:52
+[ 3138.507270] binder: undelivered transaction 2096145, process died.
+[ 3138.507290] binder: undelivered transaction 2108669, process died.
+[ 3138.507296] binder: undelivered transaction 2111498, process died.
+[ 3138.507302] binder: undelivered transaction 2221384, process died.
+[ 3138.507307] binder: undelivered transaction 2420407, process died.
+[ 3138.508144] binder: undelivered transaction 2093348, process died.
+[ 3138.509946] [AWARE_RTG]: set_rtg_sched remove task:975 from rtg Abandon !
+[ 3138.528933] [AWARE_RTG]: set_rtg_sched remove task:4420 from rtg Abandon !
+[ 3138.573680] QSEECOM: qseecom_reentrancy_send_resp: lstnr 28672 send resp, wakeup
+[ 3138.575632] QSEECOM: qseecom_reentrancy_send_resp: lstnr 28672 send resp, wakeup
+[ 3138.580447] scan_dbse_worker_rs flags = 1
+[ 3138.713057] init 22: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3138.745358] QSEECOM: __qseecom_unregister_listener_kthread_func: kthread to unregister listener is called 1
+[ 3138.756810] QSEECOM: __qseecom_unregister_listener_kthread_func: kthread to unregister listener is called 1
+[ 3138.759695] audit: audit_lost=4682 audit_rate_limit=5 audit_backlog_limit=64
+[ 3138.759712] audit: rate limit exceeded
+[ 3138.760278] QSEECOM: __qseecom_unregister_listener_kthread_func: kthread to unregister listener is called 1
+[ 3138.761673] QSEECOM: __qseecom_unregister_listener_kthread_func: kthread to unregister listener is called 1
+[ 3138.901060] [AWARE_RTG_XXX] CMD_ID_SET_RTG_THREAD !!!
+[ 3138.901099] [AWARE_RTG]: set_rtg_sched remove task:3599 from rtg Abandon !
+[ 3138.901110] [AWARE_RTG]: set_rtg_sched remove task:3949 from rtg Abandon !
+[ 3138.909781] SELinux: avc:  denied  { find } for pid=2021 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 3138.937758] [AWARE_RTG]: set_rtg_sched remove task:3722 from rtg Abandon !
+[ 3138.938184] [AWARE_RTG]: set_rtg_sched remove task:3722 from rtg Abandon !
+[ 3139.262534] [drm:dsi_display_set_mode [msm_drm]] [msm-dsi-info]: mdp_transfer_time=0, hactive=1080, vactive=2412, fps=60, real_fps=120, clk_rate=0
+[ 3139.522875] cpuload_freeze: cpuset highload:bg_loag:73,fg_load:41
+[ 3139.713702] init 22: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3140.086806] [AWARE_RTG_XXX] CMD_ID_SET_RTG_THREAD !!!
+[ 3140.086842] [AWARE_RTG]: set_rtg_sched remove task:2503 from rtg Abandon !
+[ 3140.086898] [AWARE_RTG_XXX] CMD_ID_SET_RTG_THREAD !!!
+[ 3140.086916] [AWARE_RTG]: set_rtg_sched remove task:2504 from rtg Abandon !
+[ 3140.086941] [AWARE_RTG_XXX] CMD_ID_SET_RTG_THREAD !!!
+[ 3140.086965] [AWARE_RTG]: set_rtg_sched remove task:3000 from rtg Abandon !
+[ 3140.086988] [AWARE_RTG_XXX] CMD_ID_SET_RTG_THREAD !!!
+[ 3140.087226] [AWARE_RTG_XXX] CMD_ID_SET_RTG_THREAD !!!
+[ 3140.087284] [AWARE_RTG_XXX] CMD_ID_SET_RTG_THREAD !!!
+[ 3140.171566] qcom_smp2p soc:qcom,smp2p-adsp: smp2p_sleepstate_debug: 2: smp2p_num:3 in_num:3
+[ 3140.171585] qcom_smp2p soc:qcom,smp2p-adsp: smp2p_sleepstate_debug: 2:	rdbg: status:0 val:0
+[ 3140.171594] qcom_smp2p soc:qcom,smp2p-adsp: smp2p_sleepstate_debug: 2:	sleepstate_see: status:fffffff2 val:1f
+[ 3140.171604] qcom_smp2p soc:qcom,smp2p-adsp: smp2p_sleepstate_debug: 2:	slave-kernel: status:0 val:6
+[ 3140.355406] [drm:panel_mipi_error_check [msm_drm]] [LCD /I]: not support mipi error check
+[ 3140.370541] [drm:dsi_display_validate_status [msm_drm]] [msm-dsi-info]: read_val[0]:0x9c, expect_val[0]:0x9c
+[ 3140.717303] init 22: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3141.120518] [I/adsp_battery] bat_update,e=1 cap=10000 t=220 fc=5009 v=4419000 c=-279 rm=4942 h=1 cl=5 l=10000 soh=100
+[ 3141.138165] healthd: battery l=100 v=4419 t=22.0 h=2 st=2 c=279 fc=5180000 cc=483 chg=a
+[ 3141.143445] HealthLoop: boot time =3211, time = 211
+[ 3141.143484] HealthLoop: charge done status:1, interval_sleep = 389, charge done sleep!!!!!
+[ 3141.147818] healthd: battery l=100 v=4419 t=22.0 h=2 st=2 c=279 fc=5180000 cc=483 chg=a
+[ 3141.150821] HealthLoop: boot time =3211, time = 211
+[ 3141.150843] HealthLoop: charge done status:1, interval_sleep = 389, charge done sleep!!!!!
+[ 3141.269020] init 22: processing action (sys.sysctl.extra_free_kbytes=*) from (/system/etc/init/hw/init.rc:1359)
+[ 3141.270414] init 22: starting service 'exec 92 (/system/bin/extra_free_kbytes.sh 30526)'...
+[ 3141.277643] init 22: ... started service 'exec 92 (/system/bin/extra_free_kbytes.sh 30526)' has pid 28446
+[ 3141.277988] init 7: SVC_EXEC service 'exec 92 (/system/bin/extra_free_kbytes.sh 30526)' pid 28446 (uid 0 gid 0+0 context default) started; waiting...
+[ 3141.278532] KernelSU: hook_manager: unmark 28446 exec /system/bin/extra_free_kbytes.sh
+[ 3141.300543] init 7: Service 'exec 92 (/system/bin/extra_free_kbytes.sh 30526)' (pid 28446) exited with status 0 waiting took 0.025000 seconds
+[ 3141.300559] init 7: Sending signal 9 to service 'exec 92 (/system/bin/extra_free_kbytes.sh 30526)' (pid 28446) process group...
+[ 3141.300753] libprocessgroup 7: Removed cgroup /sys/fs/cgroup/uid_0/pid_28446
+[ 3141.569872] InitWatchdog: init_watchdog is kicked
+[ 3141.718084] init 7: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3141.828898] sysfs get chg type = 9
+[ 3141.829371] sysfs get chg type = 9
+[ 3142.654875] hungtask: honor_hungtask detect is running
+[ 3142.654913] hungtask: whitetmplist[0].name init
+[ 3142.654927] hungtask: whitelist[0]-init-1
+[ 3142.654938] hungtask: whitetmplist[1].name system_server
+[ 3142.656149] hungtask: whitelist[1]-system_server-2379
+[ 3142.656163] hungtask: whitetmplist[2].name surfaceflinger
+[ 3142.656901] hungtask: whitelist[2]-surfaceflinger-1714
+[ 3142.658149] maple_zygote64-1440, system_server-2379
+[ 3142.658175] watchdog pid-2509
+[ 3142.720488] init 7: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3143.722655] init 7: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3144.679033] cpuload_freeze: cpuset lowload
+[ 3144.703178] gh-watchdog hypervisor:qcom,gh-watchdog: Pet watchdog when [2026:12:29 12:10:26]
+[ 3144.703674] (virq:irq_count)- GICv3:IPI(1):7629566 GICv3:arch_timer(11):3445430 GICv3:ufshcd(141):1600490 GICv3:IPI(2):1280356 GICv3:IPI(6):1226416 ipcc:glink-native-adsp(287):435326 GICv3:ipcc_0(137):435156 GICv3:apps_rsc(132):218461 GICv3:msm-vidc(201):213100 GICv3:msm_drm(200):210013 
+[ 3144.703770] (cpu:irq_count)- 0:2869886 1:2846548 2:3133863 3:3518534 4:1010416 5:998842 6:1430311 7:1308417 
+[ 3144.703967] (ipi:irq_count)- 0:7629566 1:1280356 2:0 3:0 4:0 5:1226416 6:0 
+[ 3144.723909] init 7: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3145.472530] [drm:panel_mipi_error_check [msm_drm]] [LCD /I]: not support mipi error check
+[ 3145.485724] [drm:dsi_display_validate_status [msm_drm]] [msm-dsi-info]: read_val[0]:0x9c, expect_val[0]:0x9c
+[ 3145.726410] init 7: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3146.727092] init 23: Control message: Could not find 'aidl/vendor.qti.data.qmsservice.IQmsService' for ctl.interface_start from pid: 977 (/vendor/bin/vndservicemanager /dev/vndbinder)
+[ 3146.856474] sysfs get chg type = 9
+[ 3146.856878] sysfs get chg type = 9
+[ 3147.003575] logd: logdr: UID=0 GID=0 PID=28471 n tail=200 logMask=99 pid=0 start=0ns deadline=0ns

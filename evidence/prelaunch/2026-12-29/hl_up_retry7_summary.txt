@@ -1,0 +1,69 @@
+=== hl_up retry7 summary: NO-GO ===
+One bounded invocation only, with HL_WATCHDOG_EXCEPTION_APPROVED=1 scoped to that command:
+adb -s [REDACTED_DEVICE_SERIAL] shell 'HL_WATCHDOG_EXCEPTION_APPROVED=1 /system/bin/sh /data/local/tmp/honorlineage/runtime/hl up'
+launch_rc=0 at 2026-12-29T17:22:31Z.
+
+Push/apply:
+- Pushed only runtime/inner.sh (426d0208ba5e9f0b4a5d22d0a5a3350f652985e69b75fe8afc9b2afa342344f5)
+  and runtime/prepare.sh (a962b9b87f5ea17f486d3b6fda90c970626f61b184f813a438cdddfc5ca60afb).
+- Device hashes matched local files; mode 755; config.env hash unchanged
+  (51675c6d...); device flag line 36 remains HL_WATCHDOG_EXCEPTION_APPROVED=0.
+- No prebake image rebuild/push; no flash; no crashlog deletion.
+
+Baseline (observed):
+- boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6, Enforcing, verified boot green,
+  flash_locked=1, no hl mounts/loops/locks/session/watchdog_active.
+- Command-time audit_lost baseline=17824 (pre-snapshot earlier showed 17810).
+- Pre retry7 crash_count=8.
+
+Progress:
+- policy preflight passed; prepare.sh completed cleanly; host framework stopped;
+  policy applied; hl_guest_enter transition verified; guest launched.
+- inner.sh mounted private BinderFS before the domain transition and printed
+  "[inner] Mounting private BinderFS before domain transition...".
+- inner.sh then pivoted root. The pre-transition mount, node/control checks,
+  and post-pivot BinderFS mount/label/control checks all passed.
+- Exact first failure line (guest_boot.log):
+  [inner] FATAL: private BinderFS bind for /dev/binder not mounted; refusing guest boot
+- inner.sh exited rc=1. The bind mount command itself printed no error; the
+  mountinfo visibility check for exact path /dev/binder failed.
+
+Likely root cause (observed after return):
+- On this device /dev/binder -> /dev/binderfs/binder,
+  /dev/hwbinder -> /dev/binderfs/hwbinder, and
+  /dev/vndbinder -> /dev/binderfs/vndbinder are symlinks.
+- inner.sh checks mountinfo for exact path /dev/$_node. A bind mount onto the
+  symlink resolves to /dev/binderfs/$_node, so /dev/binder does not appear as
+  an exact mountpoint. No binderfs/binder SELinux denial was logged.
+- Evidence: hl_up_retry7_mountinfo_labels.txt and hl_up_retry7_failure_avc_lines.txt.
+
+AVCs:
+- Only pre-existing hl_launcher AVCs were logged (guest_boot.log ioctl 0x5401,
+  /proc/1 readlink search, pipe fifo ioctls). No binderfs/binder_device mount AVC.
+- Post audit_lost latest seen in local dmesg copy: 19771 (delta 1947 from command baseline).
+
+Auto-return:
+- Failsafe logged inner.sh exited rc=1, captured new timestamped crash logs, and
+  auto-returned in-place; return.sh Gate A passed and MagicOS system_server was
+  restored in-place (pid=29416) at 18:23:56 local. No reboot, no adb drop, no clean_reboot.
+- Monitor note: local monitor stopped immediately with false FAILSAFE because
+  cumulative switch.log already had 17 historical [failsafe] entries. Passive wait
+  then observed the real return.log change and system_server restore. No retry followed.
+
+Post state (quick copy at 18:28:02 local):
+- Same boot_id 0f2dcc01-c757-4cde-88c3-3ea89c748dd6; SELinux Enforcing;
+  boot_completed=1; flash_locked=1; vbstate=green; pids 23383 29383 29416.
+- No hl mounts/loops; no .hl.lock, session_active, or watchdog_active;
+  planned_exit present. Device config line 36 remains 0.
+
+Crashlogs:
+- Existing 8 files preserved unchanged (including old crash_dmesg.log 50b5411a...,
+  old crash_logcat_tail.log eba22833..., and retry4/5/6 captures).
+- New timestamped captures:
+  crash_dmesg_20261229-182312.log 2a7ecbf8...
+  crash_logcat_tail_20261229-182312.log 3b3881ce...
+- crash_count now 10. No deletions.
+
+Verdict: NO-GO. The Fix 1 pre-transition BinderFS mount and label checks worked;
+the run now fails at the /dev/binder bind-mount visibility check, likely because
+the /dev/binder* paths are symlinks. No fix is applied here. STOP for review.

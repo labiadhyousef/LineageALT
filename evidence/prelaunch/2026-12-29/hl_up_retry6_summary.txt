@@ -1,0 +1,57 @@
+=== hl_up retry6 summary: NO-GO ===
+One bounded invocation only, with HL_WATCHDOG_EXCEPTION_APPROVED=1 scoped to that command:
+adb -s [REDACTED_DEVICE_SERIAL] shell 'HL_WATCHDOG_EXCEPTION_APPROVED=1 /system/bin/sh /data/local/tmp/honorlineage/runtime/hl up'
+launch_rc=0 at 2026-12-29T15:30:42Z.
+
+Baseline (observed): boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6, Enforcing,
+audit_lost=14564 (task text said 14511; 14564 was the current baseline at snapshot),
+rate_limit_lines=1, selinux_rules.txt f21216e8..., inner.sh f11f0d09...,
+no hl mounts, loops, locks, session_active, or watchdog_active.
+
+Progress: prepare.sh completed; host framework stopped; policy applied and
+hl_guest_enter transition verified; inner.sh pivoted root (pivot works now).
+Then the BinderFS mount still failed with Permission denied.
+
+Exact first failure line (guest_boot.log):
+mount: mounting binder on /hl_binderfs failed: Permission denied
+Exact fatal line:
+[inner] FATAL: private BinderFS mount failed; refusing guest boot
+inner.sh exited rc=1.
+
+Denial (crash_logcat_tail_20261229-163124.log lines 244-245, audit 0.0:18269/18270):
+avc: denied { search } for name="/" dev="binder" ino=1 scontext=u:r:hl_launcher:s0 tcontext=u:object_r:unlabeled:s0 tclass=dir permissive=0
+This is the same unlabeled binderfs root denial as retry5. The new binderfs rules
+and the mount -o context=u:object_r:binderfs:s0 option did not change the binderfs
+root inode label on this kernel; it is still u:object_r:unlabeled:s0, so the
+binderfs rules do not match. Pre-existing hl_launcher AVCs also present
+(guest_boot.log ioctl 0x5401, /proc/1 readlink search, two pipe fifo ioctl).
+
+Failsafe/return: switch failsafe logged inner.sh exited rc=1, captured new
+timestamped crash logs, auto-returned in-place; return.sh Gate A passed and
+MagicOS system_server was restored in-place (pid=31751) with same boot_id.
+No clean_reboot fallback. No reboot, no adb drop.
+
+Monitor: started after launch; first poll at 15:32:13Z (after auto-return had
+completed). It saw FAILSAFE and RETURN_LOG_CHANGED and stopped immediately
+(STOP_REASON=RETURN_LOG_CHANGED ret_mtime=1798558329); no further polls and no
+retry. audit_lost rose from 14564 to 15539 by poll 1 (delta=975) and to 16506
+by post snapshot (audit burst during launch/framework stop, same pattern as
+earlier retries).
+
+Post state: boot_id unchanged 0f2dcc01-c757-4cde-88c3-3ea89c748dd6; SELinux
+Enforcing; verified boot green; flash locked=1; boot_completed=1; zygote,
+zygote_secondary, surfaceflinger, netd running; no hl mounts/loops;
+no .hl.lock, session_active, watchdog_active, watchdog.pid, watchdog_failure;
+planned_exit present. Device config line 36 remains
+HL_WATCHDOG_EXCEPTION_APPROVED=0 (PC config.env, config.env.example, and device
+config all sha256 51675c6d...).
+
+Crashlogs: existing crash_dmesg.log (50b5411a...) and crash_logcat_tail.log
+(eba22833...) are unchanged; earlier timestamped retry4/retry5 files unchanged.
+Two new timestamped files created by failsafe:
+crash_dmesg_20261229-163124.log f444d9ab...
+crash_logcat_tail_20261229-163124.log 0cebdc57...
+No deletions made.
+
+Verdict: NO-GO. The BinderFS root label gap remains. No runtime/policy/config
+changes were made after this run; separate GO required before any fix or retry.

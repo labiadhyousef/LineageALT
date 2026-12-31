@@ -1,0 +1,13 @@
+=== state ===
+boot_id=42c99267-22dd-4069-8739-63f5d9a2b498
+se=Enforcing
+=== label before ===
+-rwx------ 1 root root u:object_r:system_file:s0  1710600 2026-12-28 18:30 /data/local/tmp/honorlineage/data/local/hlbin/busybox
+=== inner sha device ===
+a6bf5f3ec29f271eedad0fddb288487ab5d609e64cc759ef24c1f8332bfb76ef  /data/local/tmp/honorlineage/runtime/inner.sh
+=== prepare sha device ===
+1f9f0ec3a1b6b2e7cde5b867e3fcb34ba19df8820683e790c3fc69981161a9bc  /data/local/tmp/honorlineage/runtime/prepare.sh
+=== help helper exists ===
+-rwxr-xr-x 1 root root u:object_r:hl_guest_enter_exec:s0  895360 2026-12-29 11:40 /dev/hl_selinux_check/hl_guest_enter
+=== config flag ===
+36:HL_WATCHDOG_EXCEPTION_APPROVED=0

@@ -1,0 +1,63 @@
+=== pre-retry3 snapshot ===
+date_utc=2026-12-29T12:52:43Z
+serial=[REDACTED_DEVICE_SERIAL]
+whoami=uid=0(root) gid=0(root) groups=0(root),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r),1078(ext_data_rw),1079(ext_obb_rw),3001(net_bt_admin),3002(net_bt),3003(inet),3006(net_bw_stats),3009(readproc),3011(uhid),3012(readtracefs) context=u:r:ksu:s0
+boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6
+selinux=Enforcing
+vbstate=green
+flash_locked=1
+zygote=1439 1440
+system_server=2371
+surfaceflinger=1719
+init.svc.zygote=running
+init.svc.zygote_secondary=running
+init.svc.surfaceflinger=running
+init.svc.adbd=running
+sys.boot_completed=1
+--- screen lock ---
+    CredentialType: NONE
+    CredentialType: NONE
+PasswordHandleCount: 0
+ls: /data/system_de/0/spblob/*.pwd: No such file or directory
+--- config flags ---
+16:HL_GMS_MODE=none
+18:HL_GUEST_AUDIO=0          # 0 for minimal boot; keeps host audioserver running
+19:HL_GUEST_CAMERA=0         # 0 for minimal boot; keeps host camera services running
+20:HL_GUEST_MEDIA=0          # 0 for minimal boot; keeps host mediaserver running
+28:HL_ENABLE_SUSFS=0         # Guest-only SUSFS Guard LKM (requires KernelSU Next with embedded SUSFS)
+31:HL_ENABLE_NYAZYGISK=0     # Guest-Native NyaZygisk (requires NYAZYGISK_SRC path)
+36:HL_WATCHDOG_EXCEPTION_APPROVED=0
+41:HL_WD_FEED_CMD=/data/local/tmp/honorlineage/out/hl_rt_kick  # recovered AEEIOCTL_RT_MON_Kick (0x8004700a); validate with feed-once before enabling
+42:HL_WD_FEED_INTERVAL_MS=5000
+43:HL_WD_START_DEADLINE_MS=120000
+44:HL_WD_MAX_HB_AGE_MS=30000
+46:HL_WD_RESET_FAILURE=0
+--- hl mounts ---
+--- hl loops ---
+--- out hashes ---
+d4294b747f97d0c128539f85d6f9d789c85acb4f04fbbca15a424441cd7ddfdc  /data/local/tmp/honorlineage/out/manifest.sha256
+1094af6780d6024fba73948b61194fa863e6309ea2451e44f61d4c64912c91d5  /data/local/tmp/honorlineage/out/hl_wd
+8ec5d996ee7ba50d89afeadc6072f613018c3b07900f10d691932cc29ee23558  /data/local/tmp/honorlineage/out/hl_rt_kick
+--- runtime/config hashes ---
+ac93479efa50a3cb1dd26a065e4403c23f1d06bec1da4e32aed1198251c6deb0  /data/local/tmp/honorlineage/runtime/switch.sh
+42880e4af4071a5715fb82936a5d14e258ef38dd6517e775dab1cb2d4fdb2d7c  /data/local/tmp/honorlineage/runtime/inner.sh
+444d2a3fee6937fd20622ffe0ad6286127bd09141e217ac8fe79e0cbcbb97254  /data/local/tmp/honorlineage/runtime/prepare.sh
+aac02053efcfe7cd16ea09772f920591745c8c12b6fd6f1d825ae6777a31c3c6  /data/local/tmp/honorlineage/runtime/return.sh
+824433a246911ab313c43da13fcfa0f3e3825bf544cce57158ea682fc40da72a  /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+fe54c03c4a396611f24725bed1cf7a0e26f06c0d50076508bfff332e5db24d6b  /data/local/tmp/honorlineage/runtime/hl_wd_recover.sh
+51675c6d5c48b3a4903578bddb7d9a83555015ae2c2b5b0dd2459c1b27163726  /data/local/tmp/honorlineage/config.env
+--- runtime selectable feed ---
+-rwxr-xr-x 1 root root 888576 2026-12-28 12:29 /data/local/tmp/honorlineage/out/hl_rt_kick
+-rwxr-xr-x 1 root root 894784 2026-12-28 21:31 /data/local/tmp/honorlineage/out/hl_wd
+-rwxr-xr-x 1 root root   1119 2026-12-28 21:13 /data/local/tmp/honorlineage/runtime/hl_wd_recover.sh
+--- crashlogs ---
+7c99f5a6d1bc44760c9658fc5e33765dc9867bec66ec25f5232219bf11bc4dba  /data/local/tmp/honorlineage/crash_dmesg.log
+9928a13d1dbc148948204bd665ce30e5a0e1fbe43c64c02a82b64f3cbe2e352d  /data/local/tmp/honorlineage/crash_logcat_tail.log
+--- lock/lease ---
+drwxrwxrwx 2 root root 3452 2026-12-29 13:25 /data/local/tmp/honorlineage/.hl.lock
+total 8
+-rw-rw-rw- 1 root root 37 2026-12-29 13:25 boot_id
+-rw-rw-rw- 1 root root  5 2026-12-29 13:25 pid
+ls: /data/local/tmp/honorlineage/host_backup/watchdog*: No such file or directory
+ls: /data/local/tmp/honorlineage/host_backup/session_active: No such file or directory
+-rw-rw-rw- 1 root root 0 2026-12-29 13:25 /data/local/tmp/honorlineage/host_backup/planned_exit

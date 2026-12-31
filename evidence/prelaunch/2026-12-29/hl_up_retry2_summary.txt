@@ -1,0 +1,16 @@
+=== exact first failure AVC (from newly overwritten crash_logcat_tail.log) ===
+251:12-29 13:25:45.584  1834  1834 W sh      : type=1400 audit(0.0:7230): avc:  denied  { getattr } for  path="/data/local/tmp/honorlineage/rootfs/postinstall" dev="loop42" ino=48 scontext=u:r:hl_launcher:s0 tcontext=u:object_r:postinstall_mnt_dir:s0 tclass=dir permissive=0
+=== all hl_launcher AVCs in retry window ===
+249:12-29 13:25:45.440  1834  1834 W sh      : type=1400 audit(0.0:7228): avc:  denied  { ioctl } for  path="/data/local/tmp/honorlineage/guest_boot.log" dev="dm-26" ino=1478231 ioctlcmd=0x5401 scontext=u:r:hl_launcher:s0 tcontext=u:object_r:shell_data_file:s0 tclass=file permissive=0
+250:12-29 13:25:45.492  1869  1869 W readlink: type=1400 audit(0.0:7229): avc:  denied  { search } for  name="1" dev="proc" ino=9908 scontext=u:r:hl_launcher:s0 tcontext=u:r:init:s0 tclass=dir permissive=0
+251:12-29 13:25:45.584  1834  1834 W sh      : type=1400 audit(0.0:7230): avc:  denied  { getattr } for  path="/data/local/tmp/honorlineage/rootfs/postinstall" dev="loop42" ino=48 scontext=u:r:hl_launcher:s0 tcontext=u:object_r:postinstall_mnt_dir:s0 tclass=dir permissive=0
+=== postinstall_mnt_dir in policy ===
+NO postinstall_mnt_dir RULE IN POLICY
+=== crashlog hash pre vs post ===
+pre:  c5655fb30756da4ef98edef054ab05e90804d591f7c2bcba15450fd52b8903cb crash_dmesg.log / 9dab44596943e80bf11ec2a5448504d0e3c67bd21efb66272084b209c59212b9 crash_logcat_tail.log
+7c99f5a6d1bc44760c9658fc5e33765dc9867bec66ec25f5232219bf11bc4dba  /data/local/tmp/honorlineage/crash_dmesg.log
+9928a13d1dbc148948204bd665ce30e5a0e1fbe43c64c02a82b64f3cbe2e352d  /data/local/tmp/honorlineage/crash_logcat_tail.log
+=== boot_id pre vs post ===
+pre=e65192a3-ddf7-4141-8bea-f719f27d77de post=0f2dcc01-c757-4cde-88c3-3ea89c748dd6
+=== defaults ===
+36:HL_WATCHDOG_EXCEPTION_APPROVED=0

@@ -1,0 +1,15 @@
+=== post-apply stability audit (later read-only snapshot) ===
+date_utc=2026-12-29T12:47:31Z
+0f2dcc01-c757-4cde-88c3-3ea89c748dd6
+Enforcing
+ 13:47:30 up 21 min,  0 users,  load average: 4.00, 4.35, 5.26
+1268.67 8108.25
+--- dmesg audit/avc lines in post snapshot ---
+[ 1211.015728] audit: audit_lost=5270 audit_rate_limit=5 audit_backlog_limit=64
+--- logcat AVC lines at/after apply start 13:46:50 local ---
+--- logcat audit_lost lines ---
+--- dmesg hl_ AVC lines ---
+--- config flag / crashlogs / mounts ---
+36:HL_WATCHDOG_EXCEPTION_APPROVED=0
+7c99f5a6d1bc44760c9658fc5e33765dc9867bec66ec25f5232219bf11bc4dba  /data/local/tmp/honorlineage/crash_dmesg.log
+9928a13d1dbc148948204bd665ce30e5a0e1fbe43c64c02a82b64f3cbe2e352d  /data/local/tmp/honorlineage/crash_logcat_tail.log

@@ -1,0 +1,149 @@
+=== PC-only hl_launcher hl_heartbeat_exec policy change checks (2026-12-29) ===
+scope: PC only; no device command; runtime/selinux_rules.txt + generator + tests + HANDOFF
+
+--- changed rule ---
+runtime/selinux_rules.txt:110:allow hl_launcher hl_heartbeat_exec file { getattr execute }
+scripts/gen_guest_selinux.py:228:    out.append("allow hl_launcher hl_heartbeat_exec file { getattr execute }")
+
+--- retry9 warnings analysis ---
+cpuctl writes: inner.sh lines 247-251 use >/dev/cpuctl/... 2>/dev/null || true; optional tuning, cannot block boot.
+mkdir warnings: /data_mirror, /data/misc/profiles, /data/media/0, /storage/emulated, /mnt/user/0.
+inner.sh runs with set -u only (no set -e), so these failures do not stop the script; retry9 continued to the heartbeat check.
+They affect emulated storage/media propagation and profile dirs later, not the minimal boot stages (container/display/touch/Wi-Fi/audio/radio).
+Likely labels/DAC on staged guest /data or missing mount target dirs; review after minimal boot, not a first-boot blocker.
+
+--- hashes ---
+62e5853959e40ae541bf988717f2dd2dfecf7ad2a8e4e9f476af1f0f3e06501b  runtime/selinux_rules.txt
+6e85558eba6b251fe534ebf293ffd6b6ac2761e4ef1006da222ff4d08cd275f7  scripts/gen_guest_selinux.py
+8faf76b516c4c7397d2503a1e11022a4d204f28571059d87ec505373dc4167e8  patcher/tests/test_guest_selinux.py
+913d94c903e82203f897392d33dc84377a7892bfbc3c23cce576bba6d8e73d4d  runtime/inner.sh
+a962b9b87f5ea17f486d3b6fda90c970626f61b184f813a438cdddfc5ca60afb  runtime/prepare.sh
+28889537af2c0f2d72018f455cf967c0d2d912cea6bc28a7452c1d218ae027ab  runtime/switch.sh
+51675c6d5c48b3a4903578bddb7d9a83555015ae2c2b5b0dd2459c1b27163726  config.env
+51675c6d5c48b3a4903578bddb7d9a83555015ae2c2b5b0dd2459c1b27163726  config.env.example
+
+--- full patcher unit test suite ---
+test_negative_executable_call_after_annotation_is_still_flagged (test_a15_framework_fixes.AnnotationScanTest.test_negative_executable_call_after_annotation_is_still_flagged) ... ok
+test_positive_annotations_are_not_executable_violations (test_a15_framework_fixes.AnnotationScanTest.test_positive_annotations_are_not_executable_violations) ... ok
+test_negative_missing_or_mismatched_files_fail_closed (test_a15_framework_fixes.FrameworkGuardTest.test_negative_missing_or_mismatched_files_fail_closed) ... ok
+test_negative_verifier_rejects_unguarded_tree (test_a15_framework_fixes.FrameworkGuardTest.test_negative_verifier_rejects_unguarded_tree) ... ok
+test_positive_helpers_insert_entry_guards (test_a15_framework_fixes.FrameworkGuardTest.test_positive_helpers_insert_entry_guards) ... ok
+test_positive_verifier_passes_guarded_tree (test_a15_framework_fixes.FrameworkGuardTest.test_positive_verifier_passes_guarded_tree) ... ok
+test_negative_multiple_matches_fails_closed (test_a15_framework_fixes.InitAppsHelperFixTest.test_negative_multiple_matches_fails_closed) ... ok
+test_negative_zero_matches_fails_closed (test_a15_framework_fixes.InitAppsHelperFixTest.test_negative_zero_matches_fails_closed) ... ok
+test_positive_preserves_private_and_is_idempotent (test_a15_framework_fixes.InitAppsHelperFixTest.test_positive_preserves_private_and_is_idempotent) ... ok
+test_positive_preserves_public (test_a15_framework_fixes.InitAppsHelperFixTest.test_positive_preserves_public) ... ok
+test_inner_mounts_before_transition_and_verifies_after_pivot (test_guest_selinux.BinderfsPremountFlowTests.test_inner_mounts_before_transition_and_verifies_after_pivot) ... ok
+test_prepare_drops_obsolete_binderfs_staging_bind (test_guest_selinux.BinderfsPremountFlowTests.test_prepare_drops_obsolete_binderfs_staging_bind) ... ok
+test_symlinked_dev_binder_bind_check_is_symlink_aware_and_fail_closed (test_guest_selinux.BinderfsPremountFlowTests.test_symlinked_dev_binder_bind_check_is_symlink_aware_and_fail_closed) ... ok
+test_capability_allowlists_are_minimal (test_guest_selinux.GuestPolicyGeneratorTests.test_capability_allowlists_are_minimal) ... ok
+test_fork_and_toolbox_exec_rules_are_narrow (test_guest_selinux.GuestPolicyGeneratorTests.test_fork_and_toolbox_exec_rules_are_narrow) ... ok
+test_generated_section_is_in_sync_with_rules_file (test_guest_selinux.GuestPolicyGeneratorTests.test_generated_section_is_in_sync_with_rules_file) ... ok
+test_generated_section_is_valid_and_has_no_unknown_types (test_guest_selinux.GuestPolicyGeneratorTests.test_generated_section_is_valid_and_has_no_unknown_types) ... ok
+test_heartbeat_write_rule_present (test_guest_selinux.GuestPolicyGeneratorTests.test_heartbeat_write_rule_present) ... ok
+test_launcher_binder_bind_mounton_rules_present_and_narrow (test_guest_selinux.GuestPolicyGeneratorTests.test_launcher_binder_bind_mounton_rules_present_and_narrow) ... ok
+test_launcher_binderfs_rules_present_and_narrow (test_guest_selinux.GuestPolicyGeneratorTests.test_launcher_binderfs_rules_present_and_narrow) ... ok
+test_launcher_heartbeat_exec_access_rule_present_and_narrow (test_guest_selinux.GuestPolicyGeneratorTests.test_launcher_heartbeat_exec_access_rule_present_and_narrow) ... ok
+test_launcher_setcurrent_matches_dyntransition_targets (test_guest_selinux.GuestPolicyGeneratorTests.test_launcher_setcurrent_matches_dyntransition_targets) ... ok
+test_launcher_socket_device_mounton_rule_present_and_narrow (test_guest_selinux.GuestPolicyGeneratorTests.test_launcher_socket_device_mounton_rule_present_and_narrow) ... ok
+test_no_host_control_or_storage_access (test_guest_selinux.GuestPolicyGeneratorTests.test_no_host_control_or_storage_access) ... ok
+test_postinstall_pivot_rule_present_and_narrow (test_guest_selinux.GuestPolicyGeneratorTests.test_postinstall_pivot_rule_present_and_narrow) ... ok
+test_proc_mounton_rule_present_and_narrow (test_guest_selinux.GuestPolicyGeneratorTests.test_proc_mounton_rule_present_and_narrow) ... ok
+test_rootfs_mounton_rule_present_and_narrow (test_guest_selinux.GuestPolicyGeneratorTests.test_rootfs_mounton_rule_present_and_narrow) ... ok
+test_self_pipe_fifo_rules_are_narrow (test_guest_selinux.GuestPolicyGeneratorTests.test_self_pipe_fifo_rules_are_narrow) ... ok
+test_transition_and_service_types_are_correct (test_guest_selinux.GuestPolicyGeneratorTests.test_transition_and_service_types_are_correct) ... ok
+test_validator_rejects_unknown_class_as_type_and_forbidden_target (test_guest_selinux.GuestPolicyGeneratorTests.test_validator_rejects_unknown_class_as_type_and_forbidden_target) ... ok
+test_validator_syntax_constraints (test_guest_selinux.GuestPolicyGeneratorTests.test_validator_syntax_constraints) ... ok
+test_rejects_missing_or_duplicate_string (test_guest_selinux.LibandroidRuntimePatchTests.test_rejects_missing_or_duplicate_string) ... ok
+test_rejects_unterminated_string (test_guest_selinux.LibandroidRuntimePatchTests.test_rejects_unterminated_string) ... ok
+test_replaces_unique_nul_terminated_domain_in_place (test_guest_selinux.LibandroidRuntimePatchTests.test_replaces_unique_nul_terminated_domain_in_place) ... ok
+test_maps_system_server_isolated_and_apps (test_guest_selinux.SeappContextTests.test_maps_system_server_isolated_and_apps) ... ok
+test_preserves_comments_and_blank_lines (test_guest_selinux.SeappContextTests.test_preserves_comments_and_blank_lines) ... ok
+test_rejects_missing_or_duplicate_domain (test_guest_selinux.SeappContextTests.test_rejects_missing_or_duplicate_domain) ... ok
+test_empty_input_stays_empty (test_guest_selinux.ServiceContextTests.test_empty_input_stays_empty) ... ok
+test_hwservice_target_context (test_guest_selinux.ServiceContextTests.test_hwservice_target_context) ... ok
+test_rejects_malformed_entry (test_guest_selinux.ServiceContextTests.test_rejects_malformed_entry) ... ok
+test_rewrites_every_active_entry (test_guest_selinux.ServiceContextTests.test_rewrites_every_active_entry) ... ok
+test_build_script_builds_helper (test_hl_guest_enter.HlGuestEnterTest.test_build_script_builds_helper) ... ok
+test_target_program_mismatch_rejected (test_hl_guest_enter.HlGuestEnterTest.test_target_program_mismatch_rejected) ... ok
+test_unknown_target_and_usage_fail_closed (test_hl_guest_enter.HlGuestEnterTest.test_unknown_target_and_usage_fail_closed) ... ok
+test_verify_fails_closed_without_launcher_domain (test_hl_guest_enter.HlGuestEnterTest.test_verify_fails_closed_without_launcher_domain) ... ok
+test_a15_already_patched_vold_is_idempotent (test_vold_patch.VoldPatchTest.test_a15_already_patched_vold_is_idempotent) ... ok
+test_a15_fails_if_vendor_marker_present (test_vold_patch.VoldPatchTest.test_a15_fails_if_vendor_marker_present) ... ok
+test_a15_fails_when_registration_missing_or_ambiguous (test_vold_patch.VoldPatchTest.test_a15_fails_when_registration_missing_or_ambiguous) ... ok
+test_a15_renames_vold_to_gvld_without_a16_patch (test_vold_patch.VoldPatchTest.test_a15_renames_vold_to_gvld_without_a16_patch) ... ok
+test_a16_applies_try_start_patch (test_vold_patch.VoldPatchTest.test_a16_applies_try_start_patch) ... ok
+test_a16_fails_when_pattern_missing_or_ambiguous (test_vold_patch.VoldPatchTest.test_a16_fails_when_pattern_missing_or_ambiguous) ... ok
+test_failed_validation_leaves_no_partial_output (test_vold_patch.VoldPatchTest.test_failed_validation_leaves_no_partial_output) ... ok
+test_repeated_patching_produces_identical_output (test_vold_patch.VoldPatchTest.test_repeated_patching_produces_identical_output) ... ok
+test_unknown_api_fails_closed (test_vold_patch.VoldPatchTest.test_unknown_api_fails_closed) ... ok
+test_failure_marker_refuses_restart (test_watchdog_lease.WatchdogLeaseTest.test_failure_marker_refuses_restart) ... ok
+test_feed_failure_recovers (test_watchdog_lease.WatchdogLeaseTest.test_feed_failure_recovers) ... ok
+test_feed_once_modes (test_watchdog_lease.WatchdogLeaseTest.test_feed_once_modes) ... ok
+test_feeds_and_clean_revoke (test_watchdog_lease.WatchdogLeaseTest.test_feeds_and_clean_revoke) ... ok
+test_heartbeat_helper_exits_when_parent_dies (test_watchdog_lease.WatchdogLeaseTest.test_heartbeat_helper_exits_when_parent_dies) ... ok
+test_missing_lease_refuses (test_watchdog_lease.WatchdogLeaseTest.test_missing_lease_refuses) ... ok
+test_new_code_has_no_forbidden_writes (test_watchdog_lease.WatchdogLeaseTest.test_new_code_has_no_forbidden_writes) ... ok
+test_recover_script_default_timeout_is_strictly_under_60s (test_watchdog_lease.WatchdogLeaseTest.test_recover_script_default_timeout_is_strictly_under_60s) ... ok
+test_recover_script_runs_return_with_timeout_then_reboots (test_watchdog_lease.WatchdogLeaseTest.test_recover_script_runs_return_with_timeout_then_reboots) ... ok
+test_recovery_timeout_kills_entire_process_group (test_watchdog_lease.WatchdogLeaseTest.test_recovery_timeout_kills_entire_process_group) ... ok
+test_rt_kick_source_and_build_hook (test_watchdog_lease.WatchdogLeaseTest.test_rt_kick_source_and_build_hook) ... ok
+test_stale_heartbeat_recovers_once (test_watchdog_lease.WatchdogLeaseTest.test_stale_heartbeat_recovers_once) ... ok
+test_start_deadline_without_heartbeat (test_watchdog_lease.WatchdogLeaseTest.test_start_deadline_without_heartbeat) ... ok
+test_switch_integration_requires_feed_command_and_lease (test_watchdog_lease.WatchdogLeaseTest.test_switch_integration_requires_feed_command_and_lease) ... ok
+
+----------------------------------------------------------------------
+Ran 68 tests in 11.138s
+
+OK
+[GuardVerifier] Scanned 4 framework smali files -> 1 violations
+[GuardVerifier] Scanned 4 framework smali files -> 0 violations
+[GuardVerifier] Scanned 5 framework smali files -> 2 violations
+[GuardVerifier] Scanned 5 framework smali files -> 0 violations
+      Patched InitAppsHelper.resolveApexToScanPartition in smali_classes2/com/android/server/pm/InitAppsHelper.smali
+      InitAppsHelper.resolveApexToScanPartition already patched in smali_classes2/com/android/server/pm/InitAppsHelper.smali
+      Patched InitAppsHelper.resolveApexToScanPartition in smali_classes2/com/android/server/pm/InitAppsHelper.smali
+[6/6] Patching vold & service.incremental.so (profile=A15, API=35, vold -> gvld)...
+      service.incremental.so: \0vold\0 -> \0gvld\0 at 0x3
+      vold: already \0gvld\0 at 0x405 (A15 standard Vold service); unchanged
+[6/6] Patching vold & service.incremental.so (profile=A15, API=35, vold -> gvld)...
+      service.incremental.so: \0vold\0 -> \0gvld\0 at 0x3
+[6/6] Patching vold & service.incremental.so (profile=A15, API=35, vold -> gvld)...
+      service.incremental.so: \0vold\0 -> \0gvld\0 at 0x3
+[6/6] Patching vold & service.incremental.so (profile=A15, API=35, vold -> gvld)...
+      service.incremental.so: \0vold\0 -> \0gvld\0 at 0x3
+[6/6] Patching vold & service.incremental.so (profile=A15, API=35, vold -> gvld)...
+      service.incremental.so: \0vold\0 -> \0gvld\0 at 0x3
+[6/6] Patching vold & service.incremental.so (profile=A15, API=35, vold -> gvld)...
+      service.incremental.so: \0vold\0 -> \0gvld\0 at 0x3
+[6/6] Patching vold & service.incremental.so (profile=A15, API=35, vold -> gvld)...
+      service.incremental.so: \0vold\0 -> \0gvld\0 at 0x3
+      vold: \0vold\0 -> \0gvld\0 at 0x405 (A15 standard Vold service)
+[6/6] Patching vold & service.incremental.so (profile=A16, API=36, vold -> gvld)...
+      service.incremental.so: \0vold\0 -> \0gvld\0 at 0x3
+      vold: \0vold\0 -> \0gvld\0 at 0x405
+      vold: try_start tbz @ 0x100 -> b 0x1d4 (35000014)
+[6/6] Patching vold & service.incremental.so (profile=A16, API=36, vold -> gvld)...
+      service.incremental.so: \0vold\0 -> \0gvld\0 at 0x3
+      vold: \0vold\0 -> \0gvld\0 at 0x405
+[6/6] Patching vold & service.incremental.so (profile=A16, API=36, vold -> gvld)...
+      service.incremental.so: \0vold\0 -> \0gvld\0 at 0x3
+      vold: \0vold\0 -> \0gvld\0 at 0x405
+[6/6] Patching vold & service.incremental.so (profile=A15, API=35, vold -> gvld)...
+      service.incremental.so: \0vold\0 -> \0gvld\0 at 0x3
+[6/6] Patching vold & service.incremental.so (profile=A15, API=35, vold -> gvld)...
+      service.incremental.so: \0vold\0 -> \0gvld\0 at 0x3
+      vold: \0vold\0 -> \0gvld\0 at 0x405 (A15 standard Vold service)
+[6/6] Patching vold & service.incremental.so (profile=A15, API=35, vold -> gvld)...
+      service.incremental.so: \0vold\0 -> \0gvld\0 at 0x3
+      vold: \0vold\0 -> \0gvld\0 at 0x405 (A15 standard Vold service)
+[6/6] Patching vold & service.incremental.so (profile=A16, API=36, vold -> gvld)...
+      service.incremental.so: \0vold\0 -> \0gvld\0 at 0x3
+      vold: \0vold\0 -> \0gvld\0 at 0x405
+      vold: try_start tbz @ 0x100 -> b 0x1d4 (35000014)
+[6/6] Patching vold & service.incremental.so (profile=A16, API=36, vold -> gvld)...
+      service.incremental.so: \0vold\0 -> \0gvld\0 at 0x3
+      vold: \0vold\0 -> \0gvld\0 at 0x405
+      vold: try_start tbz @ 0x100 -> b 0x1d4 (35000014)
+
+unittest_discover_exit=0

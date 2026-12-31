@@ -1,0 +1,15 @@
+=== hl_up retry6 runtime timeline ===
+Times in device local (UTC+8) unless marked Z. Device epoch launch=1798558241 -> 2026-12-29 15:30:41Z.
+- 15:30:42Z launch command returned rc 0; hl_switch.log 16:30:42 SELinux preflight passed, prepare.sh started.
+- 16:31:12 prepare.sh complete; staging rootfs mounted and verified.
+- 16:31:17 watchdog lease active (pid 30714); stopping host framework.
+- 16:31:21 snapshotting host credential state.
+- 16:31:23 guest launch: applied policy rules, verified hl_guest_enter transition (hl_launcher enforcing).
+- 16:31:24 guest container launched; inner.sh pivoted root; private BinderFS mount failed Permission denied; inner.sh exited rc=1.
+- 16:31:24 [failsafe] inner.sh exited (rc=1); new crash captures crash_dmesg_20261229-163124.log and crash_logcat_tail_20261229-163124.log.
+- 16:31:27 [failsafe] Auto-returning to MagicOS 10 in-place...
+- 16:31:28 return.sh started (inplace=1, guest_only=0).
+- 16:31:36 In-place Gate A passed; restarting MagicOS 10 framework.
+- 16:32:09 return.sh: MagicOS 10 system_server restored in-place (pid=31751).
+- 15:32:13Z monitor poll 1 (first poll; tool delay): RETURN_LOG_CHANGED and FAILSAFE markers seen; STOP_REASON=RETURN_LOG_CHANGED ret_mtime=1798558329. No further polls, no retry.
+- 15:34:55Z post snapshot: boot_id unchanged, SELinux Enforcing, devices active, no hl mounts/loops/leases.

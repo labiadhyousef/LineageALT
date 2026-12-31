@@ -1,0 +1,23 @@
+=== post logcat AVC lines (current buffer) ===
+date_utc=2026-12-29T13:26:40Z
+total_logcat_lines=16645
+avc_count=18
+--- all avc lines ---
+12-29 14:26:28.959 14968 14968 W binder:14968_4: type=1400 audit(0.0:13163): avc:  denied  { read } for  name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=573 scontext=u:r:gmscore_app:s0:c522,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0
+12-29 14:26:28.959 14968 14968 W binder:14968_4: type=1400 audit(0.0:13164): avc:  denied  { read } for  name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=206 scontext=u:r:gmscore_app:s0:c522,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0
+12-29 14:26:30.167 18963 18963 W getprop : type=1400 audit(0.0:13165): avc:  denied  { map } for  path="/dev/__properties__/u:object_r:honor_perf_persist_public_read_prop:s0" dev="tmpfs" ino=410 scontext=u:r:priv_app:s0:c522,c768 tcontext=u:object_r:honor_perf_persist_public_read_prop:s0 tclass=file permissive=0
+12-29 14:26:30.187 18963 18963 W getprop : type=1400 audit(0.0:13166): avc:  denied  { open } for  path="/dev/__properties__/u:object_r:ims_debug_prop:s0" dev="tmpfs" ino=433 scontext=u:r:priv_app:s0:c522,c768 tcontext=u:object_r:ims_debug_prop:s0 tclass=file permissive=0
+12-29 14:26:30.199 18963 18963 W getprop : type=1400 audit(0.0:13167): avc:  denied  { open } for  path="/dev/__properties__/u:object_r:logcat_prop:s0" dev="tmpfs" ino=463 scontext=u:r:priv_app:s0:c522,c768 tcontext=u:object_r:logcat_prop:s0 tclass=file permissive=0
+12-29 14:26:30.451 18969 18969 W mount   : type=1400 audit(0.0:13168): avc:  denied  { search } for  name="vendor" dev="tmpfs" ino=2 scontext=u:r:priv_app:s0:c522,c768 tcontext=u:object_r:mnt_vendor_file:s0 tclass=dir permissive=0
+12-29 14:26:30.451 18969 18969 W mount   : type=1400 audit(0.0:13169): avc:  denied  { search } for  name="vendor" dev="tmpfs" ino=2 scontext=u:r:priv_app:s0:c522,c768 tcontext=u:object_r:mnt_vendor_file:s0 tclass=dir permissive=0
+12-29 14:26:30.451 18969 18969 W mount   : type=1400 audit(0.0:13170): avc:  denied  { getattr } for  path="/metadata" dev="sda16" ino=2 scontext=u:r:priv_app:s0:c522,c768 tcontext=u:object_r:metadata_file:s0 tclass=dir permissive=0
+12-29 14:26:30.451 18969 18969 W mount   : type=1400 audit(0.0:13171): avc:  denied  { getattr } for  path="/vendor/firmware_mnt" dev="sde56" ino=1 scontext=u:r:priv_app:s0:c522,c768 tcontext=u:object_r:firmware_file:s0 tclass=dir permissive=0
+12-29 14:26:30.451 18969 18969 W mount   : type=1400 audit(0.0:13172): avc:  denied  { getattr } for  name="/" dev="sde56" ino=1 scontext=u:r:priv_app:s0:c522,c768 tcontext=u:object_r:firmware_file:s0 tclass=filesystem permissive=0
+12-29 14:26:32.659 11327 11327 W com.android.systemui: type=1400 audit(0.0:13605): avc:  denied  { read } for  comm=5369676E616C2043617463686572 name="com.android.systemui" dev="dm-26" ino=3053 scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:user_profile_data_file:s0 tclass=dir permissive=0
+12-29 14:26:33.571 13988 13988 W lowpool[3]: type=1400 audit(0.0:13606): avc:  denied  { read } for  name="block" dev="sysfs" ino=40400 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:sysfs_block:s0 tclass=dir permissive=0
+12-29 14:26:35.839 14968 14968 W binder:14968_5: type=1400 audit(0.0:13607): avc:  denied  { read } for  name="block" dev="sysfs" ino=40400 scontext=u:r:gmscore_app:s0:c522,c768 tcontext=u:object_r:sysfs_block:s0 tclass=dir permissive=0
+12-29 14:26:36.435 14968 14968 W lowpool[2]: type=1400 audit(0.0:13608): avc:  denied  { read } for  name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=573 scontext=u:r:gmscore_app:s0:c522,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0
+12-29 14:26:36.435 14968 14968 W lowpool[2]: type=1400 audit(0.0:13609): avc:  denied  { read } for  name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=206 scontext=u:r:gmscore_app:s0:c522,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0
+12-29 14:26:38.551 14968 14968 W binder:14968_5: type=1400 audit(0.0:13610): avc:  denied  { read } for  name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=573 scontext=u:r:gmscore_app:s0:c522,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0
+12-29 14:26:38.555 14968 14968 W binder:14968_5: type=1400 audit(0.0:13611): avc:  denied  { read } for  name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=206 scontext=u:r:gmscore_app:s0:c522,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0
+12-29 14:26:38.715 14968 14968 W lowpool[2]: type=1400 audit(0.0:13612): avc:  denied  { read } for  name="block" dev="sysfs" ino=40400 scontext=u:r:gmscore_app:s0:c522,c768 tcontext=u:object_r:sysfs_block:s0 tclass=dir permissive=0

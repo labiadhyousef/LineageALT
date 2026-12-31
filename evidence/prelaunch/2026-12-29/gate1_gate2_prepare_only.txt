@@ -1,0 +1,12 @@
+=== prepare-only command output ===
+[13:13:18] [switch] SELinux policy preflight passed (strict parse)
+[13:13:18] [switch] Running prepare.sh...
+[13:13:28] [switch] prepare-only teardown: unmounting/detaching staging (host services untouched)
+[13:13:28] [switch] PREPARE_ONLY TEARDOWN: clean (no staging mounts/loops)
+[13:13:29] [switch] FATAL: prepare.sh failed or verification failed (prepare-only; see /data/local/tmp/honorlineage/prepare_only.log)
+PREPARE_ONLY_RC=1
+POLL_OK=0
+=== after teardown ===
+NO_ROOTFS_MOUNT_AFTER_TEARDOWN
+selinux=Enforcing
+boot_id=e65192a3-ddf7-4141-8bea-f719f27d77de

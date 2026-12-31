@@ -1,0 +1,10 @@
+=== hl_up retry8 push (inner.sh only) ===
+host_utc=2026-12-29T18:07:32Z
+--- local hash ---
+913d94c903e82203f897392d33dc84377a7892bfbc3c23cce576bba6d8e73d4d  runtime/inner.sh
+--- push ---
+runtime/inner.sh: 1 file pushed, 0 skipped. 125.2 MB/s (29384 bytes in 0.000s)
+--- device verify ---
+-rwxr-xr-x 1 root root 29384 2026-12-29 19:03 /data/local/tmp/honorlineage/runtime/inner.sh
+913d94c903e82203f897392d33dc84377a7892bfbc3c23cce576bba6d8e73d4d  /data/local/tmp/honorlineage/runtime/inner.sh
+36:HL_WATCHDOG_EXCEPTION_APPROVED=0

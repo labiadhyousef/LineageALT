@@ -1,0 +1,59 @@
+Rule-4 deletion audit for the four launch scripts (2026-12-29)
+Source of truth: LineageALT/runtime/{switch.sh,prepare.sh,inner.sh,hl_wd_recover.sh}
+Device copies pushed and SHA-256 matched before and after reboot.
+
+Path roots:
+  STAGE=/data/local/tmp/honorlineage
+  ROOTFS=$STAGE/rootfs   OUT=$STAGE/out   RT=$STAGE/runtime
+  BACKUP=$STAGE/host_backup   LOCK_DIR=$STAGE/.hl.lock
+  GDATA=$STAGE/data
+  APEX_UNPACK=$STAGE/apex_unpacked   APEX_BUILD_MNT=$STAGE/apex_build_mnt
+  OV_SRC=$STAGE/sext_overlay_src     SEXT_MNT=$STAGE/sext_mnt
+  GMOD_BUILD=$STAGE/guest_mods_build GMOD_MNT=$STAGE/guest_mods_mnt
+
+RESULT: every rm target is project-owned cleanup under /data/local/tmp/honorlineage,
+except ONE project-owned temp file path directly in /data/local/tmp (see item B).
+
+A. Under /data/local/tmp/honorlineage (project-owned) - explicit Rule-4 decision needed
+switch.sh:
+  49,195,199,208,265  rm -rf $LOCK_DIR (lock dir)
+  74,110,122,127,147,155,163,168,208  rm -f $BACKUP/{watchdog_active,watchdog.pid,session_active,watchdog_failure}
+  218  rm -f $BACKUP/{session_active,susfs_loaded_by_hl,planned_exit}
+  466,473,479  rm -f $STAGE/data/guest_{audio,camera,media}.flag
+  790  rm -f $BACKUP/planned_exit $STAGE/guest_logcat.log* $STAGE/adb_watchdog.log $STAGE/crash_dmesg.log $STAGE/crash_logcat_tail.log
+prepare.sh:
+  312  rm -f $dst (bake_sys_file; all callers target $ROOTFS/...)
+  572,577,591,595,600,605  rm APEX unpack images under $APEX_UNPACK
+  618,621,623  rm -f $STAGE/data/apex/active/* + $STAGE/nfcservices.apex
+  672,701,739  rm -rf $APEX_BUILD_MNT, $STAGE/apex.raw.tmp, marker files
+  896  rm -rf $OV_SRC, $STAGE/sext_overlay_tmpfs
+  1169,1257  rm -rf $SEXT_MNT, $STAGE/system_ext.raw.tmp
+  1341,1342,1375,1383,1408,1423,1425,1438  rm inside $GDATA/adb and $GDATA/user_de/0 (guest staging copies only)
+  1469,1514  rm -rf $GMOD_BUILD, $STAGE/guest_mods.raw.tmp
+  1552,1571  rm -rf $GDATA/system/package_cache; rm -f $GDATA/zygote_exec, $GDATA/busybox
+  1930,1933  rm -f $STAGE/data/misc/bluedroid/bt_config.conf.tmp
+inner.sh (runs in guest mount namespace; /data is $STAGE/data):
+  277,295,313  rm -f /data/guest_{audio,camera,media}.flag  (=> $STAGE/data/...)
+  349  rm -f /dev/socket/zygote /dev/socket/usap_pool_primary (guest private tmpfs /dev/socket only; mounted at inner.sh line 75; not host)
+  352,353  rm -f/-rf /data/local/tmp/.ensure_app_storage.{prev,lock} (=> $STAGE/data/local/tmp/...)
+  439  rm -f /data/system_de/0/.nz/{cp64.sock,daemon64.lock} (=> $STAGE/data/system_de/0/.nz)
+  519  rm -f /data/local/tmp/.hl_tile_ksu_<uid>.json (=> $STAGE/data/local/tmp)
+hl_wd_recover.sh:
+  no rm commands.
+
+B. Outside /data/local/tmp/honorlineage but still project-owned - NEEDS EXPLICIT RULE-4 DECISION
+switch.sh:
+  699,713  tmp=/data/local/tmp/.hl_restore_ksu_${uid}.json (created just before use)
+  706,718  rm -f "$tmp"
+  Purpose: temporary JSON profile passed to ksud for guest KSU root-profile restore.
+  Path: /data/local/tmp/.hl_restore_ksu_<uid>.json (not inside /data/local/tmp/honorlineage).
+prepare.sh:
+  1633  rm -f $TMP_CUR $LIST_FILE inside heredoc ENSUREAPP writing $GDATA/local/tmp/ensure_app_storage.sh
+  In the guest this is /data/local/tmp/.ensure_app_storage.{cur.$$,diff.$$}, which maps on
+  host to $STAGE/data/local/tmp (inside /data/local/tmp/honorlineage).
+
+C. Paths NOT deleted by these scripts
+  No rm targets outside /data/local/tmp.
+  No host /data/data, /data/system, /data/adb/modules, /sdcard, /system, /vendor, or partition paths.
+  No host crashlogs, crashlogs_prev, or evidence files.
+  No device files deleted; leftovers (e.g. old staging .prop_bridge) untouched per Rule 4.

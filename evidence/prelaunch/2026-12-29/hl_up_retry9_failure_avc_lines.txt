@@ -1,0 +1,48 @@
+=== hl_up retry9 failure lines and AVCs ===
+
+guest_boot.log (full 24 lines are in hl_up_retry9_guest_boot.log.txt):
+[inner] Mounting private BinderFS before domain transition...
+[inner] Pivoting root to /data/local/tmp/honorlineage/rootfs...
+can't create /dev/cpuctl/...: Permission denied (5 lines)
+mkdir: '/data_mirror/...': Permission denied (4 lines)
+mkdir: '/data/misc/profiles': Permission denied (2 lines)
+mkdir: '/data/media/0': Permission denied (6 lines)
+mkdir: '/storage/emulated': Permission denied
+mkdir: '/mnt/user/0': Permission denied (2 lines)
+[inner] Starting guest heartbeat for the watchdog lease (fail-safe)...
+[inner] FATAL: hl_guest_heartbeat missing; refusing guest boot
+
+What passed in retry9:
+- All retry7/retry8 blockers: pre-transition BinderFS mount, pivot, /hl_binderfs checks,
+  symlink-aware binder binds, and /dev/socket tmpfs mount (new socket_device mounton rule worked).
+
+switch.log new lines (baseline line 24686):
+[19:21:51] [switch] Applied SELinux policy rules from /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+[19:21:51] [switch] Verified hl_guest_enter transition (hl_launcher enforcing)
+[19:21:51] [switch] Guest container launched. Logs: /data/local/tmp/honorlineage/guest_boot.log
+[19:21:53] [failsafe] inner.sh exited (rc=1)
+[19:21:53] [failsafe] New crash captures: /data/local/tmp/honorlineage/crash_dmesg_20261229-192153.log /data/local/tmp/honorlineage/crash_logcat_tail_20261229-192153.log
+[19:21:56] [failsafe] Auto-returning to MagicOS 10 in-place...
+
+crash_logcat_tail_20261229-192153.log hl_launcher AVC lines (pre-existing):
+file ioctl 0x5401 on guest_boot.log (shell_data_file)
+readlink /proc/1 search on init dir
+pipe fifo ioctls on hl_launcher fifo_file
+
+No new /dev/socket, mount, binderfs, or binder AVC appears in retry9.
+No AVC line appears for the heartbeat check itself (test -x uses access()).
+
+Likely cause of heartbeat failure:
+- Host staged file exists:
+  /data/local/tmp/honorlineage/data/local/hlbin/hl_guest_heartbeat
+  (-rwx------ root root u:object_r:hl_heartbeat_exec:s0)
+  and hlbin is drwx------ root root system_data_file.
+- runtime/selinux_rules.txt grants hl_heartbeat access to hl_heartbeat_exec
+  (line 260) but grants hl_launcher NO access to hl_heartbeat_exec.
+  hl_launcher has getattr/open/read/execute for hl_guest_enter_exec (line 109)
+  and toolbox_exec (line 1524), but not hl_heartbeat_exec.
+- So `[ -x /data/local/hlbin/hl_guest_heartbeat ]` in inner.sh (hl_launcher) fails
+  and prints "hl_guest_heartbeat missing". Fixing it needs a policy change
+  (e.g. narrow allow hl_launcher hl_heartbeat_exec file { getattr }), which was
+  outside this GO. The mkdir permission warnings happened before this and did not
+  stop the script; they are secondary and need review too.

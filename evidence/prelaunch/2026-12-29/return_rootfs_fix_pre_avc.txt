@@ -1,0 +1,29 @@
+=== pre-apply AVC baseline ===
+date_utc=2026-12-29T13:10:00Z
+--- dmesg avc lines ---
+[ 2342.658874] SELinux: avc:  denied  { find } for pid=21058 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 2483.393510] SELinux: avc:  denied  { find } for pid=21058 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 2486.662738] SELinux: avc:  denied  { find } for pid=21058 uid=1000 name=vendor.honor.hardware.hwdisplay.IDisplay/default scontext=u:r:ITouchservice:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+--- logcat avc lines ---
+12-29 14:07:41.111 28646 28646 W com.google.android.apps.messaging: type=1400 audit(0.0:11083): avc:  denied  { read } for  comm=5369676E616C2043617463686572 name="com.google.android.apps.messaging" dev="dm-26" ino=3236 scontext=u:r:priv_app:s0:c512,c768 tcontext=u:object_r:user_profile_data_file:s0 tclass=dir permissive=0
+12-29 14:07:43.387 27435 27435 W binder:27435_7: type=1400 audit(0.0:11084): avc:  denied  { read } for  name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=573 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0
+12-29 14:07:43.387 27435 27435 W binder:27435_7: type=1400 audit(0.0:11085): avc:  denied  { read } for  name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=206 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0
+12-29 14:07:53.935 24193 24193 W com.android.systemui: type=1400 audit(0.0:11086): avc:  denied  { read } for  comm=5369676E616C2043617463686572 name="com.android.systemui" dev="dm-26" ino=3053 scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:user_profile_data_file:s0 tclass=dir permissive=0
+12-29 14:08:15.203 27435 27435 W binder:27435_7: type=1400 audit(0.0:11087): avc:  denied  { read } for  name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=573 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0
+12-29 14:08:15.203 27435 27435 W binder:27435_7: type=1400 audit(0.0:11088): avc:  denied  { read } for  name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=206 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0
+12-29 14:08:15.627 27435 27435 W binder:27435_7: type=1400 audit(0.0:11089): avc:  denied  { read } for  name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=573 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0
+12-29 14:08:15.627 27435 27435 W binder:27435_7: type=1400 audit(0.0:11090): avc:  denied  { read } for  name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=206 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0
+12-29 14:08:40.999  1126  1126 W binder:1126_3: type=1400 audit(0.0:11091): avc:  denied  { read } for  name="wakeup48" dev="sysfs" ino=121855 scontext=u:r:system_suspend:s0 tcontext=u:object_r:sysfs:s0 tclass=dir permissive=0
+12-29 14:08:41.007  1126  1126 W binder:1126_3: type=1400 audit(0.0:11092): avc:  denied  { read } for  name="wakeup28" dev="sysfs" ino=114832 scontext=u:r:system_suspend:s0 tcontext=u:object_r:sysfs:s0 tclass=dir permissive=0
+12-29 14:08:41.011  1126  1126 W binder:1126_3: type=1400 audit(0.0:11093): avc:  denied  { read } for  name="wakeup18" dev="sysfs" ino=92407 scontext=u:r:system_suspend:s0 tcontext=u:object_r:sysfs:s0 tclass=dir permissive=0
+12-29 14:08:41.015  1126  1126 W binder:1126_3: type=1400 audit(0.0:11094): avc:  denied  { read } for  name="wakeup36" dev="sysfs" ino=114456 scontext=u:r:system_suspend:s0 tcontext=u:object_r:sysfs:s0 tclass=dir permissive=0
+12-29 14:08:41.015  1126  1126 W binder:1126_3: type=1400 audit(0.0:11095): avc:  denied  { read } for  name="wakeup26" dev="sysfs" ino=99108 scontext=u:r:system_suspend:s0 tcontext=u:object_r:sysfs:s0 tclass=dir permissive=0
+12-29 14:08:41.015  1126  1126 W binder:1126_3: type=1400 audit(0.0:11096): avc:  denied  { read } for  name="wakeup54" dev="sysfs" ino=122091 scontext=u:r:system_suspend:s0 tcontext=u:object_r:sysfs:s0 tclass=dir permissive=0
+12-29 14:08:41.027  1126  1126 W binder:1126_3: type=1400 audit(0.0:11097): avc:  denied  { read } for  name="wakeup52" dev="sysfs" ino=122041 scontext=u:r:system_suspend:s0 tcontext=u:object_r:sysfs:s0 tclass=dir permissive=0
+12-29 14:08:53.235 24168 24168 W LogCollectServi: type=1400 audit(0.0:11129): avc:  denied  { read } for  name="ddr_info" dev="proc" ino=4026532287 scontext=u:r:system_app:s0 tcontext=u:object_r:proc:s0 tclass=file permissive=0
+12-29 14:08:53.239 24168 24168 W LogCollectServi: type=1400 audit(0.0:11130): avc:  denied  { read } for  name="app_info" dev="proc" ino=4026532286 scontext=u:r:system_app:s0 tcontext=u:object_r:proc:s0 tclass=file permissive=0
+12-29 14:08:53.239 24168 24168 W LogCollectServi: type=1400 audit(0.0:11131): avc:  denied  { read } for  name="app_info" dev="proc" ino=4026532286 scontext=u:r:system_app:s0 tcontext=u:object_r:proc:s0 tclass=file permissive=0
+12-29 14:09:23.087  1546  1546 W com.facebook.katana: type=1400 audit(0.0:11132): avc:  denied  { read } for  comm=5369676E616C2043617463686572 name="com.facebook.katana" dev="dm-26" ino=3878 scontext=u:r:untrusted_app:s0:c196,c256,c512,c768 tcontext=u:object_r:user_profile_data_file:s0 tclass=dir permissive=0
+--- counts ---
+dmesg_avc=3
+logcat_avc=19

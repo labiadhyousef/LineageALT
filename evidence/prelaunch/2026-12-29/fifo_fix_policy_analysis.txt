@@ -1,0 +1,7 @@
+self_fifo_rules: [('hl_launcher', 'hl_launcher', ['getattr', 'read', 'write']), ('hl_sh', 'hl_launcher', ['write']), ('hl_sh', 'hl_sh', ['getattr', 'read', 'write'])]
+cap_hl: [['chown', 'dac_override', 'fowner', 'setpcap', 'sys_admin', 'sys_nice']]
+cap_zygote: [['chown', 'dac_override', 'dac_read_search', 'fowner', 'setgid', 'setuid']]
+setcur_eq_dyn: True
+binder_nonhl: []
+sm_other: []
+hl_to_host: []

@@ -1,0 +1,53 @@
+=== bounded live hl up retry3 summary ===
+Result: NO-GO
+
+Run:
+- start_utc=2026-12-29T12:55:39Z
+- command=adb -s [REDACTED_DEVICE_SERIAL] shell 'HL_WATCHDOG_EXCEPTION_APPROVED=1 /system/bin/sh /data/local/tmp/honorlineage/runtime/hl up'
+- HL_UP_CMD_RC=0 (background switch launched)
+- end_utc=2026-12-29T12:55:39Z
+- No retry attempted; config default remains HL_WATCHDOG_EXCEPTION_APPROVED=0 (line 36).
+
+Progress before failure:
+- SELinux policy preflight passed at 12:55:40Z.
+- prepare.sh completed at 12:56:09Z.
+- Watchdog lease active (hl_wd pid 20299); no watchdog recovery ran.
+- Host framework stopped 12:56:14Z; guest launched 12:56:20Z.
+- Policy applied and hl_guest_enter transition verified 12:56:20Z.
+- The new postinstall_mnt_dir rule worked: inner.sh passed the postinstall presence check and reached pivot. The previous failure is gone.
+
+Exact first failure output (guest_boot.log):
+mount: /: Permission denied
+[inner] FATAL: mount --make-rprivate / failed; refusing pivot
+
+Failure AVC (crash_logcat_tail.log and live filtered capture):
+12-29 13:56:20.671 20572 20572 W busybox : type=1400 audit(0.0:7285): avc:  denied  { mounton } for  path="/" dev="dm-14" ino=62 scontext=u:r:hl_launcher:s0 tcontext=u:object_r:rootfs:s0 tclass=dir permissive=0
+
+Other hl_launcher AVCs in the same retry window (pre-existing pattern):
+12-29 13:56:20.515 20531 20531 W sh      : type=1400 audit(0.0:7281): avc:  denied  { ioctl } for  path="/data/local/tmp/honorlineage/guest_boot.log" dev="dm-26" ino=1481352 ioctlcmd=0x5401 scontext=u:r:hl_launcher:s0 tcontext=u:object_r:shell_data_file:s0 tclass=file permissive=0
+12-29 13:56:20.563 20555 20555 W readlink: type=1400 audit(0.0:7282): avc:  denied  { search } for  name="1" dev="proc" ino=9908 scontext=u:r:hl_launcher:s0 tcontext=u:r:init:s0 tclass=dir permissive=0
+12-29 13:56:20.667 20568 20568 W ls      : type=1400 audit(0.0:7283): avc:  denied  { ioctl } for  path="pipe:[291891]" dev="pipefs" ino=291891 ioctlcmd=0x5401 scontext=u:r:hl_launcher:s0 tcontext=u:r:hl_launcher:s0 tclass=fifo_file permissive=0
+12-29 13:56:20.667 20568 20568 W ls      : type=1400 audit(0.0:7284): avc:  denied  { ioctl } for  path="pipe:[291891]" dev="pipefs" ino=291891 ioctlcmd=0x5401 scontext=u:r:hl_launcher:s0 tcontext=u:r:hl_launcher:s0 tclass=fifo_file permissive=0
+
+Monitoring / pause events:
+- Poll 1 at 12:56:20Z returned ADB_SHELL_RC=255 (transient ADB disconnect during transition); ADB reconnected afterward.
+- Failsafe logged at 13:56:20 local: inner.sh exited rc=1.
+- Auto-return started 13:56:23 local; MagicOS system_server restored in-place pid=21301 at 13:56:38 local.
+- No watchdog recovery log exists; watchdog_status state=STOPPED reason=signal.
+- No retry or follow-up fix was performed.
+
+Post-run state (12:57:50Z / local 13:57:50):
+- boot_id unchanged: 0f2dcc01-c757-4cde-88c3-3ea89c748dd6.
+- SELinux: Enforcing.
+- adbd running; root shell available.
+- Host framework partially restored: zygote64 pid 21285, system_server pid 21301, surfaceflinger pid 20989, netd pid 1438 running.
+- Host not fully recovered: init.svc.zygote_secondary=stopped, sys.boot_completed=0, mCurrentFocus=null, mDreamingLockscreen=true.
+- No hl_* mounts or honorlineage loops; no watchdog_active/session_active; no .hl.lock.
+- Default flag confirmed: config.env line 36 HL_WATCHDOG_EXCEPTION_APPROVED=0.
+- Crashlog hashes changed during failure:
+  pre crash_dmesg.log 7c99f5a6d1bc44760c9658fc5e33765dc9867bec66ec25f5232219bf11bc4dba
+  post crash_dmesg.log 50b5411a8d1276ce5f6af414defd7fe5f64af9ebde7d4b9df26649ebd2afdaef
+  pre crash_logcat_tail.log 9928a13d1dbc148948204bd665ce30e5a0e1fbe43c64c02a82b64f3cbe2e352d
+  post crash_logcat_tail.log eba2283379cd4a78462641f49be8fc1aa80d5ed63ec270bd8bbec4775c9f5980
+- dmesg audit_lost moved from baseline 5270 (at 1211.015728) to new lines 5303/5328/5340 during host restart; dmesg AVC count moved from 0 to 4 (host bootanim ITouchservice AVCs after return, not hl_guest).
+- Logcat AVC audit at 12:57:18Z had 32 denied entries, all host recovery processes; no lines matched hl_launcher/honorlineage/postinstall in the post logcat buffer because the list rotated. The failure-window hl_launcher AVCs are preserved in crash_logcat_tail.log and live_logcat_failure_lines.txt.

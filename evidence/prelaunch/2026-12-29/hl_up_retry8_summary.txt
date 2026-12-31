@@ -1,0 +1,26 @@
+=== hl_up retry8 summary ===
+Result: NO-GO for guest boot. Retry8 got past the retry7 blocker, then failed on /dev/socket tmpfs mount.
+
+What passed in retry8:
+- Pre-transition private BinderFS mount, node/control checks, label check.
+- Domain transition to hl_launcher enforcing.
+- Pivot root to /data/local/tmp/honorlineage/rootfs.
+- Post-pivot /hl_binderfs mount/label/control checks.
+- Symlink-aware bind-mount visibility checks for /dev/binder, /dev/hwbinder and /dev/vndbinder (the retry7 blocker is fixed).
+
+What failed:
+- guest_boot.log: "[inner] FATAL: private /dev/socket tmpfs mount failed; refusing guest boot".
+- Exact AVC: denied { mounton } for path="/dev/socket" dev="tmpfs" ino=3 scontext=u:r:hl_launcher:s0 tcontext=u:object_r:socket_device:s0 tclass=dir permissive=0.
+- Cause: hl_launcher has no mounton permission on socket_device dir. Policy file was not changed in retry8.
+
+Auto-return:
+- failsafe captured new crash logs crash_dmesg_20261229-190853.log and crash_logcat_tail_20261229-190853.log.
+- Auto-return in-place; Gate A passed; MagicOS system_server restored pid 26279 at 19:09:39 local.
+- No reboot, no adb drop, no clean_reboot. boot_id unchanged.
+
+Post state:
+- SELinux Enforcing; flash_locked=1; vbstate green; boot_completed=1; flag line 36 = 0.
+- No hl mounts/loops, no .hl.lock/session_active/watchdog_active.
+- Existing crash logs were preserved; crash_count went from 10 to 12 (two new timestamped capture files).
+
+Next: fixing /dev/socket mounton needs a policy change (runtime/selinux_rules.txt), which was outside this GO. STOP for review.

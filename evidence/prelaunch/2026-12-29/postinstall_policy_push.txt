@@ -1,0 +1,11 @@
+=== postinstall policy push ===
+date_utc=2026-12-29T12:46:36Z
+local_sha256_before=824433a246911ab313c43da13fcfa0f3e3825bf544cce57158ea682fc40da72a
+device_sha256_before=14c33fce914316be770d5040f0aec49175b27973f4c51b127493c19aefc27834
+--- transfer ---
+push_rc=0
+--- device after ---
+824433a246911ab313c43da13fcfa0f3e3825bf544cce57158ea682fc40da72a  /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+-rw-r--r-- 1 root root u:object_r:shell_data_file:s0  174656 2026-12-29 13:46 /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+1531:allow hl_launcher postinstall_mnt_dir dir { getattr mounton open read search }
+date_utc_after=2026-12-29T12:46:36Z

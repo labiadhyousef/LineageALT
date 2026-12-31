@@ -1,0 +1,64 @@
+[hl_wd 11574414] start lease=/data/local/tmp/honorlineage/host_backup/watchdog_active heartbeat=/data/local/tmp/honorlineage/data/local/tmp/honorlineage/guest_heartbeat feed_cmd=/data/local/tmp/honorlineage/out/hl_rt_kick dry_run=0
+[hl_wd 11574436] feed ok
+[hl_wd 11574436] alive hb_age_ms=-1 lease=yes last_feed=11574415
+[hl_wd 11579441] feed ok
+[hl_wd 11579441] alive hb_age_ms=-1 lease=yes last_feed=11579420
+[hl_wd 11584484] feed ok
+[hl_wd 11584484] alive hb_age_ms=-1 lease=yes last_feed=11584463
+[hl_wd 11585987] stop signal; exiting cleanly (no recovery)
+[hl_wd 3149200] start lease=/data/local/tmp/honorlineage/host_backup/watchdog_active heartbeat=/data/local/tmp/honorlineage/data/local/tmp/honorlineage/guest_heartbeat feed_cmd=/data/local/tmp/honorlineage/out/hl_rt_kick dry_run=0
+[hl_wd 3149243] feed ok
+[hl_wd 3149243] alive hb_age_ms=-1 lease=yes last_feed=3149202
+[hl_wd 3154224] feed ok
+[hl_wd 3154224] alive hb_age_ms=-1 lease=yes last_feed=3154203
+[hl_wd 3159298] feed ok
+[hl_wd 3159298] alive hb_age_ms=-1 lease=yes last_feed=3159256
+[hl_wd 3160029] stop signal; exiting cleanly (no recovery)
+[hl_wd 4055933] start lease=/data/local/tmp/honorlineage/host_backup/watchdog_active heartbeat=/data/local/tmp/honorlineage/data/local/tmp/honorlineage/guest_heartbeat feed_cmd=/data/local/tmp/honorlineage/out/hl_rt_kick dry_run=0
+[hl_wd 4055955] feed ok
+[hl_wd 4055956] alive hb_age_ms=-1 lease=yes last_feed=4055935
+[hl_wd 4061032] feed ok
+[hl_wd 4061032] alive hb_age_ms=-1 lease=yes last_feed=4061012
+[hl_wd 4066081] feed ok
+[hl_wd 4066082] alive hb_age_ms=-1 lease=yes last_feed=4066060
+[hl_wd 4067176] stop signal; exiting cleanly (no recovery)
+[hl_wd 1790862] start lease=/data/local/tmp/honorlineage/host_backup/watchdog_active heartbeat=/data/local/tmp/honorlineage/data/local/tmp/honorlineage/guest_heartbeat feed_cmd=/data/local/tmp/honorlineage/out/hl_rt_kick dry_run=0
+[hl_wd 1790885] feed ok
+[hl_wd 1790885] alive hb_age_ms=-1 lease=yes last_feed=1790864
+[hl_wd 1795962] feed ok
+[hl_wd 1795963] alive hb_age_ms=-1 lease=yes last_feed=1795942
+[hl_wd 1801039] feed ok
+[hl_wd 1801040] alive hb_age_ms=-1 lease=yes last_feed=1800997
+[hl_wd 1801780] stop signal; exiting cleanly (no recovery)
+[hl_wd 3471655] start lease=/data/local/tmp/honorlineage/host_backup/watchdog_active heartbeat=/data/local/tmp/honorlineage/data/local/tmp/honorlineage/guest_heartbeat feed_cmd=/data/local/tmp/honorlineage/out/hl_rt_kick dry_run=0
+[hl_wd 3471678] feed ok
+[hl_wd 3471678] alive hb_age_ms=-1 lease=yes last_feed=3471657
+[hl_wd 3476709] feed ok
+[hl_wd 3476709] alive hb_age_ms=-1 lease=yes last_feed=3476668
+[hl_wd 3481779] feed ok
+[hl_wd 3481780] alive hb_age_ms=-1 lease=yes last_feed=3481737
+[hl_wd 3482902] stop signal; exiting cleanly (no recovery)
+[hl_wd 5564439] start lease=/data/local/tmp/honorlineage/host_backup/watchdog_active heartbeat=/data/local/tmp/honorlineage/data/local/tmp/honorlineage/guest_heartbeat feed_cmd=/data/local/tmp/honorlineage/out/hl_rt_kick dry_run=0
+[hl_wd 5564463] feed ok
+[hl_wd 5564463] alive hb_age_ms=-1 lease=yes last_feed=5564442
+[hl_wd 5569470] feed ok
+[hl_wd 5569470] alive hb_age_ms=-1 lease=yes last_feed=5569449
+[hl_wd 5574541] feed ok
+[hl_wd 5574542] alive hb_age_ms=-1 lease=yes last_feed=5574499
+[hl_wd 5576018] stop signal; exiting cleanly (no recovery)
+[hl_wd 11094346] start lease=/data/local/tmp/honorlineage/host_backup/watchdog_active heartbeat=/data/local/tmp/honorlineage/data/local/tmp/honorlineage/guest_heartbeat feed_cmd=/data/local/tmp/honorlineage/out/hl_rt_kick dry_run=0
+[hl_wd 11094388] feed ok
+[hl_wd 11094388] alive hb_age_ms=-1 lease=yes last_feed=11094347
+[hl_wd 11099369] feed ok
+[hl_wd 11099369] alive hb_age_ms=-1 lease=yes last_feed=11099348
+[hl_wd 11104433] feed ok
+[hl_wd 11104433] alive hb_age_ms=-1 lease=yes last_feed=11104392
+[hl_wd 11105750] stop signal; exiting cleanly (no recovery)
+[hl_wd 17801859] start lease=/data/local/tmp/honorlineage/host_backup/watchdog_active heartbeat=/data/local/tmp/honorlineage/data/local/tmp/honorlineage/guest_heartbeat feed_cmd=/data/local/tmp/honorlineage/out/hl_rt_kick dry_run=0
+[hl_wd 17801882] feed ok
+[hl_wd 17801882] alive hb_age_ms=-1 lease=yes last_feed=17801861
+[hl_wd 17806913] feed ok
+[hl_wd 17806914] alive hb_age_ms=-1 lease=yes last_feed=17806872
+[hl_wd 17811977] feed ok
+[hl_wd 17811977] alive hb_age_ms=-1 lease=yes last_feed=17811935
+[hl_wd 17813780] stop signal; exiting cleanly (no recovery)

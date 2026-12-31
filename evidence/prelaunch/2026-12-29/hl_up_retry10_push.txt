@@ -1,0 +1,14 @@
+=== hl_up retry10 push (selinux_rules.txt only) ===
+host_utc=2026-12-29T18:43:04Z
+--- local hash ---
+62e5853959e40ae541bf988717f2dd2dfecf7ad2a8e4e9f476af1f0f3e06501b  runtime/selinux_rules.txt
+--- push ---
+runtime/selinux_rules.txt: 1 file pushed, 0 skipped. 188.4 MB/s (175051 bytes in 0.001s)
+--- device verify ---
+-rw-r--r-- 1 root root 175051 2026-12-29 19:36 /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+62e5853959e40ae541bf988717f2dd2dfecf7ad2a8e4e9f476af1f0f3e06501b  /data/local/tmp/honorlineage/runtime/selinux_rules.txt
+913d94c903e82203f897392d33dc84377a7892bfbc3c23cce576bba6d8e73d4d  /data/local/tmp/honorlineage/runtime/inner.sh
+a962b9b87f5ea17f486d3b6fda90c970626f61b184f813a438cdddfc5ca60afb  /data/local/tmp/honorlineage/runtime/prepare.sh
+28889537af2c0f2d72018f455cf967c0d2d912cea6bc28a7452c1d218ae027ab  /data/local/tmp/honorlineage/runtime/switch.sh
+110:allow hl_launcher hl_heartbeat_exec file { getattr execute }
+36:HL_WATCHDOG_EXCEPTION_APPROVED=0

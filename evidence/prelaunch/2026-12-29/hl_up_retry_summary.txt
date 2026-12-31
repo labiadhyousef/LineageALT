@@ -1,0 +1,36 @@
+Bounded hl up retry result: NO-GO
+
+One invocation only (no retry):
+  HL_WATCHDOG_EXCEPTION_APPROVED=1 /system/bin/sh /data/local/tmp/honorlineage/runtime/hl up
+  Output: hl: switching to LineageOS 22.2 in background (~25-35s). Log: /data/local/tmp/honorlineage/hl_switch.log
+  HL_UP_CMD_RC=0
+
+Pre-retry state:
+- boot_id 42c99267-22dd-4069-8739-63f5d9a2b498; Enforcing; host services running.
+- stale .hl.lock had old boot_id e0dd... and pid 15806.
+- prepare.sh 444d2a3f..., inner.sh a6bf5f3e..., selinux_rules.txt ca8c0db7... matched device.
+
+What happened:
+- Stale lock handling worked: lock changed to boot_id 42c99267... and pid 25571 (new switch lock).
+- Watchdog lease active (hl_wd 25132); host framework stopped; guest inner launched.
+- First failure lines in guest_boot.log:
+  [inner] Pivoting root to /data/local/tmp/honorlineage/rootfs...
+  mount: /: Permission denied
+  pivot_root: No such file or directory
+  mount: mounting . on . failed: Permission denied
+  pivot_root: No such file or directory
+  [inner] FATAL: pivot_root failed
+- switch.log: [12:16:23] [failsafe] inner.sh exited (rc=1); auto-return ran and restored MagicOS system_server (pid=26171) at 12:16:39.
+- Test-window AVC observed: hl_guest_enter denied { append } on /data/local/tmp/honorlineage/switch.log (shell_data_file).
+- Poll 9 at 2026-12-29T11:16:47Z: adb shell rc=1 (no devices) -> PAUSED immediately, no retry.
+- Phone rebooted/crashed; user restarted and restored root. New boot_id e65192a3-ddf7-4141-8bea-f719f27d77de.
+
+Post-reboot state (root restored):
+- Enforcing; stock services running (zygote64=1440, zygote=1441, system_server=2379, netd=1439, surfaceflinger=1714).
+- No hl_* processes, no guest hl_ mounts, /dev/binderfs present.
+- .hl.lock remains with old boot_id 42c99267... and pid 25571 (stale; auto-cleared on next run); no watchdog_active/session_active/failure; watchdog_status STOPPED reason=signal; no watchdog recovery.
+- config.env HL_WATCHDOG_EXCEPTION_APPROVED=0; local defaults also 0.
+- Runtime hashes unchanged: prepare.sh 444d2a3f..., inner.sh a6bf5f3e..., selinux_rules.txt ca8c0db7...
+- Crashlogs hashes match prior reference (diff rc 0, unchanged); prior evidence checksums verified OK.
+
+Failure class: configured guest container stopped before mount/pivot_root. Requires a new approved narrow fix; no retry was made.

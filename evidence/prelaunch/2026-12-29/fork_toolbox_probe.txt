@@ -1,0 +1,11 @@
+-rwxr-xr-x 1 root root u:object_r:hl_guest_enter_exec:s0  895360 2026-12-29 10:05 /dev/hl_selinux_check/hl_guest_enter
+VERIFY_RC=0
+launcher_domain=
+CapEff:	0000000080a431cf
+launcher_probe_rc=0
+INNER_PROBE_RC=0
+cat: xwrite: Permission denied
+sh_domain=
+CapEff:	0000000000000000
+sh_probe_rc=0
+SH_PROBE_RC=0

@@ -1,0 +1,32 @@
+Post-reboot read-only finding (2026-12-29)
+
+New stock boot after user manual restart:
+- adb alive, root uid=0 u:r:ksu:s0
+- boot_id=42c99267-22dd-4069-8739-63f5d9a2b498
+- uptime=239.96s at snapshot
+- getenforce=Enforcing
+- Stock services: zygote64=1431, zygote=1432, system_server=2384, netd=1430, surfaceflinger=1723
+- No hl_* processes, no guest hl_ mounts, no honorlineage loop devices; /dev/binderfs present.
+- .hl.lock and watchdog_status remain; no watchdog_failure, no watchdog_active, no session_active.
+- config.env still has HL_WATCHDOG_EXCEPTION_APPROVED=0; device rules sha256 ca8c0db7... unchanged.
+- crashlogs hashes match prior reference (diff rc 0, unchanged).
+
+Test window failure evidence from persisted logs:
+- guest_boot.log:
+  [inner] Pivoting root to /data/local/tmp/honorlineage/rootfs...
+  /data/local/tmp/honorlineage/data/inner.sh[42]: busybox: inaccessible or not found
+  /data/local/tmp/honorlineage/data/inner.sh[46]: busybox: inaccessible or not found
+  /data/local/tmp/honorlineage/data/inner.sh[46]: busybox: inaccessible or not found
+  /data/local/tmp/honorlineage/data/inner.sh[46]: busybox: inaccessible or not found
+  [inner] FATAL: pivot_root failed
+- switch.log:
+  [11:23:09] [failsafe] inner.sh exited (rc=1)
+  [11:23:12] [failsafe] Auto-returning to MagicOS 10 in-place...
+  [11:23:18] [return] In-place Gate A passed. Restarting MagicOS 10 framework...
+  [11:23:25] [return] MagicOS 10 system_server restored in-place (pid=16279).
+- watchdog.log: feed ok repeatedly; [hl_wd 11585987] stop signal; exiting cleanly (no recovery)
+- watchdog_status: state=STOPPED reason=signal hb_age_ms=missing lease=yes
+- No watchdog_recover.log present (no watchdog recovery triggered).
+
+Result: NO-GO (contained guest-container failure; inner.sh failed before pivot_root; auto-return followed by manual reboot to stock).
+No hl up retry was done. No policy or default-file edits were made.

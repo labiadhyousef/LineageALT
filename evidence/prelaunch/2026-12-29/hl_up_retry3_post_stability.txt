@@ -1,0 +1,22 @@
+=== post-retry3 stability check ===
+date_utc=2026-12-29T12:57:50Z
+boot_id=0f2dcc01-c757-4cde-88c3-3ea89c748dd6
+selinux=Enforcing
+sys.boot_completed=0
+init.svc.zygote=running
+init.svc.zygote_secondary=stopped
+init.svc.surfaceflinger=running
+init.svc.adbd=running
+zygote=21285 
+system_server=21301
+surfaceflinger=20989
+netd=1438
+--- focus ---
+  mCurrentFocus=null
+    mShowingDream=false mDreamingLockscreen=true
+--- mounts/loops ---
+--- session/lease ---
+ls: /data/local/tmp/honorlineage/host_backup/watchdog_active: No such file or directory
+ls: /data/local/tmp/honorlineage/host_backup/session_active: No such file or directory
+--- default flag ---
+36:HL_WATCHDOG_EXCEPTION_APPROVED=0

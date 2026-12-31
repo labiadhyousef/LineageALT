@@ -1,0 +1,21 @@
+=== hl_up retry10 stage markers ===
+Launch command UTC: 2026-12-29T18:43:17Z (19:43:17 CET local).
+Timestamps below are device local (CET = UTC+1).
+
+19:43:23 local  SELinux policy preflight passed; prepare.sh started
+19:43:53 local  prepare.sh complete (loops 42/43/44)
+19:43:58 local  Stopping host framework
+19:44:02 local  Snapshotting quiescent host credential state
+19:44:04 local  Launching guest container
+19:44:05 local  policy applied; transition verified; guest launched
+19:44:05 local  inner: Mounting private BinderFS before domain transition...
+19:44:05 local  inner: Pivoting root
+19:44:05 local  inner: binder and /dev/socket checks passed; mkdir/cpuctl warnings
+19:44:05 local  inner: Starting guest heartbeat... (heartbeat -x check passed)
+19:44:06 local  inner: Starting guest servicemanager...
+19:44:06 local  inner: FATAL servicemanager exited during startup (helper exec Permission denied)
+19:44:07 local  failsafe captured crash_dmesg_20261229-194407.log / crash_logcat_tail_20261229-194407.log
+19:44:10 local  failsafe auto-return started
+19:44:11 local  return started
+19:44:19 local  return Gate A passed; restarting MagicOS framework
+19:44:53 local  MagicOS 10 system_server restored in-place (pid=24490)

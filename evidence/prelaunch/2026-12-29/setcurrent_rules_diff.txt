@@ -1,0 +1,32 @@
+--- /tmp/selinux_rules.before2.txt	2026-12-29 10:22:02.748038364 +0100
++++ LineageALT/runtime/selinux_rules.txt	2026-12-29 10:22:31.763965445 +0100
+@@ -133,6 +133,22 @@
+ allow hl_launcher hl_sh process { dyntransition }
+ allow hl_launcher hl_launcher process { dyntransition }
+ allow hl_launcher hl_heartbeat process { dyntransition }
++allow hl_launcher hl_zygote process { setcurrent }
++allow hl_launcher hl_servicemanager process { setcurrent }
++allow hl_launcher hl_hwservicemanager process { setcurrent }
++allow hl_launcher hl_vold process { setcurrent }
++allow hl_launcher hl_installd process { setcurrent }
++allow hl_launcher hl_surfaceflinger process { setcurrent }
++allow hl_launcher hl_bootanim process { setcurrent }
++allow hl_launcher hl_wificond process { setcurrent }
++allow hl_launcher hl_idmap2d process { setcurrent }
++allow hl_launcher hl_artd process { setcurrent }
++allow hl_launcher hl_audioserver process { setcurrent }
++allow hl_launcher hl_cameraserver process { setcurrent }
++allow hl_launcher hl_mediaserver process { setcurrent }
++allow hl_launcher hl_sh process { setcurrent }
++allow hl_launcher hl_launcher process { setcurrent }
++allow hl_launcher hl_heartbeat process { setcurrent }
+ 
+ allow hl_artd ksu fd { use }
+ allow hl_artd ksu fifo_file { write }
+@@ -2681,5 +2697,6 @@
+ 
+ 
+ 
++
+ 
+ 
