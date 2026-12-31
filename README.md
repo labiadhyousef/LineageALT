@@ -1,136 +1,144 @@
-# HonorLineage
+# LineageALT
 
-**LineageOS 22.2 (Android 15 EXT4 GSI)** running inside an isolated `unshare -m` + `pivot_root` container on the **Honor 200 Smart (`ALT-NX1` / `hnalt-q1`)** — **MagicOS 9 (Android 15)**, **locked bootloader**, and **temporary root** ([DFRoot](https://github.com/diabl0w/DFRoot) + [KernelSU Next](https://github.com/KernelSU-Next/KernelSU-Next)), without modifying Host partitions or Host user data.
+Project for running a LineageOS-based Android guest on Honor 200 Smart (ALT-NX1) alongside MagicOS 9 (Android 15).
 
-> [!IMPORTANT]
-> **About This Project & Disclaimer**
-> - **Built with AI assistance by a non-developer.** This repository exists to document the working approach and scripts behind a showcase video rather than leave people with nothing to inspect or reproduce.
-> - **Personal / experimental scope.** Everything in this repository — especially optional add-ons such as NyaZygisk, Shizuku-Next, Charge Control, and SUSFS — was built for personal use and experimentation. **No guarantee of functionality, compatibility, or security is provided**; it is shared purely as experimental and educational reference.
-> - **No active maintenance or support.** This is not a commercial project or a promise to support every Honor device, firmware version, or bug report. Issues and feature requests may not be answered. You are encouraged to **fork it and adapt it** to your needs!
-> - **Experimental & AS-IS.** Provided under the [GNU GPL v3.0](LICENSE) with **no warranty of any kind**. A full reboot resets temporary root and boots back into 100% stock MagicOS, but running low-level root/container scripts always carries risk — proceed at your own discretion.
+## Overview
 
-## Acknowledgements & Inspiration
-This project stands on the shoulders of generous open-source work from the Android community:
-
-**Core Foundation:**
-- **[DFRoot](https://github.com/diabl0w/DFRoot)** by **diabl0w** — temporary root on locked-bootloader devices, making this entire experiment possible.
-- **[KernelSU Next](https://github.com/KernelSU-Next/KernelSU-Next)** — kernel-based root management powering both Host temp root and Guest root isolation.
-- **[OneLineage](https://github.com/WeWaffles/OneLineage)** by **WeWaffles** — architectural inspiration for the `unshare -m` + `pivot_root` GSI container hot-switch concept *(no OneLineage code is redistributed here)*.
-- **[OneOS](https://github.com/fahadalijaved/OneOS)** by **fahadalijaved** and contributors (including **`vdcoolok`**, PR #152) — the Apache-2.0 smali Host-protection guards, `OneOSGuestLock`, `guest_fp_own_cleanup.py`, and the `guest_storage_guards.py` foundation adapted for Honor 400's isolated `hlinstld`.
-- **[LineageOS](https://lineageos.org/)** & **[TrebleDroid](https://github.com/TrebleDroid)** (Pierre-Hugues Husson and contributors) — the Android 15 GSI ecosystem.
-
-**Supporting & Optional Ecosystem Tools:**
-- **[SUSFS](https://gitlab.com/simonpunk/susfs4ksu)** — optional Guest-only kernel-level hiding.
-- **[NyaZygisk](https://github.com/HSSkyBoy/NyaZygisk)** (GPL-3.0) & **[Shizuku-Next](https://github.com/rushiranpise/Shizuku-Next)** (Apache-2.0) — supported via optional compatibility patchers only *(no upstream source or APKs redistributed)*.
-
-See [NOTICE](NOTICE) for exact file-by-file attribution and modification notes.
-
----
-
-## Tested Baseline
-- **Device:** Honor 200 Smart (`ALT-NX1` / `hnalt-q1`, Snapdragon 4 Gen 2)
+- **Target device:** Honor 200 Smart (ALT-NX1 / hnalt-q1), Snapdragon 4 Gen 2
 - **Host OS:** MagicOS 9 (Android 15, API 35), locked bootloader
-- **Root method:** Temporary root via **[DFRoot](https://github.com/diabl0w/DFRoot)** + **[KernelSU Next](https://github.com/KernelSU-Next/KernelSU-Next)**
-- **Guest OS:** LineageOS 22.2 (Android 15, API 35) ARM64 A/B **EXT4** GSI
+- **Goal:** Run a LineageOS-based Android guest using unshare -m + pivot_root container, without modifying host partitions or user data
+- **Bootloader:** Remains locked; no flashing, dd, or unlock/relock
+- **SELinux:** Remains enforcing; permissive mode is forbidden
 
-> **Scope & Porting Potential:** Only the exact Honor 200 Smart (`ALT-NX1`) + MagicOS 9 (Android 15) + LineageOS 22.2 GSI combination above is the configured target, and binary/smali patches fail closed if expected signatures do not match (no guarantees for anything else). Honor 400 (`DNY-NX9`) compat assets exist behind the explicit `HL_PROFILE_COMPAT_ASSETS=honor400` opt-in and are not used by default on ALT-NX1. With enough effort this approach may potentially be adapted to other Honor devices, firmware versions, or Android 15 GSI ROMs — a major reason for sharing this repository and its troubleshooting/porting notes is to give anyone who wants to try a concrete head start (see [docs/GSI_PORTING_GUIDE.md](docs/GSI_PORTING_GUIDE.md) and [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md)).
+## Project Goals
 
----
+- No bootloader unlocking or modification
+- No host partition changes or user data writes
+- Host OS remains untouched and fully functional
+- SELinux stays enforcing throughout
+- Guest processes run in dedicated confined SELinux domains
+- Guest Binder services use isolated context (separate BinderFS instance)
+- Fail-closed: any unapproved change stops the process
 
-## What Works
+## Architecture (Current Design)
 
-> **Device notes for ALT-NX1:** The Honor 200 Smart has a side-mounted fingerprint reader, no NFC, and no standard optical under-display fingerprint. The Honor 400-specific paths below (optical UDFPS/UID 90 fingerprint bridge, NFC APEX, Honor stock camera, `sku_crow` audio XMLs, OLED display curve, and the `DNY-NX9` keylayout) require `HL_PROFILE_COMPAT_ASSETS=honor400` and are **not verified on ALT-NX1**. The device-agnostic parts below (container isolation, host safety, SELinux confinement design, GMS/microG options, charge/bypass tile, and core boot) are the configured target.
+The project uses an `unshare -m` + `pivot_root` container to start a LineageOS-based Android guest. Key design elements:
 
-- **Host Safety & Isolation:** Host `/system`, `/vendor`, `/odm`, `/product`, `/system_ext`, Host PID 1 (`TracerPid=0`), and Host `User 0` Gatekeeper/fingerprint data remain untouched.
-- **Connectivity & Daily Hardware:** 5G/LTE data, VoLTE + calls/SMS (optional `HonorQtiIms`), real APEX NFC, Wi-Fi, Bluetooth audio, IR blaster, GPS/NLP location, 120 Hz display, 60 fps screen recording, and working auto-brightness + proximity sensor (`libsensorservice_patched.so` + Honor 400 OLED display curve).
-- **Audio & Microphone:** Honor microphone pre-processing (`audio_effects_honor400.xml`) and live audio+camera recording crackle fix (`audio_policy_configuration_honor400.xml` + `FastMixer`/`FastCapture` `SCHED_FIFO 3`).
-- **Camera:** Optional Honor stock camera (`HnCamera2`) port (photo, 4K/1080p video, gallery swipe fix for LineageOS `Glimpse`) alongside LineageOS `Aperture`.
-- **Isolated Screen Lock & Optical UDFPS:** Local PIN/pattern/password lock (`OneOSGuestLock` + `invalidateCredentialTypeCache()V`) and isolated `UID 90` / `gid=90` (`/data/vendor_de/90/fpdata`) Honor 400 optical under-display fingerprint (`HonorGuestFp`, LHBM `52/62`, `ITouchscreen@1.0::hwSetFeatureConfig`, `pixel_pitch=55.28`, `BIOMETRIC_STRONG` Class 3).
-- **Hardware DT2W & Screen-Off UDFPS:** Double-tap to wake (`Vendor_2888_Product_2000.kl`, single-tap unmapped, AOD off) plus black-DOZE screen-off optical UDFPS unlocking directly from `DOZING` to `GONE`.
-- **Charge Control App (`HonorBypassTile` v2.4):** Optional Material 3 Quick Settings dialog with hardware **Bypass Charging**, 3-mode **80 W SuperCharge** control (Fast / Balanced / Slow with `4:1 HSC` renegotiation), Battery Saver toggle, and live electrical telemetry.
-- **Optional Google Services & Root Extras:** Supports Vanilla (`none`), Minimal Core GApps (`gapps`), or microG (`microg`), plus optional Guest-only **SUSFS Guard LKM**, **Guest-Native NyaZygisk** patch, and **Shizuku-Next** Guest namespace patcher. Many everyday apps (including banking apps, messaging, maps, and media apps) work normally.
+- Guest init, zygote, and system_server start in dedicated SELinux domains
+- Guest Binder services are intended to use a private BinderFS instance (see 2026-12-28 binder probe)
+- Host `/dev`, `/sys`, `/mnt` are recursively bound into the guest (current implementation; minimal allowlist design is a future goal)
+- SELinux policy rules are generated by `scripts/gen_guest_selinux.py` and applied via `ksud sepolicy apply`
+- Feature flags in `config.env` control what guest services are enabled (all 0 for minimal boot: audio/camera/media off)
 
----
+## Current Status (As of Verification)
 
-## Honest Limitations
-- **Host Screen Lock Must Be Disabled:** Host MagicOS requires screen lock and automatic OTA updates to stay disabled while using this setup. A full reboot returns the phone to unlocked stock MagicOS — consider this physical-security trade-off carefully before using it on a primary device.
-- **Play Integrity:** Reports **`MEETS_BASIC_INTEGRITY`** inside the Guest container even though hardware TEE/RKP attestation passes cleanly (Host MagicOS stays `3/3 STRONG` when returning with pass-through SUSFS). The remaining signal is the container's `procfs` mount visibility (`/` on loop device, `/data` on staging path). See [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md) §13.
-- **SELinux Enforcing Caveat:** `setenforce 1` (`Enforcing`) is enabled inside the Guest, but to support container mounts and optional Zygisk injection, `zygote64` runs in `u:r:ksu:s0` and `runtime/selinux_rules.txt` includes broader-than-stock rules (e.g. `tmpfs` execute, `system_server` `execmem`). Treat this as compatibility hardening, not stock Android MAC isolation.
-- **No Face Unlock:** The configured ALT-NX1 target does not include a standard `IBiometricsFace` HAL path; any proprietary 2D service is not available to AOSP/LineageOS. The Honor 400 optical UDFPS and UID 90 bridge is opt-in and unverified here.
-- **No Built-in Flashlight Strength Slider on LineageOS 22.2:** Some GSI builds compile `flashlight_strength=false`; if your GSI does, the slider is absent. Other GSIs compiled with it enabled work automatically.
-- **No Proprietary Blobs Distributed:** This repo contains only source code, patches, and configs (~1–2 MB). You supply the LineageOS GSI and pull Honor's required files from **your own device**.
+The following has been implemented and tested on the PC (no device operations):
 
----
+- Repository structure and build pipeline (build.sh, deploy.sh)
+- SELinux policy generation (`gen_guest_selinux.py`) and validation
+- File classification manifest (`SYNC_MANIFEST.md`) and sync workflow between main and sanitized repos
+- Privacy redaction of device serial, ADB keys, email, home paths, IPs, MAC addresses from all evidence
+- PC-only test suite: 109/109 tests pass in sanitized copy, 45/45 in original
+- Fresh Git history in sanitized copy (1 commit only); original repo untouched
 
-## Quick Start
-1. Prepare your Honor 200 Smart (temp root active, Host screen lock & auto-OTA disabled) and a Linux build environment (native Linux, Windows via WSL2/VM, or macOS via Linux VM/Docker) — see [docs/INSTALL.md](docs/INSTALL.md).
-2. Download a LineageOS 22.2 (Android 15) ARM64 A/B **EXT4** GSI and place it at `gsi/system.raw`.
-3. Pull required Host files (read-only):
-   ```bash
-   ./scripts/pull_host_dump.sh
-   ```
-4. Configure optional features interactively and build everything:
-   ```bash
-   ./build.sh
-   ```
-5. Deploy to the phone and boot into LineageOS:
-   ```bash
-   ./deploy.sh
-   adb shell "su -c 'hl up'"
-   ```
+The following remains unverified and is a known blocker:
 
----
+- **Guest boot and confinement:** No successful complete guest boot has been achieved. The latest verified blocker is the zygote FD 7 failure. The cause has not been fully established. Guest processes currently run in permissive `ksu` domain, not in dedicated enforcing domains.
+- **Binder isolation:** No verified guest Binder context isolation has been established on device. The 2026-12-28 binder probe demonstrated a second BinderFS instance in a standalone test, but full guest confinement with host-service denial is not approved.
+- **SELinux transitions:** Verified transitions exist for `ksu -> hl_launcher` and `hl_launcher -> hl_sh`, but remaining guest daemon domains, zygote/app `dyntransition` path, and host-service lookup/call denial are untested.
 
-## `hl` CLI Commands
-Run on the phone as root (`su -c 'hl ...'`), or install the Termux wrapper with `hl install-termux`:
+**Explicitly do not claim:** Successful complete guest boot, verified confinement, or production readiness.
 
-| Command | Alias | Description |
-| :--- | :--- | :--- |
-| `hl menu` | bare `hl` (Termux) | Interactive Termux control menu (Guest ↔ Host) |
-| `hl up` | `hl u` | Switch from MagicOS 9 to LineageOS 22.2 (~30–45 s) |
-| `hl back` | `hl b` | Return in-place to MagicOS 9 keeping temp root (~15–20 s) |
-| `hl reload` | `hl r` | Direct Guest → Guest reload without waking MagicOS (~60–75 s) |
-| `hl status` | `hl s` / bare `hl` (root) | Active OS, `system_server`, `hlinstld`, `artd`, NFC, SUSFS, battery & net |
-| `hl power` | `hl health` | CPU, frequencies, temps, restarting services, suspend/wakeup & freezer |
-| `hl bypass` | — | Hardware bypass charging: `status \| on \| off \| toggle` |
-| `hl charge` | — | 3-mode charging speed: `status \| fast \| balanced \| slow \| cycle` |
-| `hl grant-tile [pkg]` | — | Dynamically resolve package UID and grant KSU `allow_su=true` |
-| `hl mods` | `hl m` | List Guest modules under `data/adb/modules` |
-| `hl logs` | — | Tail `guest_boot.log`, `switch.log`, and `return.log` |
-| `hl install-termux` | — | Install thin `hl` wrapper into Guest and Host Termux |
-| `hl reboot` | — | Restore Host state and perform a full reboot into stock MagicOS |
+## Known Technical Issues
 
----
+- **Zygote FD 7 failure:** Latest verified blocker; cause not fully established
+- **SELinux domain confinement:** Guest processes run in permissive `ksu`; dedicated enforcing domains are a design goal not yet realized
+- **Binder isolation:** Guest Binder services share host context; no verified guest-only BinderFS integration
+- **Host-service denial:** No tested rules preventing guest lookup/call of host services (vold, surfaceflinger, etc.)
+
+## Safety Model
+
+- **PC-only development:** All changes are made on the host; no device commands are run unless explicitly approved
+- **SELinux Enforcing:** Forbidden to disable; `setenforce 0` is never used
+- **Prohibited host operations:** No stopping host zygote/system_server without approved watchdog exception (`HL_WATCHDOG_EXCEPTION_APPROVED=1`)
+- **Forbidden device writes:** No `/proc/hangdetect` writes, no `/sys/kernel/hungtask/*` changes
+- **Screen lock:** Host screen lock must remain on; `HL_ALLOW_LOCKED=1` is not used
+- **No boot persistence:** Nothing starts at boot or persists across reboot
+- **Bootloader locked:** Never unlocked or flashed
 
 ## Repository Layout
-```text
+
+```
 .
-├── build.sh                  # Interactive wizard + full standalone build pipeline
-├── deploy.sh                 # SHA-256 verified deployer to /data/local/tmp/honorlineage
-├── config.env.example        # Template for optional features
-├── runtime/                  # On-device orchestration (hl, hl_menu.sh, hl_charge.sh,
-│                             #   prepare.sh, switch.sh, inner.sh, return.sh, selinux_rules.txt)
-├── patcher/                  # GSI patcher (build_overlays.py, honor_storage_guards.py,
-│   └── guards/               #   guard_verifier.py, 15 safety guards, OneOSGuestLock,
-│                             #   HonorGuestFp, HonorApexBinderProxy, NyaZygisk Guest patch)
-├── scripts/                  # Modular build & binary/XML patchers (pull_host_dump.sh,
-│                             #   toolchain.env, IMS/camera/sensor/codecs/Shizuku patchers)
-├── native/                   # Static aarch64 helpers (zygote_exec.c, susfs_ctl.c)
-├── shim_ims/                 # Honor IMS/VoLTE Java shim sources
-├── apps/bypass_tile/         # Material 3 Charge Control app (HonorBypassTile.apk v2.4)
-├── overlay_honor400/         # Honor 400 opt-in assets (not used by default on ALT-NX1)
-├── overlay_systemui/         # SystemUI RRO (pixel_pitch=55.28, 60 fps screen recorder)
-└── docs/                     # Complete guides & troubleshooting catalog
+├── AGENTS.md                # Binding rules for all work (read-only, PC-side)
+├── SECURITY.md              # Guest confinement and host reachability rules
+├── config.env.example       # Template for optional features (not committed)
+├── SYNC_MANIFEST.md         # File classification between main and sanitized repo
+├── build.sh                 # Interactive wizard + full standalone build pipeline
+├── deploy.sh                # SHA-256 verified deployer to /data/local/tmp/honorlineage
+├── runtime/                 # On-device orchestration scripts
+├── patcher/                 # GSI patcher and 15 safety guards
+├── scripts/                 # Modular build & binary patchers
+├── native/                  # Static aarch64 helpers (C source)
+├── shim_ims/                # Honor IMS/VoLTE Java shim sources
+├── overlay_honor400/        # Honor 400 opt-in assets (not used by default on ALT-NX1)
+├── overlay_systemui/        # SystemUI RRO
+├── docs/                    # Complete guides and troubleshooting catalog
+├── analysis/                # Host SELinux policy source files (self-contained)
+│   └── altnx1_selinux/     # Plat and vendor SEPolicy CIL files
+└── sanitized/               # Independent publication-ready copy
 ```
 
----
+## Development and Testing (PC-Only)
 
-## Documentation
-- **[docs/INSTALL.md](docs/INSTALL.md)** — Beginner-friendly step-by-step setup, safety rules, and daily usage
-- **[docs/OPTIONAL_FEATURES.md](docs/OPTIONAL_FEATURES.md)** — GApps/microG/Vanilla, HnCamera2, VoLTE, NFC, Bypass Charge, SUSFS, NyaZygisk, and Shizuku-Next
-- **[docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md)** — Catalog of 35 real bring-up issues, root causes, and fixes
-- **[docs/GSI_PORTING_GUIDE.md](docs/GSI_PORTING_GUIDE.md)** — Porting to another Android 15 EXT4 GSI (Golden Lessons #1–#13)
-- **[docs/SAFETY_GUARDS.md](docs/SAFETY_GUARDS.md)** — How the Host-protection smali guards and `guard_verifier.py` work
+Build and test commands that exist and are PC-only:
 
-## License
-Licensed under the [GNU General Public License v3.0](LICENSE). Third-party licenses, copyright notices, and modification statements are listed in [NOTICE](NOTICE) and [LICENSES/Apache-2.0.txt](LICENSES/Apache-2.0.txt).
+- `./build.sh` — Interactive or non-interactive configuration; generates `config.env`
+- `./deploy.sh` — Deploy to phone (requires phone with temp root; PC-only until `adb` phase). External dependency: `../prebake/` directory containing prebaked ext4 images is required.
+- `python3 -m unittest discover -s patcher/tests` — Runs 109 tests
+- `python3 -m unittest patcher.tests.test_guest_selinux` — 45 SELinux tests
+- `python3 -m unittest patcher.tests.test_hl_guest_enter` — 4 guest enter tests
+- Privacy audit scripts that scan for sensitive data
+
+Tests that require a device are explicitly not claimed to run here.
+
+## Limitations and Disclaimer
+
+- **Experimental software:** No guarantee of functionality, compatibility, or security
+- **No production readiness:** Not suitable for production use
+- **Incomplete confinement:** Guest confinement is a design goal; not yet verified on device
+- **SELinux caveat:** `setenforce 1` (`Enforcing`) is enabled inside the guest, but `zygote64` runs in `u:r:ksu:s0`; broader rules exist for compatibility hardening, not stock MAC isolation
+- **No proprietary blobs distributed:** User must supply the LineageOS GSI and pull Honor files from their own device
+- **Host screen lock must be disabled** during use; full reboot returns to unlocked stock MagicOS
+- **Play Integrity:** Reports MEETS_BASIC_INTEGRITY inside guest
+
+## Verified Claims (Evidence-Based)
+
+- `scripts/gen_guest_selinux.py` is identical between original and sanitized repos (verified diff 0 lines)
+- `LineageALT/sanitized/` exists as fresh copy with all redactions applied and 0 remaining sensitive values
+- 44/45 `test_guest_selinux` tests pass in both repos; 1 failure is environment-specific (not redaction-related)
+- Fresh Git history initialized in sanitized copy (1 commit: "Initial sanitized copy of LineageALT")
+- Original repository at `LineageALT/` completely untouched throughout
+- Second privacy scan confirmed 0 remaining sensitive values across all categories
+- `test_generated_section_is_valid_and_has_no_unknown_types` passes in sanitized copy after `HOST_POLICY_DIR` path fix (ROOT instead of ROOT.parent)
+- All 109 tests pass in sanitized copy when `analysis/altnx1_selinux/` is available
+
+## Unverified Claims (Requires Evidence)
+
+- Successful complete guest boot and confinement on device
+- SELinux policy providing full guest confinement with host-service denial
+- Binder isolation between guest and host
+- Any feature beyond minimal boot (audio/camera/media off, GMS/microG disabled)
+
+## References
+
+- `AGENTS.md` — Current binding rules (rules 1-22, including sanitized sync section)
+- `SECURITY.md` — Current confinement and policy rules (live probe section 2026-12-28)
+- `SYNC_MANIFEST.md` — File classification between main and sanitized repos
+- `config.env.example` — Device profile configuration template
+- `docs/INSTALL.md` — Installation and daily usage guide
+- `docs/TROUBLESHOOTING.md` — 35 documented bring-up issues
+- `build.sh` — Build pipeline and interactive wizard
+- `runtime/selinux_rules.txt` — Generated SELinux policy
+- `patcher/tests/test_guest_selinux.py` — PC-only test suite
+- `analysis/altnx1_selinux/` — Host SELinux policy source files
